@@ -32,43 +32,24 @@ This is an example of \emph{View Application} \cite{shrager1987}. VA was propose
 
 The original account was symbolic, and it leaves two questions. First, a view and a theory must have some terms in common before one can be applied to the other, yet interesting views often seem to share none. Later work proposed that perception supplies the common ground \cite{shrager1989,shrager1990}. Second, where does the ability to apply views come from? Our hypothesis is that it develops in the first years of life through a rich combination of perception, action, language, and interaction with caregivers.
 
-``A rich combination'' is compatible with almost any result unless it is made to run. We therefore build a small learner that has these streams of experience but no mechanism for VA, and ask three questions:
-\begin{enumerate}
-\item Does it come to apply a view to something the view has never been applied to?
-\item Which experiences does this depend on?
-\item Does shared relational language, such as ``next,'' carry a view from one domain to another?
-\end{enumerate}
+``A rich combination'' is compatible with almost any result unless it is made to run. We therefore build a small learner that has these streams of experience but no mechanism for VA. We ask whether it comes to apply a view to something the view has never been applied to, and which of its experiences this depends on. In particular, we ask whether shared relational language, such as ``next,'' can carry a view from one domain to another.
 
 \section{View Application and its relatives}
 
-\paragraph{Analogy.} In structure mapping \cite{gentner1983}, relations are mapped from a base domain to a target domain. The two remain separate: the result is that one is \emph{like} the other. In VA the view becomes part of the theory: the thing \emph{is} an instance of it.
+Several accounts of thinking describe one body of knowledge being used to make sense of another, and VA is easiest to place by asking what each leaves behind when it is done. In structure mapping \cite{gentner1983}, relations are carried from a base domain to a target domain, and the two remain separate: the result is that one is \emph{like} the other. In conceptual blending \cite{fauconnier1998}, two mental spaces contribute to a third that belongs to neither. In VA there are not two things at the end, nor a new third one. There is one theory, reorganized: the thing \emph{is} an instance of the view, and the view, unlike the partners in a blend, is not itself changed. Of these accounts the closest to the ``is'' of VA may be one developed for metaphor. \check{Glucksberg and Keysar argue that metaphors are understood as statements of class inclusion rather than as implicit similes} \cite{glucksberg1990}. VA adds that accepting such a statement has consequences, because the theory must then be rebuilt to fit it.
 
-\paragraph{Blending.} Conceptual blending \cite{fauconnier1998} combines mental spaces into a new one. VA is asymmetric: the view reorganizes the theory, and not the reverse.
+Our test case, counting, brings VA close to work on how children come to understand number. \check{Children can recite and count before they understand what counting tells them} \cite{wynn1990}, and \check{Carey proposes that they first learn the count list as an ordered but largely meaningless sequence, which is given its meaning later} \cite{carey2009}. Applying the count list to a row can be seen as one small, testable step in that process. Networks have already been taught to count, by pointing to each item while saying the next number \cite{fang2018} and by learning several counting tasks from demonstration \cite{sabathiel2020}, but these models are trained on counting objects. Our central condition asks something different: whether counting that was learned elsewhere can be applied to a row when no row has ever been counted.
 
-\paragraph{Class inclusion.} \check{Glucksberg and Keysar argue that metaphors are understood as statements of class inclusion rather than as implicit similes} \cite{glucksberg1990}. Of these accounts, this is perhaps the closest to the ``is'' of VA.
-
-\paragraph{Bootstrapping number.} \check{Carey proposes that children first learn the count list as an ordered but largely meaningless sequence, which is later given meaning} \cite{carey2009}. \check{Children can recite and count before they understand what counting tells them} \cite{wynn1990}. Applying the count list to a row is a small, testable step of this kind.
-
-\paragraph{Models of counting.} Networks have learned to count by pointing to each item and saying the next number \cite{fang2018}, and to perform several counting tasks from demonstration \cite{sabathiel2020}. These models are trained on counting objects. Our central condition asks something different: whether counting learned elsewhere can be applied to a row when no row has ever been counted.
-
-\paragraph{Reorganizing knowledge.} \check{A single new fact can lead people and networks to join two known orderings into one} \cite{nelli2023}. A caution comes from transformers given neighbouring pairs in context: they tend to match and copy instead of inferring the whole order, unless pretrained on structured tasks \cite{geerts2025}.
-
-\paragraph{Learning by prediction.} Our learner is trained only to predict what comes next. It shares this starting point with joint-embedding predictive architectures (JEPA), which learn without labels by predicting the missing parts of an image or video \cite{assran2023}. They predict their own learned representations of those parts, while ours predicts the input itself. Garrido et al.\ ask a question close to ours, whether an ability that was not built in can emerge from prediction. They report that some intuitive physics, such as object permanence, emerges when video is predicted in a learned representation space, but much less when pixels are predicted \cite{garrido2025}. Whether that difference matters in a world as simple as ours is open.
+What VA requires of a network is thus a reorganization of what it already knows, prompted by very little. There is some reason to think this is possible. \check{A single new fact can lead both people and networks to join two known orderings into one} \cite{nelli2023}. There is also reason for caution, since transformers given neighbouring pairs in context tend to match and copy instead of inferring the whole order, unless they were pretrained on structured tasks \cite{geerts2025}. Our learner is trained only to predict what comes next, a starting point it shares with joint-embedding predictive architectures (JEPA), which learn without labels by predicting the missing parts of an image or video \cite{assran2023}. Garrido et al.\ ask of such models a question close to ours: whether an ability that was not built in can emerge from prediction. They report that some intuitive physics, such as object permanence, does emerge when a model predicts its own learned representation of a video, but much less when it predicts the pixels \cite{garrido2025}. Our learner is of the second kind, in that it predicts the input itself. Whether that matters in a world as simple as ours is open.
 
 \todo{Views as a family: next-to, named sequence, numbered sequence, number line, grid. Include structural forms \cite{kemp2008} and number-line development \cite{siegleropfer2003,sieglerramani2008}.}
 
 \section{What counts as View Application}
 \label{sec:criteria}
 
-We say the learner has applied the count view to a row only if it passes three tests together:
+We say the learner has applied the count view to a row only if it passes three tests together. The first is \emph{distance}: ``three after dax'' must be answered correctly for the same row and the same object, whichever end the row is counted from. The second is \emph{reversal}: when the same row is counted from the other end, an object's number must change accordingly. The third is \emph{unasked change}: when an object is removed from a counted row, the numbers beyond it must shift, although no one has said so and this never happens to a counted row in training.
 
-\begin{description}
-\item[Distance.] ``Three after dax'' is answered correctly, for the same row and the same object, when the row is counted from each end.
-\item[Reversal.] When the same row is counted from the other end, the object's number changes accordingly.
-\item[Unasked change.] When an object is removed from a counted row, the numbers beyond it shift, although no one has said so and this never happens to a counted row in training.
-\end{description}
-
-\noindent Old facts must also survive: what is next to what should not change when the row is counted. Other tests cover rows longer than any counted in training, a view given before the row is seen, a second row that is not counted, and wordings such as ``this is not count.''
+Old facts must also survive: what is next to what should not change when the row is counted. Other tests cover rows longer than any counted in training, a view given before the row is seen, a second row that is not counted, and wordings such as ``this is not count.''
 
 \section{The course of the experiment}
 
