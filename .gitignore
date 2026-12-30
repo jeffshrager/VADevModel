@@ -9,3 +9,5 @@ paper/*.bbl
 paper/*.blg
 paper/*.log
 paper/*.out
+# copyrighted papers, kept out of the public repository
+extpapers/
