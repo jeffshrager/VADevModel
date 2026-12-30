@@ -1,0 +1,17 @@
+shown_101    all                          n=3000 right 0.81 other side 0.15 elsewhere 0.04
+shown_101    one neighbour                n=1017 right 0.89 other side 0.05 elsewhere 0.06
+shown_101    one neighbour, after         n= 282 right 0.87 other side 0.06 elsewhere 0.08
+shown_101    one neighbour, before        n= 251 right 0.92 other side 0.04 elsewhere 0.04
+shown_101    one neighbour, next          n= 252 right 0.89 other side 0.03 elsewhere 0.08
+shown_101    one neighbour, plain         n= 559 right 0.96 other side 0.00 elsewhere 0.04
+shown_101    one neighbour, previous      n= 232 right 0.89 other side 0.06 elsewhere 0.05
+shown_101    one neighbour, removed       n= 204 right 0.71 other side 0.23 elsewhere 0.06
+shown_101    one neighbour, two rows      n= 254 right 0.89 other side 0.00 elsewhere 0.11
+shown_101    two neighbours               n=1983 right 0.77 other side 0.20 elsewhere 0.03
+shown_101    two neighbours, after        n= 503 right 0.73 other side 0.23 elsewhere 0.04
+shown_101    two neighbours, before       n= 508 right 0.76 other side 0.20 elsewhere 0.04
+shown_101    two neighbours, next         n= 473 right 0.78 other side 0.18 elsewhere 0.03
+shown_101    two neighbours, plain        n=1229 right 0.81 other side 0.17 elsewhere 0.03
+shown_101    two neighbours, previous     n= 499 right 0.80 other side 0.17 elsewhere 0.03
+shown_101    two neighbours, removed      n= 408 right 0.74 other side 0.20 elsewhere 0.06
+shown_101    two neighbours, two rows     n= 346 right 0.66 other side 0.32 elsewhere 0.02

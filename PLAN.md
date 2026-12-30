@@ -67,7 +67,7 @@ The row is seen in fragments: short walks broken up by jumps, so it must be asse
 | `rows` | All of the above, counted rows of 5-6 objects only | Does practiced VA extend to longer rows? |
 | `scrambled` | As `rows`, but numerals are paired with objects in random order | Control: same words and objects, no usable view |
 | `mixed-language` | As `rows`, same total experience, but no prior language stage | Does language need to come first? |
-| `no-motor`, `no-joint`, `no-list` | As `rows`, with one stream scrambled | Which combinations matter? |
+| `no-motor`, `no-joint`, `no-recitation` (was `no-list`) | As `rows`, with one kind of experience scrambled | Which combinations matter? |
 
 `events` against `events-split` is the most informative comparison: the amount of experience is identical, and only the shared words differ.
 

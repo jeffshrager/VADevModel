@@ -70,6 +70,25 @@ def test_conditions():
                 if nums and row: assert len({x for x in e.word if w.is_name(x)}) <= 6
 
 
+def test_scrambled_keeps_next():
+    """In counted rows, "next" and "previous" follow the row as seen, even when numbers are scrambled;
+    numbers follow the row only when they are not."""
+    for cond in ('rows', 'scrambled'):
+        R, asked, inorder, numbered = random.Random(6), 0, 0, 0
+        for _ in range(1500):
+            e = w.ep_counted(R, scramble=cond == 'scrambled')
+            qs = e.q
+            for q in qs:
+                e.q = [q]; r = w.Reading(e); seq = r.order(); word = q['asked'][0]
+                if q['kind'] == 'neighbour':
+                    i = seq.index(r.name[q['asked'][1]]) + (1 if word in (w.W['next'], w.W['after']) else -1)
+                    assert q['ok'] == {r.byobj[seq[i]]}; asked += 1
+                elif q['kind'] == 'position' and q['k'] > 1:
+                    numbered += 1; inorder += q['ok'] == {w.num(seq.index(r.name[word]) + 1)}
+        assert asked > 500
+        assert inorder == numbered if cond == 'rows' else inorder / numbered < .35
+
+
 def test_reproducible():
     a, b = (w.collate([w.training_episode(random.Random(5), 'rows', 2)]) for _ in range(2))
     assert all(np.array_equal(a[k], b[k]) for k in a)

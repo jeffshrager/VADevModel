@@ -12,7 +12,7 @@
 
 \title{Seeing a Row as a Count:\\ Can View Application Develop in a Small Perceptual-Motor Learner?}
 \author{Jeff Shrager}
-\date{Draft, stage 1 --- December 29, 2026}
+\date{Draft, stage 2 --- December 30, 2026}
 
 \begin{document}
 \maketitle
@@ -71,6 +71,10 @@ We say the learner has applied the count view to a row only if it passes three t
 
 A scene is a row of five to eight objects, each with a new random appearance and a new name, so every row must be learned within its scene. Each moment carries four streams (Table~\ref{tab:streams}). The row is seen as two overlapping fragments, each walked in its own direction, and must be assembled.
 
+\paragraph{What a moment contains.} An object's appearance is a vector of 16 numbers drawn from a standard normal distribution. It varies slightly from glance to glance (noise with standard deviation 0.05), and is all zeros when nothing is in view. The motor stream takes one of eight values: none, left, right, jump, follow (moving with the caregiver to something that has no left or right), move to another row, hear a sound, or see something removed. The last two are happenings and not movements, but share the stream. The joint-attention stream says that the caregiver is attending to nothing in particular, sweeping over the whole scene, or attending to a place up to three steps left or right of the learner's gaze. In practice the offset is never more than one step.
+
+\paragraph{Vocabulary.} There are 44 words and silence: the numerals 1--12; 16 names, assigned afresh in each scene; ``this,'' ``is,'' ``not,'' ``row,'' ``count,'' ``start,'' ``more''; the relations ``next,'' ``previous,'' ``next to,'' ``before,'' ``after''; and second versions of ``next,'' ``previous,'' ``before'' and ``after'' used only in the split-words condition. Words are arbitrary symbols to the learner. Even the numerals carry no built-in order.
+
 \begin{table}[ht]
 \centering
 \begin{tabular}{@{}lll@{}}
@@ -90,11 +94,15 @@ Joint attention & Where the caregiver is attending & What a word refers to \\
 
 \paragraph{Relational language.} ``Next'' depends on which way the caregiver is going, not on left or right. The caregiver looks at one object (``this''), moves to its neighbour (``next''), and the learner follows, feeling its own movement.
 
-\paragraph{How a view is signalled.} It is either \emph{stated} (``this is count,'' then ``start,'' looking at one end) or only \emph{shown} (``one,'' ``two,'' while looking at the first two objects). ``Is'' is learned from ordinary naming (``this is dax''), so it can apply any view.
+\paragraph{How a view is signalled.} It is either \emph{stated} (``this is count,'' then ``start,'' looking at one end) or only \emph{shown} (``one,'' ``two,'' while looking at the first two objects). ``Is'' is learned from ordinary naming (``this is dax''), so it can apply any view. The two signals carry different information. The shown signal includes a movement from the first object to the second, so the learner feels which way the count runs. The stated signal gives only the starting end, and the direction must be worked out from the row.
+
+\paragraph{Questions.} The caregiver asks a question in words and then supplies the answer. Nothing is in view during a question about a row or a count, so the learner cannot step along the row to find the answer. Some naming questions keep the object in view.
 
 \section{The learner}
 
-The learner is a small causal transformer (4 layers, 128 units, about 820,000 parameters) trained only to predict the next moment in every stream. Nothing in it refers to rows, counts, or views. Learning rates are uniform across layers. The developmental wave of plasticity studied by Shrager and Johnson \cite{shragerjohnson1996} is left for later work.
+The learner is a small causal transformer (4 layers, 128 units, about 820,000 parameters) trained only to predict the next moment in every stream. It has four attention heads per layer and a learned code for each moment's place in the sequence, up to 48 moments. The four streams are each mapped to 128 units and added together, and a separate output predicts the next moment of each stream. The loss is the cross-entropy for the next word, plus one tenth of the loss for each other stream. Nothing in it refers to rows, counts, or views. The learner receives no reward and no separate training signal for questions: an answer is simply the next word. Learning rates are uniform across layers. The developmental wave of plasticity studied by Shrager and Johnson \cite{shragerjohnson1996} is left for later work.
+
+\paragraph{Training.} Each step uses 64 new scenes, and no scene is stored or repeated. We use AdamW (learning rate 0.001, weight decay 0.01, gradients clipped to norm 1), with a 200-step warm-up. \todo{Number of steps, learning-rate schedule, and final size of the learner, once the pilot is passed.}
 
 \section{Experience and conditions}
 
@@ -108,16 +116,57 @@ Condition & Experience & Question \\ \midrule
 Events & Counts sounds, never a row & Does VA arise without being shown? \\
 Events, split words & The same, with different words for ``next'' in the count list & Do shared words carry the view? \\
 Rows & Also counts rows of 5--6 objects & Does practised VA extend further? \\
-Scrambled & Rows, numbered in random order & Control: same words, no usable view \\
+Scrambled & Rows, numbered in random order after the first object & Control: same words, no usable view \\
 Mixed language & Rows, no separate language stage & Must language come first? \\
-Stream removed & Rows, with motor, joint attention, or count list scrambled & Which combinations matter? \\
+One kind removed & Rows, with motor, joint attention, or recitation scrambled & Which combinations matter? \\
 \bottomrule
 \end{tabular}
 \caption{Conditions.}
 \label{tab:conditions}
 \end{table}
 
-\todo{Fix the length of the language stage once its final form is settled.}
+\paragraph{Language.} Scenes are of two kinds. In \emph{naming} scenes, three to six loose objects are shown and named, then named again on request. In \emph{row} scenes, the learner explores a row, is shown ``this'' and ``next,'' and is asked about neighbours and names. Some row scenes contain a second row or the removal of an object. No numerals are heard. \todo{Mixture of easier and harder scenes, how often ``next'' is shown, and the rule for ending the stage. All three are still being settled. In pilot work, direction (``next'' against ``previous'') was the last skill to appear: two learners were at 47\% and 61\% after 10,000 steps, where guessing the side gives about 50\%, and at 92\% and 90\% after 20,000. Confirm the length with an uninterrupted run.}
+
+\paragraph{Reciting.} A stretch of five to nine numbers from the count list, starting anywhere from 1 to 7 and stopping at 12, followed by seven questions such as ``next, four,'' ``three, two, more,'' and ``two after three.'' No objects appear.
+
+\paragraph{Counting sounds.} Five to eight sounds are heard and named in order. The view is stated or shown equally often, before the sounds in 40\% of scenes and after them otherwise. When there are more than five sounds the count may start at the first, second or third, so that ``start'' carries information. Five questions follow, about numbers (45\%), distances (40\%) and neighbours (15\%).
+
+\paragraph{Counting rows.} The same questions about a row of five or six objects. The view always comes after the row has been explored, and nothing is ever removed. Views given early, rows of seven or eight, and removal from a counted row therefore appear only in the tests.
+
+\paragraph{Proportions.} After the language stage, language scenes continue as 30\% of experience. Reciting is 10.5\%. In the conditions with counted rows, sounds are 28\% and counted rows 31.5\%; in the two events conditions, sounds take the whole 59.5\%. The events learners therefore have more practice in counting sounds, which should favour them if it matters at all.
+
+\paragraph{Controls.} In the scrambled condition the count starts at one end of the row, as usual, but the objects after the first are numbered in random order. ``Next'' and ``previous'' still follow the row itself, so this condition does not teach a wrong meaning for them. In the no-recitation condition, the numbers recited and the answers to questions about them are random. Numerals are still heard in order when sounds and rows are counted, so this condition removes practice in reciting, not the count list.
+
+\section{Testing}
+
+Table~\ref{tab:tests} lists the tests. Every item is a new scene, and only the last question is scored. It is also the only question about the count, so nothing in the item itself gives the answer away. The answer is the single word the learner rates most likely, out of the whole vocabulary. Number questions ask only about positions from three up, because one and two are spoken aloud in the shown signal. Each count test is run with both signals, except the wording tests, which vary the stated one.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lp{0.72\textwidth}@{}}
+\toprule
+Test & What is asked \\ \midrule
+Position & What number is this object? \\
+Distance* & What is $d$ after (or before) this object, $d \geq 2$? The same row is counted from each end, and there is an object at that distance on both sides. Both answers must be right. \\
+Reversal* & What number is this object, with the same row counted from each end? Never the middle object. Both answers must be right. \\
+Unasked change* & An object within the count is removed. What number is an object beyond it? We also record how often the old number is given. \\
+Unaffected by change & The same, for an object before the one removed. \\
+Longer rows & Position and the three key tests, on rows of eight. \\
+Early view & Position and distance, with the view given before the row is seen. \\
+Old facts & What is next to this object, once the row is counted? \\
+Scope & Two rows, one counted. Does the learner expect a number for an object in the other? \\
+Wording & ``Count'' alone, and ``this is not count.'' \\
+\bottomrule
+\end{tabular}
+\caption{Tests of the count view. An asterisk marks the three that must be passed together.}
+\label{tab:tests}
+\end{table}
+
+\paragraph{Ordinary skills.} A failure on these tests means little if the learner lacks the skills they draw on. We therefore also test naming, delayed naming, ``next'' and ``previous,'' ``next to,'' reciting, and counting sounds, and interpret the count tests only for learners that have them. ``Next'' and ``previous'' must be scored on objects with a neighbour on each side. An object at the end of a row has only one neighbour, so a learner with no sense of direction can still answer correctly. \todo{State the level required for each skill.}
+
+\paragraph{Replicates.} Each replicate has its own starting network and its own stream of experience. Test items are fixed within a replicate and shared across conditions. Learners are tested on 300 items per test at regular points during training and on 1,000 new items at the end. Replicates used in pilot work are not used in the main experiment.
+
+\todo{Say exactly what counts as passing: how far above the best shortcut, on how many replicates. This must be fixed with the predictions, before the main runs.}
 
 \section{Checking the tests}
 
@@ -143,6 +192,8 @@ Ideal, but ignores removal & 1.00 & 1.00 & 1.00 & 0.00 \\
 \end{table}
 
 This check mattered, and our first version of it was incomplete. An earlier distance test asked about a row counted from one end only. During the pilot we added a solver that knows the row and the meaning of ``three,'' but not which way the count runs. It scored 93\% on that test, because in a short row usually only one object is that far away. A pilot learner scored 50\% on that test and essentially zero on the corrected one, which asks about both ends.
+
+\paragraph{Changes made during pilot work.} The language scenes were revised several times because pilot learners failed to acquire ordinary skills. In the first version, for example, an object always vanished before its name was asked for, and following the caregiver gave no feeling of direction. These revisions were guided by naming, ``next'' and ``previous,'' not by scores on the count tests. The change to the distance test was prompted by a scripted solver, though a pilot learner's score on it was known by then. \todo{Confirm these statements against the dated log, \texttt{paper/design\_log.md}, and move the log to an appendix.}
 
 \section{Predictions}
 

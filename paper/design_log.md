@@ -1,0 +1,57 @@
+# Design log
+
+What changed in the experiment, why, and whether learners' results prompted it. For the paper's methods and disclosures. Newest last. Add an entry with every change to the world, tests, learner or training.
+
+"Prompted by" is the important column: changes prompted by learners' scores need to be disclosed.
+
+## 2026-12-29
+
+Everything here happened before any main run. Commits: `cd0dbdb` holds the first version and pilot, `6309b53` changes 4-6, `bd50b38` change 7.
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 1 | Reversal test uses rows of six or more | In a row of five, only the middle object qualified, and its number does not change | A crash; no learner involved |
+| 2 | Distance test asks about the same object with the row counted from **both** ends | A solver that does not know which way the count runs scored 93% on the old test; it gets 23% on the new one | A scripted solver, during the pilot. A pilot learner's 50% on the old test was known by then; it scored about 0% on the new one |
+| 3 | Batch size set to 64 and the network's layers rewritten | Speed | Timing |
+| 4 | Naming: the object sometimes stays in view, and separate naming scenes were added | Naming was at chance, because the object always vanished before "is" | Pilot learners' naming |
+| 5 | Naming: objects are also named at once, on sight | Recalling a name a moment later stayed at 1-4% without an easier version | Trial learners' delayed naming |
+| 6 | Following the caregiver along a row is felt as left or right | "Next" stuck near 65% even in simple scenes | Trial learners' "next" |
+| 7 | Easy, medium and full row scenes, mixed evenly | "Next" was only 37-55% after 8,000 steps of the full language stage | Trial learners' "next" |
+
+**Side effect of 6:** the *shown* signal ("one, two") now tells the learner which way the count runs; the *stated* signal does not. Shown may now be the easier of the two, which is the reverse of the draft prediction in `PLAN.md`. Say so when predictions are committed.
+
+**Tried and not adopted:** bringing in easy, medium and full scenes in order. It ended about the same as mixing them from the start (two learners each). "Next" and "previous" were 59-64% ordered, 60-72% mixed.
+
+**Finding about a skill test:** the "next" score hid a failure. About a third of its questions concern end objects, which have only one neighbour. On objects with two neighbours, three of four learners chose the side at chance (47-50% correct) and the fourth got 61%. From now on, judge "next" on objects with two neighbours. `row_run.py` does not do this yet.
+
+
+## Open problems found while writing the methods
+
+1. **Repaired, see 2026-12-30. Scrambled condition:** 15% of its counted-row questions ask for "next" or "previous" in the scrambled order. This teaches a wrong meaning of "next", so the control differs from `rows` in more than the missing view. Suggested repair: ask those questions in the row's true order.
+2. **Renamed, see 2026-12-30. No-list condition:** only reciting is scrambled. Numerals are still heard in order when sounds and rows are counted. Either rename it "no recitation" or scramble more.
+3. **No pass mark:** the plan says "beating every shortcut" but not by how much, or on how many replicates. Fix this with the predictions.
+4. **No mastery level** is set for the ordinary skills.
+
+## 2026-12-30
+
+Still before any main run.
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 8 | Scrambled condition: "next" and "previous" follow the true row. The count starts at an end, and only the objects after the first get random numbers | The old version taught a wrong "next" | Writing the methods; no learner involved |
+| 9 | `no-list` renamed `no-recitation`; what it does is unchanged | It never removed the count list, only practice in reciting | Writing the methods; no learner involved |
+
+**Consequence of 8:** the first object is now always numbered correctly. If the count began anywhere, nothing would tell the learner which way "next" runs. The count tests never ask about position one. A new check confirms that "next" always follows the row and that the numbers do not.
+
+**Trial: train longer, or show "next" more often?** Two learners each. "Two neighbours" is the fair measure of direction; about 50% means guessing the side.
+
+| Learner | Total steps | "Next"/"previous", all | Two neighbours |
+|---|---|---|---|
+| Mixed 100, 101 | 10,000 | 60%, 70% | 47%, 61% |
+| Same learners, continued | 20,000 | 92%, 91% | 92%, 90% |
+| New learners, shown "next" more often | 10,000 | 63%, 81% | 51%, 77% |
+
+- Training longer worked for both learners. Naming and delayed naming also rose to 95-96%.
+- The continuation restarted the learning rate at its full value, so "longer" and "learning rate restarted" are not separated. An uninterrupted run is needed to confirm the length.
+- Showing "next" more often gave slightly higher scores at 10,000 steps, but two learners are too few to tell. Not adopted.
+- Weakest point: with two rows in the scene, objects with two neighbours were at 83% and 78%.

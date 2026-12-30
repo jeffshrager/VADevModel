@@ -40,7 +40,7 @@ CARE_NONE, CARE_SWEEP, CARE_ZERO = 0, 1, 5  # CARE_ZERO + offset, offset in -3..
 NC = 9
 
 CONDITIONS = ['events', 'events-split', 'rows', 'scrambled', 'mixed-language',
-              'no-motor', 'no-joint', 'no-list']
+              'no-motor', 'no-joint', 'no-recitation']
 
 
 class Episode:
@@ -130,10 +130,14 @@ def give_view(e, order, signal, wording='is'):
         for k in (0, 1):
             e.step(order[k], follow(order[0], order[1]) if k else 'follow', num(k + 1), CARE_ZERO)
 
-def show_direction(e, order):
-    i = e.R.randrange(len(order) - 1)
+SHOWN = {1: 1, 2: 1, 3: 1}       # how many times "next" is shown before the questions, by level
+
+def show_direction(e, order, times=1):
+    times = min(times, len(order) - 1)
+    i = e.R.randrange(len(order) - times)
     e.step(order[i], 'follow', W['this'], CARE_ZERO)
-    e.step(order[i + 1], follow(order[i], order[i + 1]), W['next'], CARE_ZERO)
+    for j in range(i, i + times):
+        e.step(order[j + 1], follow(order[j], order[j + 1]), W['next'], CARE_ZERO)
 
 def ask_neighbour(e, order, name, split=False, kind='neighbour'):
     R, n = e.R, len(order)
@@ -200,7 +204,7 @@ def ep_explore(R, nq=5, level=3):
     if level == 3 and not two and R.random() < .25:
         row = remove(e, row, R.choice(row))
     order = row if R.random() < .5 else row[::-1]
-    show_direction(e, order)
+    show_direction(e, order, SHOWN[level])
     for _ in range(nq):
         u = R.random() if level == 3 else 0
         if u < .65: ask_neighbour(e, order, name)
@@ -241,12 +245,13 @@ def ep_events(R, split=False, nq=5):
     ask_count_questions(e, order, name, nq, split)
     return e
 
-def ask_count_questions(e, order, name, nq, split=False):
+def ask_count_questions(e, order, name, nq, split=False, row_order=None):
+    """row_order: order used for "next" and "previous", when it differs from the count's."""
     for _ in range(nq):
         u = e.R.random()
         if u < .45: ask_position(e, order, name)
         elif u < .85: ask_distance(e, order, name, split=split)
-        else: ask_neighbour(e, order, name, split=split)
+        else: ask_neighbour(e, row_order or order, name, split=split)
 
 def ep_counted(R, scramble=False, nq=5):
     """Counted rows: short rows only, view always given after exploring, nothing ever removed."""
@@ -256,9 +261,12 @@ def ep_counted(R, scramble=False, nq=5):
     name = dict(zip(row, names_for(R, n)))
     explore_row(e, row, name)
     order = row if R.random() < .5 else row[::-1]
-    if scramble: order = R.sample(row, n)
+    row_order = order
+    # Numbers are scrambled but "next" is not. The count still starts at an end, as in 'rows', since
+    # otherwise nothing would tell the learner which way "next" runs.
+    if scramble: order = order[:1] + R.sample(order[1:], n - 1)
     give_view(e, order, R.choice(['stated', 'shown']))
-    ask_count_questions(e, order, name, nq)
+    ask_count_questions(e, order, name, nq, row_order=row_order)
     return e
 
 def training_episode(R, cond, stage, level=None):
@@ -272,7 +280,7 @@ def training_episode(R, cond, stage, level=None):
     else:
         u = R.random()
         has_rows = cond not in ('events', 'events-split')
-        if u < .15: e = ep_recite(R, split, scramble=cond == 'no-list')
+        if u < .15: e = ep_recite(R, split, scramble=cond == 'no-recitation')
         elif u < .55 or not has_rows: e = ep_events(R, split)
         else: e = ep_counted(R, scramble=cond == 'scrambled')
     if cond == 'no-motor':
