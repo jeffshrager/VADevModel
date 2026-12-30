@@ -1,0 +1,46 @@
+100 0 0s {'naming': 0.0, 'naming-delayed': 0.0, 'neighbour': 0.01, 'beside': 0.03}
+100 250 53s {'naming': 0.0, 'naming-delayed': 0.0, 'neighbour': 0.2, 'beside': 0.31}
+  ping 21:01:37 100 60s step 278 loss 1.979
+100 500 107s {'naming': 0.05, 'naming-delayed': 0.03, 'neighbour': 0.19, 'beside': 0.29}
+  ping 21:02:37 100 120s step 558 loss 1.858
+100 750 161s {'naming': 0.09, 'naming-delayed': 0.08, 'neighbour': 0.14, 'beside': 0.32}
+  ping 21:03:37 100 180s step 835 loss 1.879
+100 1000 215s {'naming': 0.18, 'naming-delayed': 0.08, 'neighbour': 0.18, 'beside': 0.29}
+  ping 21:04:38 100 240s step 1117 loss 1.744
+100 1250 268s {'naming': 0.74, 'naming-delayed': 0.12, 'neighbour': 0.18, 'beside': 0.28}
+  ping 21:05:38 100 300s step 1400 loss 1.743
+100 1500 321s {'naming': 0.79, 'naming-delayed': 0.02, 'neighbour': 0.17, 'beside': 0.28}
+  ping 21:06:38 100 361s step 1680 loss 1.781
+100 1750 375s {'naming': 0.82, 'naming-delayed': 0.05, 'neighbour': 0.2, 'beside': 0.28}
+  ping 21:07:38 100 421s step 1957 loss 1.798
+100 2000 430s {'naming': 0.85, 'naming-delayed': 0.07, 'neighbour': 0.16, 'beside': 0.28}
+  ping 21:08:38 100 481s step 2234 loss 1.685
+100 2250 484s {'naming': 0.85, 'naming-delayed': 0.07, 'neighbour': 0.18, 'beside': 0.29}
+100 2500 537s {'naming': 0.87, 'naming-delayed': 0.03, 'neighbour': 0.2, 'beside': 0.31}
+  ping 21:09:38 100 541s step 2512 loss 1.719
+100 2750 591s {'naming': 0.88, 'naming-delayed': 0.02, 'neighbour': 0.23, 'beside': 0.31}
+  ping 21:10:38 100 601s step 2795 loss 1.690
+100 3000 644s {'naming': 0.88, 'naming-delayed': 0.02, 'neighbour': 0.18, 'beside': 0.26}
+  ping 21:11:38 100 661s step 3075 loss 1.817
+100 3250 698s {'naming': 0.88, 'naming-delayed': 0.03, 'neighbour': 0.17, 'beside': 0.24}
+  ping 21:12:38 100 721s step 3352 loss 1.696
+100 3500 754s {'naming': 0.9, 'naming-delayed': 0.07, 'neighbour': 0.19, 'beside': 0.31}
+  ping 21:13:38 100 781s step 3623 loss 1.668
+100 3750 808s {'naming': 0.9, 'naming-delayed': 0.01, 'neighbour': 0.15, 'beside': 0.29}
+  ping 21:14:39 100 841s step 3906 loss 1.655
+100 4000 861s {'naming': 0.89, 'naming-delayed': 0.0, 'neighbour': 0.16, 'beside': 0.31}
+  ping 21:15:39 100 901s step 4185 loss 1.698
+100 4250 915s {'naming': 0.93, 'naming-delayed': 0.01, 'neighbour': 0.14, 'beside': 0.25}
+  ping 21:16:39 100 962s step 4439 loss 1.766
+100 4500 975s {'naming': 0.92, 'naming-delayed': 0.0, 'neighbour': 0.16, 'beside': 0.27}
+  ping 21:17:39 100 1022s step 4696 loss 1.634
+100 4750 1034s {'naming': 0.92, 'naming-delayed': 0.0, 'neighbour': 0.17, 'beside': 0.28}
+  ping 21:18:39 100 1082s step 4959 loss 1.725
+100 5000 1091s {'naming': 0.92, 'naming-delayed': 0.01, 'neighbour': 0.18, 'beside': 0.33}
+  ping 21:19:39 100 1142s step 5232 loss 1.674
+100 5250 1146s {'naming': 0.92, 'naming-delayed': 0.01, 'neighbour': 0.19, 'beside': 0.3}
+100 5500 1201s {'naming': 0.92, 'naming-delayed': 0.0, 'neighbour': 0.18, 'beside': 0.31}
+  ping 21:20:39 100 1202s step 5502 loss 1.690
+100 5750 1257s {'naming': 0.91, 'naming-delayed': 0.01, 'neighbour': 0.22, 'beside': 0.29}
+  ping 21:21:40 100 1262s step 5771 loss 1.634
+100 6000 1310s {'naming': 0.92, 'naming-delayed': 0.01, 'neighbour': 0.19, 'beside': 0.34}

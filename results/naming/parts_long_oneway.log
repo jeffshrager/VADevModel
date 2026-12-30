@@ -1,0 +1,37 @@
+oneway 0 0s 0.00
+oneway 200 38s 0.21
+  ping 21:27:06 oneway 60s step 316 loss 2.154
+oneway 400 77s 0.24
+oneway 600 117s 0.24
+  ping 21:28:06 oneway 120s step 619 loss 2.007
+oneway 800 156s 0.30
+  ping 21:29:06 oneway 180s step 926 loss 1.830
+oneway 1000 195s 0.86
+oneway 1200 240s 0.99
+  ping 21:30:06 oneway 241s step 1201 loss 1.531
+oneway 1400 281s 0.99
+  ping 21:31:07 oneway 301s step 1503 loss 1.513
+oneway 1600 320s 1.00
+oneway 1800 359s 1.00
+  ping 21:32:07 oneway 361s step 1809 loss 1.515
+oneway 2000 398s 1.00
+  ping 21:33:07 oneway 421s step 2116 loss 1.482
+oneway 2200 438s 1.00
+oneway 2400 477s 1.00
+  ping 21:34:07 oneway 481s step 2423 loss 1.475
+oneway 2600 516s 1.00
+  ping 21:35:07 oneway 541s step 2732 loss 1.461
+oneway 2800 555s 1.00
+oneway 3000 593s 1.00
+  ping 21:36:07 oneway 601s step 3042 loss 1.471
+oneway 3200 632s 1.00
+  ping 21:37:07 oneway 662s step 3353 loss 1.464
+oneway 3400 671s 1.00
+oneway 3600 710s 1.00
+  ping 21:38:07 oneway 722s step 3661 loss 1.499
+oneway 3800 749s 1.00
+  ping 21:39:08 oneway 782s step 3971 loss 1.475
+oneway 4000 788s 1.00
+oneway 4200 826s 1.00
+  ping 21:40:08 oneway 842s step 4282 loss 1.448
+oneway 4400 865s 1.00

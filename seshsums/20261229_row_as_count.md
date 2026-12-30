@@ -2,7 +2,7 @@
 
 ## Where things stand
 
-**There is no evidence of View Application (VA) yet.** The world, learner, tests and training code are built. The pilot failed its check on ordinary skills: the learner does not connect what an object looks like with its name. That has to be fixed before the main runs. Predictions have not been written or committed.
+**There is no evidence of View Application (VA) yet.** The world, learner, tests and training code are built. The pilot failed its check on ordinary skills: the learner did not connect what an object looks like with its name. Naming has since been repaired; "next" and "previous" are partly repaired. The pilot has to be rerun before the main runs. Predictions have not been written or committed.
 
 ## Decisions
 
@@ -42,13 +42,25 @@ Row figures are for the stated signal, from `results/pilot/rescored_*.json`. Oth
 2. **The first naming trial was invalid.** A bug repeated one test item 300 times. It was stopped, fixed and restarted. The main runner was checked and does not have this bug.
 3. **10,000 steps was too short.** "Next" and "previous" only began to improve after about 5,000 steps of language, after the short runs had moved on.
 
-## In progress
+## After the pilot: repairing the language stage
 
-Three attempts to teach naming, language stage only (`results/naming/try.py`): (A) more naming questions, (B) A plus simple naming scenes, (C) B with a stronger visual signal. **At 3,500-4,000 of 5,000 steps none had learned to name.**
+All of these were flaws in the scenes, not limits of the learner. Logs and scripts are in `results/naming/`.
+
+| Problem | Cause | Repair | Result |
+|---|---|---|---|
+| Naming at chance | The object vanished before "is" was said | Keep it in view in some cases | 88-92% in the full language stage |
+| Recalling a name a moment later, 1-4% | No easier version to build on | Also name objects at once, on sight | 93% in the full language stage (one learner) |
+| "Next" stuck near 65% in simple scenes | Following the caregiver gave no feeling of left or right | The learner now feels the direction it moves | 100% in simple scenes with the row walked once |
+
+The first three naming trials (A, B, C) kept the vanishing object and ended at 4-8%.
+
+**Still open when this was written:** "next" with the row seen in two pieces, and "next" in the full language stage. Both were still training.
+
+A first draft of the paper is in `paper/`, with no results.
 
 ## Next steps
 
-1. Get naming to work. If more experience is not enough, look at the learner itself: start with naming scenes alone, to see whether it can match looks at all.
+1. Confirm that "next" and "previous" are learned in the full language stage.
 2. End the language stage when naming, "next" and "previous" are learned, not at a fixed step.
 3. Rerun the pilot, then commit `PREDICTIONS.md`, then start the main runs on new replicates.
 4. Check the 28 unchecked summaries in `related.bib`, and confirm the title of Shrager (1989).

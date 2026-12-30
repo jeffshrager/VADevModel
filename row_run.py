@@ -12,7 +12,7 @@ from row_model import RowLearner, loss_fn
 
 BATCH = 64
 # name: (test, options). 'stated'/'shown' versions are made of everything in COUNT.
-SKILLS = {k: (k, {}) for k in ('neighbour', 'beside', 'naming', 'recite', 'more', 'events-position', 'events-distance')}
+SKILLS = {k: (k, {}) for k in ('neighbour', 'beside', 'naming', 'naming-delayed', 'recite', 'more', 'events-position', 'events-distance')}
 COUNT = {'position': ('position', {}), 'distance': ('distance', {}), 'reversal': ('reversal', {}),
          'removed': ('removed', {}), 'removed-before': ('removed-before', {}),
          'position-long': ('position', dict(length=8)), 'distance-long': ('distance', dict(length=8)),

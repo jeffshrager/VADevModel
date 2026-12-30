@@ -1,0 +1,4 @@
+lowlr 0 0s first-question naming 0.21 (chance 0.24)
+lowlr 200 35s first-question naming 0.20 (chance 0.24)
+  ping 20:59:03 lowlr 60s step 351 loss 1.039
+lowlr 400 69s first-question naming 0.22 (chance 0.24)

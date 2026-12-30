@@ -1,0 +1,36 @@
+bothways 0 0s 0.00
+bothways 200 41s 0.18
+  ping 21:27:06 bothways 60s step 294 loss 1.976
+bothways 400 83s 0.20
+  ping 21:28:06 bothways 120s step 578 loss 1.848
+bothways 600 125s 0.22
+bothways 800 167s 0.23
+  ping 21:29:06 bothways 180s step 861 loss 1.807
+bothways 1000 213s 0.27
+  ping 21:30:06 bothways 240s step 1117 loss 1.793
+bothways 1200 259s 0.33
+  ping 21:31:06 bothways 301s step 1397 loss 1.608
+bothways 1400 302s 0.70
+bothways 1600 344s 0.61
+  ping 21:32:06 bothways 361s step 1682 loss 1.547
+bothways 1800 386s 0.63
+  ping 21:33:07 bothways 421s step 1967 loss 1.537
+bothways 2000 428s 0.61
+bothways 2200 470s 0.65
+  ping 21:34:07 bothways 481s step 2253 loss 1.522
+bothways 2400 512s 0.63
+  ping 21:35:07 bothways 541s step 2541 loss 1.532
+bothways 2600 554s 0.61
+bothways 2800 595s 0.66
+  ping 21:36:07 bothways 601s step 2829 loss 1.525
+bothways 3000 637s 0.62
+  ping 21:37:07 bothways 661s step 3118 loss 1.531
+bothways 3200 678s 0.64
+bothways 3400 721s 0.65
+  ping 21:38:07 bothways 721s step 3404 loss 1.515
+bothways 3600 762s 0.63
+  ping 21:39:07 bothways 782s step 3692 loss 1.535
+bothways 3800 804s 0.67
+  ping 21:40:07 bothways 842s step 3983 loss 1.527
+bothways 4000 845s 0.65
+bothways 4200 887s 0.63

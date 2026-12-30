@@ -58,10 +58,11 @@ class Episode:
             v = s.vec[obj] + NOISE * np.array([s.R.gauss(0, 1) for _ in range(D)], np.float32)
         s.look.append(v); s.move.append(M[move]); s.word.append(word); s.care.append(care)
 
-    def ask(s, words, answers, kind, **info):
-        """Words of the question, then the answer. Nothing is seen, so no stepping along the row."""
+    def ask(s, words, answers, kind, seen=None, **info):
+        """Words of the question, then the answer. Nothing is seen, so no stepping along the row,
+        except in naming, where the object named may stay in view (seen)."""
         for w in words:
-            s.step(word=w)
+            s.step(seen, word=w, care=CARE_NONE if seen is None else CARE_ZERO)
         s.q.append(dict(pos=len(s.word), ok=set(answers), kind=kind, asked=list(words), **info))
         s.step(word=s.R.choice(sorted(answers)))
 
@@ -106,6 +107,12 @@ def remove(e, seq, o):
     e.step(o, 'remove')
     return [x for x in seq if x != o]
 
+def follow(a, b):
+    """The learner's own movement when following the caregiver from a to b: along a row it is felt
+    as left or right; sounds and loose objects have no direction."""
+    if a[0] != b[0] or a[0] in ('s', 'b'): return 'follow'
+    return 'right' if b[1] > a[1] else 'left'
+
 def give_view(e, order, signal, wording='is'):
     """order: the things to be counted, first to last."""
     if signal == 'stated':
@@ -115,12 +122,12 @@ def give_view(e, order, signal, wording='is'):
         e.step(order[0], 'follow', W['start'], CARE_ZERO)
     else:
         for k in (0, 1):
-            e.step(order[k], 'follow', num(k + 1), CARE_ZERO)
+            e.step(order[k], follow(order[0], order[1]) if k else 'follow', num(k + 1), CARE_ZERO)
 
 def show_direction(e, order):
     i = e.R.randrange(len(order) - 1)
     e.step(order[i], 'follow', W['this'], CARE_ZERO)
-    e.step(order[i + 1], 'follow', W['next'], CARE_ZERO)
+    e.step(order[i + 1], follow(order[i], order[i + 1]), W['next'], CARE_ZERO)
 
 def ask_neighbour(e, order, name, split=False, kind='neighbour'):
     R, n = e.R, len(order)
@@ -129,6 +136,16 @@ def ask_neighbour(e, order, name, split=False, kind='neighbour'):
     if i > 0: opts += [('previous', -1), ('before', -1)]
     w, d = R.choice(opts)
     e.ask([W[w + '2' if split else w], name[order[i]]], [name[order[i + d]]], kind)
+
+def ask_name(e, things, name):
+    """Three equally common forms: named at once ("this: dax"); "this is dax" with the object in
+    view; and "this is dax" with the object gone, so the name must be recalled a moment later, as
+    it must be when a count starts. Without the first form, the last is not learned."""
+    R = e.R; o = R.choice(things); form = R.randrange(3); seen = o if form == 1 else None
+    e.step(o, 'follow', W['this'], CARE_ZERO)
+    if form == 0: return e.ask([], [name[o]], 'naming-at-once')
+    if R.random() < .8: e.ask([W['is']], [name[o]], 'naming', seen, kept=seen is not None)
+    else: e.ask([W['is'], W['not']], [name[x] for x in things if x != o], 'not-naming', seen)
 
 def ask_beside(e, order, name, **info):
     i = e.R.randrange(len(order))
@@ -149,6 +166,14 @@ def ask_distance(e, order, name, lo=1, split=False, **info):
 
 
 # ---------------------------------------------------------------- training episodes
+
+def ep_name(R, nq=6):
+    """A few objects, not in a row, shown and named."""
+    e = Episode(R); things = [('b', i) for i in range(R.randrange(3, 7))]
+    name = dict(zip(things, names_for(R, len(things))))
+    for o in things: e.step(o, 'follow', name[o], CARE_ZERO)
+    for _ in range(nq): ask_name(e, things, name)
+    return e
 
 def ep_explore(R, nq=5):
     e = Episode(R)
@@ -174,10 +199,7 @@ def ep_explore(R, nq=5):
         if u < .65: ask_neighbour(e, order, name)
         elif u < .8: ask_beside(e, order, name)
         else:
-            o = R.choice(order)
-            e.step(o, 'follow', W['this'], CARE_ZERO)
-            if R.random() < .8: e.ask([W['is']], [name[o]], 'naming')
-            else: e.ask([W['is'], W['not']], [name[x] for x in order if x != o], 'not-naming')
+            ask_name(e, order, name)
     return e
 
 def ep_recite(R, split=False, scramble=False):
@@ -238,7 +260,7 @@ def training_episode(R, cond, stage):
     if stage == 'mix':                                # same totals as stage 1 then stage 2
         stage = 1 if R.random() < STAGE1_SHARE else 2
     if stage == 1 or R.random() < .3:
-        e = ep_explore(R)
+        e = ep_name(R) if R.random() < .3 else ep_explore(R)
     else:
         u = R.random()
         has_rows = cond not in ('events', 'events-split')
@@ -261,10 +283,10 @@ LO = 3      # position 1 is shown by "start"; 1 and 2 are both spoken in the sho
 def probe(R, test, signal='stated', length=None, split=False, early=False):
     """One episode per item, except reversal and distance: the same row counted from each end.
     Only the LAST question of an episode is scored, and it is the only one about the count."""
-    if test in ('neighbour', 'beside', 'naming'):
+    if test in ('neighbour', 'beside', 'naming', 'naming-delayed'):
         while True:
-            e = ep_explore(R, nq=1)
-            if e.q[-1]['kind'] == test: return [e]
+            e = ep_explore(R, nq=1); q = e.q[-1]
+            if q['kind'] == test.split('-')[0] and q.get('kept', True) == (test != 'naming-delayed'): return [e]
     if test in ('recite', 'more'):
         while True:
             e = ep_recite(R, split)
@@ -360,16 +382,17 @@ class Reading:
             mv, w, c = MOVES[e.move[t]], e.word[t], e.care[t]
             o = s.ident(e.look[t]) if np.abs(e.look[t]).sum() > 0 else None
             if w == W['not']: s.neg = True
-            if mv in ('left', 'right') and prev is not None:
+            led = w in (W['this'], W['next'], W['start'], num(1), num(2)) and o is not None
+            if mv in ('left', 'right') and prev is not None and not led:
                 s.links.add((prev, o) if mv == 'right' else (o, prev))
             if mv == 'event': s.series.append(o)
             if mv in ('left', 'right', 'jump', 'event') and is_name(w): pend.append((o, c - CARE_ZERO, w))
             if mv == 'remove': s.gone = o
-            if mv == 'follow':
+            if led:
                 if w in (W['start'], num(1)): s.first = o
                 if w in (num(2), W['next']): s.second = o
                 if w == W['this']: s.first = o
-            prev = o if mv in ('left', 'right', 'jump') else None
+            prev = o if mv in ('left', 'right', 'jump') and not led else None
         s.right = dict(s.links); s.left = {b: a for a, b in s.links}
         for _ in range(2):
             for o, off, w in pend:

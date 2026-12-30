@@ -14,6 +14,7 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 | `test_row_world.py` | Checks, including that no scripted shortcut passes the key tests |
 | `PLAN.md` | The approved design |
 | `PREDICTIONS.md` | Not written yet. To be committed before the main runs |
+| `paper/` | The paper, in progress. Red marks are to do; blue marks are claims not yet checked against their source |
 | `related.bib` | Annotated bibliography. Check each entry's `summarybasis` before relying on its summary |
 | `results/` | Scores and logs (trained models are not in the repository) |
 | `seshsums/` | Session summaries. Start with the latest |

@@ -1,0 +1,4 @@
+oneway 0 0s 0.00
+oneway 200 38s 0.21
+  ping 21:23:55 oneway 60s step 316 loss 2.154
+oneway 400 77s 0.24

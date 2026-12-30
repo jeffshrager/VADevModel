@@ -1,0 +1,5 @@
+direct 0 0s first-question naming 0.24 (chance 0.24)
+direct 200 28s first-question naming 0.99 (chance 0.24)
+direct 400 55s first-question naming 1.00 (chance 0.24)
+  ping 20:59:03 direct 60s step 436 loss 0.786
+direct 600 83s first-question naming 1.00 (chance 0.24)

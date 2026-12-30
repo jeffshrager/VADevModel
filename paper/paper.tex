@@ -1,0 +1,164 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{amsmath,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% ---- Drafting marks. Both print in colour; nothing should remain when the paper is done.
+\newcommand{\todo}[1]{\textcolor{red}{[TO DO: #1]}}
+\renewcommand{\check}[1]{\textcolor{blue}{#1}\textsuperscript{\textcolor{blue}{?}}}  % claim not yet checked against its source
+
+\title{Seeing a Row as a Count:\\ Can View Application Develop in a Small Perceptual-Motor Learner?}
+\author{Jeff Shrager}
+\date{Draft, stage 1 --- December 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+In View Application (VA), a learner takes an abstract schema, treats the thing at hand \emph{as an instance of it}, and rebuilds its theory in the schema's terms. How a mind could come to do this has been left open. We ask whether VA can develop in a small network that has no mechanism for it, given perceptual, motor, language and joint-attention experience. The test case is seeing a row as a count. The learner knows a row of objects by which is next to which, and knows counting from elsewhere. Told ``this is count,'' or shown someone beginning to count, does it rebuild the row as a count? We describe the world, the learner, and a set of tests that known shortcuts fail.
+\todo{Results. None yet: the main experiment has not been run.}
+\end{abstract}
+
+\section{Introduction}
+
+A child who can say ``one, two, three'' and who can find their way along a row of blocks does not yet necessarily see that the blocks can be \emph{counted}. When they do see it, the row is not merely compared with the count list. It becomes a count: each block has a number, one end is the start, and taking a block away changes the numbers of the blocks beyond it. Nothing about the blocks has changed, and the old facts about which is next to which still hold, but they now mean more.
+
+This is an example of \emph{View Application} \cite{shrager1987}. VA was proposed to explain how people work out a complex device without instruction \cite{shragerklahr1986}. In VA the learner treats the device as an instance of an abstract schema, a \emph{view}, and reorganizes its theory accordingly. This keeps the search through possible theories fast and coherent.
+
+The original account was symbolic, and it leaves two questions. First, a view and a theory must have some terms in common before one can be applied to the other, yet interesting views often seem to share none. Later work proposed that perception supplies the common ground \cite{shrager1989,shrager1990}. Second, where does the ability to apply views come from? Our hypothesis is that it develops in the first years of life through a rich combination of perception, action, language, and interaction with caregivers.
+
+``A rich combination'' is compatible with almost any result unless it is made to run. We therefore build a small learner that has these streams of experience but no mechanism for VA, and ask three questions:
+\begin{enumerate}
+\item Does it come to apply a view to something the view has never been applied to?
+\item Which experiences does this depend on?
+\item Does shared relational language, such as ``next,'' carry a view from one domain to another?
+\end{enumerate}
+
+\section{View Application and its relatives}
+
+\paragraph{Analogy.} In structure mapping \cite{gentner1983}, relations are mapped from a base domain to a target domain. The two remain separate: the result is that one is \emph{like} the other. In VA the view becomes part of the theory: the thing \emph{is} an instance of it.
+
+\paragraph{Blending.} Conceptual blending \cite{fauconnier1998} combines mental spaces into a new one. VA is asymmetric: the view reorganizes the theory, and not the reverse.
+
+\paragraph{Class inclusion.} \check{Glucksberg and Keysar argue that metaphors are understood as statements of class inclusion rather than as implicit similes} \cite{glucksberg1990}. Of these accounts, this is perhaps the closest to the ``is'' of VA.
+
+\paragraph{Bootstrapping number.} \check{Carey proposes that children first learn the count list as an ordered but largely meaningless sequence, which is later given meaning} \cite{carey2009}. \check{Children can recite and count before they understand what counting tells them} \cite{wynn1990}. Applying the count list to a row is a small, testable step of this kind.
+
+\paragraph{Models of counting.} Networks have learned to count by pointing to each item and saying the next number \cite{fang2018}, and to perform several counting tasks from demonstration \cite{sabathiel2020}. These models are trained on counting objects. Our central condition asks something different: whether counting learned elsewhere can be applied to a row when no row has ever been counted.
+
+\paragraph{Reorganizing knowledge.} \check{A single new fact can lead people and networks to join two known orderings into one} \cite{nelli2023}. A caution comes from transformers given neighbouring pairs in context: they tend to match and copy instead of inferring the whole order, unless pretrained on structured tasks \cite{geerts2025}.
+
+\todo{Views as a family: next-to, named sequence, numbered sequence, number line, grid. Include structural forms \cite{kemp2008} and number-line development \cite{siegleropfer2003,sieglerramani2008}.}
+
+\section{What counts as View Application}
+\label{sec:criteria}
+
+We say the learner has applied the count view to a row only if it passes three tests together:
+
+\begin{description}
+\item[Distance.] ``Three after dax'' is answered correctly, for the same row and the same object, when the row is counted from each end.
+\item[Reversal.] When the same row is counted from the other end, the object's number changes accordingly.
+\item[Unasked change.] When an object is removed from a counted row, the numbers beyond it shift, although no one has said so and this never happens to a counted row in training.
+\end{description}
+
+\noindent Old facts must also survive: what is next to what should not change when the row is counted. Other tests cover rows longer than any counted in training, a view given before the row is seen, a second row that is not counted, and wordings such as ``this is not count.''
+
+\section{The world}
+
+A scene is a row of five to eight objects, each with a new random appearance and a new name, so every row must be learned within its scene. Each moment carries four streams (Table~\ref{tab:streams}). The row is seen as two overlapping fragments, each walked in its own direction, and must be assembled.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+Stream & Content & Contribution \\ \midrule
+Perception & The one object in view & What things look like \\
+Motor & The learner's own last movement & Direction along a row \\
+Language & One word, or silence & Names, numbers, relations \\
+Joint attention & Where the caregiver is attending & What a word refers to \\
+\bottomrule
+\end{tabular}
+\caption{The four streams.}
+\label{tab:streams}
+\end{table}
+
+\paragraph{Joint attention.} A word names what the \emph{caregiver} is attending to. While a row is explored, this is often the neighbour of the object the learner is looking at.
+
+\paragraph{Relational language.} ``Next'' depends on which way the caregiver is going, not on left or right. The caregiver looks at one object (``this''), moves to its neighbour (``next''), and the learner follows, feeling its own movement.
+
+\paragraph{How a view is signalled.} It is either \emph{stated} (``this is count,'' then ``start,'' looking at one end) or only \emph{shown} (``one,'' ``two,'' while looking at the first two objects). ``Is'' is learned from ordinary naming (``this is dax''), so it can apply any view.
+
+\section{The learner}
+
+The learner is a small causal transformer (4 layers, 128 units, about 820,000 parameters) trained only to predict the next moment in every stream. Nothing in it refers to rows, counts, or views. Learning rates are uniform across layers. The developmental wave of plasticity studied by Shrager and Johnson \cite{shragerjohnson1996} is left for later work.
+
+\section{Experience and conditions}
+
+The learner first acquires language: naming, exploring rows, and relational words, with no numbers. It then also hears the count list recited and hears sounds being counted. Conditions differ in what else it experiences (Table~\ref{tab:conditions}).
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lp{0.36\textwidth}p{0.38\textwidth}@{}}
+\toprule
+Condition & Experience & Question \\ \midrule
+Events & Counts sounds, never a row & Does VA arise without being shown? \\
+Events, split words & The same, with different words for ``next'' in the count list & Do shared words carry the view? \\
+Rows & Also counts rows of 5--6 objects & Does practised VA extend further? \\
+Scrambled & Rows, numbered in random order & Control: same words, no usable view \\
+Mixed language & Rows, no separate language stage & Must language come first? \\
+Stream removed & Rows, with motor, joint attention, or count list scrambled & Which combinations matter? \\
+\bottomrule
+\end{tabular}
+\caption{Conditions.}
+\label{tab:conditions}
+\end{table}
+
+\todo{Fix the length of the language stage once its final form is settled.}
+
+\section{Checking the tests}
+
+We checked the tests with scripted solvers that read only what the learner receives (Table~\ref{tab:solvers}). An ideal observer must pass every test, and no solver lacking part of the view may pass the three key tests together.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Solver & Position & Distance & Reversal & Unasked change \\ \midrule
+Ideal observer & 1.00 & 1.00 & 1.00 & 1.00 \\
+Guessing & 0.25 & 0.04 & 0.04 & 0.24 \\
+Neighbours, no direction or number & 0.25 & 0.00 & 0.04 & 0.24 \\
+Count list only & 0.25 & 0.04 & 0.04 & 0.24 \\
+Direction, no number & 0.25 & 0.00 & 0.04 & 0.24 \\
+Row and number, no direction & 0.58 & 0.23 & 0.26 & 0.55 \\
+Copies the last word of the right kind & 0.25 & 0.00 & 0.04 & 0.24 \\
+Ideal, but ignores removal & 1.00 & 1.00 & 1.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Proportion correct for scripted solvers, stated signal, 1,500 items per cell. Distance and reversal require correct answers for the row counted from both ends.}
+\label{tab:solvers}
+\end{table}
+
+This check mattered, and our first version of it was incomplete. An earlier distance test asked about a row counted from one end only. During the pilot we added a solver that knows the row and the meaning of ``three,'' but not which way the count runs. It scored 93\% on that test, because in a short row usually only one object is that far away. A pilot learner scored 50\% on that test and essentially zero on the corrected one, which asks about both ends.
+
+\section{Predictions}
+
+\todo{Commit before the main runs and copy here unchanged. Say which were revised during pilot work, and why.}
+
+\section{Results}
+
+\todo{No results yet. Pilot learners served only to debug the world and are not evidence for or against VA.}
+
+\section{Discussion}
+
+\todo{After the results. Points to cover: ``is'' versus ``like''; whether a view built by VA can itself be applied, giving the number line and the grid; cortical development; limits of learning a row within a single scene.}
+
+\section*{Code}
+Code, plan and session notes: \url{https://github.com/jeffshrager/VADevModel}.
+
+\bibliographystyle{plain}
+\bibliography{../related}
+\end{document}
