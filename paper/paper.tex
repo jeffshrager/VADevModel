@@ -3,7 +3,8 @@
 \usepackage[T1]{fontenc}
 \usepackage{geometry}
 \geometry{margin=1in}
-\usepackage{amsmath,booktabs,graphicx,xcolor}
+\usepackage{amsmath,booktabs,graphicx,xcolor,tikz}
+\usetikzlibrary{arrows.meta,calc}
 \usepackage[hidelinks]{hyperref}
 
 % ---- Drafting marks. Both print in colour; nothing should remain when the paper is done.
@@ -52,6 +53,8 @@ The original account was symbolic, and it leaves two questions. First, a view an
 
 \paragraph{Reorganizing knowledge.} \check{A single new fact can lead people and networks to join two known orderings into one} \cite{nelli2023}. A caution comes from transformers given neighbouring pairs in context: they tend to match and copy instead of inferring the whole order, unless pretrained on structured tasks \cite{geerts2025}.
 
+\paragraph{Learning by prediction.} Our learner is trained only to predict what comes next. It shares this starting point with joint-embedding predictive architectures (JEPA), which learn without labels by predicting the missing parts of an image or video \cite{assran2023}. They predict their own learned representations of those parts, while ours predicts the input itself. Garrido et al.\ ask a question close to ours, whether an ability that was not built in can emerge from prediction. They report that some intuitive physics, such as object permanence, emerges when video is predicted in a learned representation space, but much less when pixels are predicted \cite{garrido2025}. Whether that difference matters in a world as simple as ours is open.
+
 \todo{Views as a family: next-to, named sequence, numbered sequence, number line, grid. Include structural forms \cite{kemp2008} and number-line development \cite{siegleropfer2003,sieglerramani2008}.}
 
 \section{What counts as View Application}
@@ -66,6 +69,19 @@ We say the learner has applied the count view to a row only if it passes three t
 \end{description}
 
 \noindent Old facts must also survive: what is next to what should not change when the row is counted. Other tests cover rows longer than any counted in training, a view given before the row is seen, a second row that is not counted, and wordings such as ``this is not count.''
+
+\section{The course of the experiment}
+
+Figure~\ref{fig:phases} shows the proposed phases. The learner first has rows and counting as separate things. It is then given a new row and told, or shown, that this is a count. The question is what it does with that. Eventually we want to know whether it comes to apply the view with no one suggesting it.
+
+\begin{figure}[ht]
+\centering
+\input{phases}
+\caption{The phases, with the question each one answers on the right. A learner follows either 2a or 2b, according to its condition. The controls are variants of 2b (Table~\ref{tab:conditions}); the learner that gets no separate language stage skips phase 1 and meets the same experience mixed together. This paper covers phases 1 to 3.}
+\label{fig:phases}
+\end{figure}
+
+Phases 3 and 4 differ in who chooses the view. In phase 3 the caregiver does, and the learner must work out what follows. In phase 4 the learner must also find the view, which is closer to what people do when they meet an unfamiliar device. Phase 4 is useful but not essential to the argument. There are at least two ways a learner could get there. It could learn to prompt itself, asking ``is this a count?'' as a deliberate, metacognitive skill. Or applying the view could become automatic with practice, as the caregiver's prompts are gradually withdrawn. We favour the second. \todo{Design phase 4. The test must look at what the learner does unasked, since a question about number itself suggests counting. It must also include things that should not be counted, so that a habit of always counting does not pass.}
 
 \section{The world}
 
@@ -99,6 +115,15 @@ Joint attention & Where the caregiver is attending & What a word refers to \\
 \paragraph{An example.} Table~\ref{tab:trace} shows everything the learner receives in one short test scene. The row is seen in two pieces, and at moment 3 the caregiver names an object the learner is not looking at. No one ever says what order the objects are in, that the row has five of them, or what number any of them has. To answer, the learner must join the two pieces, find the starting end, and count back from the object named. Similar traces of every kind of training scene, and of the main tests, are in the repository (\texttt{traces/scenes.md}). They are printed by the code that generates the learner's experience (\texttt{row\_trace.py}).
 
 \input{trace_example}
+
+\paragraph{What a letter stands for.} The learner receives no letters and no pictures. Figure~\ref{fig:looks} shows what it actually gets when it looks at the objects in Table~\ref{tab:trace}. An object is an arbitrary pattern of 16 numbers, with no shape, colour or other property that could hint at its name, place or number. Object D is seen twice, and the two glances are nearly but not exactly the same, so the learner must recognise it from the pattern. Inside the learner, the 16 numbers are mapped by learned weights to 128 units and added to the codes for the movement, the word and the caregiver's attention at that moment.
+
+\begin{figure}[ht]
+\centering
+\includegraphics{looks}
+\caption{What the learner sees at the first six moments of Table~\ref{tab:trace}. Each row is one glance: 16 numbers, coloured here from blue (negative) to red (positive) to make patterns easier to compare. Moments 1 and 3 are two glances at the same object, D.}
+\label{fig:looks}
+\end{figure}
 
 \paragraph{Questions.} The caregiver asks a question in words and then supplies the answer. Nothing is in view during a question about a row or a count, so the learner cannot step along the row to find the answer. Some naming questions keep the object in view.
 

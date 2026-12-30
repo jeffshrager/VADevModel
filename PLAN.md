@@ -134,4 +134,16 @@ If `rows` fails on longer rows, this learner has memorized counted rows and has 
 
 ## Later, not in this round
 
+**Internal-state test** (Jeff agreed 2026-12-30; prompted by the comparison with JEPA). Does hearing "this is count" reorganize how the learner represents the row, before anyone asks about a number?
+- Train a simple readout to recover each object's number from the learner's internal state, and compare states before and after the view is given.
+- Needs no new training of the learners, only saved ones.
+- Controls: the same readout on `scrambled` learners, on rows given no view, and on shuffled numbers, so that a readout that does the work itself is not mistaken for VA.
+- After a removal, does the readout shift without a question? This would be an internal version of the unasked-change test.
+- Run it after the main behavioural tests, and report it separately from the pass mark.
+
+**Applying the view unprompted** (phase 4 in the paper's figure). Useful, not critical (Jeff, 2026-12-30). A new row, and nobody mentions counting: does the learner begin to treat it as a count?
+- **Preferred route, automatic:** withdraw the prompt gradually during training: "this is count", then only "one, two", then only "one", then nothing.
+- **Other route, metacognitive:** the learner prompts itself. It already predicts words, so it could come to produce "this is count" and then respond to it.
+- **Tests:** look at what it does unasked, since a number question suggests the view. Use rows longer than those practised, and something never counted in training. Include things that should not be counted, so that always counting does not pass.
+
 Learner-chosen gaze; "is like" as a contrast to "is"; number line (can a view built by VA be applied as a view?); grid and 3D (does each level get cheaper than in a non-composing control?); cortical development; swapping internal states between views, which is the useful remnant of the older LLM proposal.

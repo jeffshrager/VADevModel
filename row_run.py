@@ -1,6 +1,10 @@
 """Train one learner in one condition and test it at regular snapshots.
 
-  python row_run.py CONDITION REPLICATE STEPS [--out runs/main]
+  python row_run.py language REPLICATE MOST_STEPS      the language stage, until its skills are learned
+  python row_run.py CONDITION REPLICATE STEPS          everything after, branching from that learner
+
+Conditions of one replicate share a language stage, so they start as the same learner. 'no-motor' and
+'no-joint' need their own (language ... --cond no-motor --match), run for the same number of steps.
 
 A replicate has its own experience and its own starting network, both set by REPLICATE.
 Test items are fixed per replicate and shared by all conditions, so conditions are compared
@@ -10,9 +14,12 @@ import torch, torch.nn as nn
 import row_world as w
 from row_model import RowLearner, loss_fn
 
-BATCH = 64
+BATCH, LR = 64, 1e-3
+LANGUAGE = ('naming', 'naming-delayed', 'beside', 'neighbour-inside')     # skills that end the language stage
+MASTERY = .85
+OWN_LANGUAGE = ('no-motor', 'no-joint')
 # name: (test, options). 'stated'/'shown' versions are made of everything in COUNT.
-SKILLS = {k: (k, {}) for k in ('neighbour', 'beside', 'naming', 'naming-delayed', 'recite', 'more', 'events-position', 'events-distance')}
+SKILLS = {k: (k, {}) for k in ('neighbour', 'neighbour-inside', 'beside', 'naming', 'naming-delayed', 'recite', 'more', 'events-position', 'events-distance')}
 COUNT = {'position': ('position', {}), 'distance': ('distance', {}), 'reversal': ('reversal', {}),
          'removed': ('removed', {}), 'removed-before': ('removed-before', {}),
          'position-long': ('position', dict(length=8)), 'distance-long': ('distance', dict(length=8)),
@@ -33,12 +40,14 @@ class Ping:
             s.last = now; print('  ping', time.strftime('%H:%M:%S'), s.label, f'{now - s.t0:.0f}s', *what, flush=True)
 
 
-def make_tests(rep, split, n):
+def make_tests(rep, split, n, only=None):
     out = {}
     def add(name, test, kw):
         R = random.Random(f'{rep}-{name}')
         out[name] = [w.probe(R, test, **kw) for _ in range(n)]
-    for k, (t, kw) in SKILLS.items(): add(k, t, dict(kw, split=split))
+    for k, (t, kw) in SKILLS.items():
+        if only is None or k in only: add(k, t, dict(kw, split=split))
+    if only is not None: return out
     for sig in ('stated', 'shown'):
         for k, (t, kw) in COUNT.items(): add(f'{k}/{sig}', t, dict(kw, signal=sig))
         if split: add(f'distance-listwords/{sig}', 'distance', dict(signal=sig, split=True))
@@ -77,37 +86,82 @@ def evaluate(model, tests, ping=lambda *a: None):
     model.train(); return out
 
 
-def run(cond, rep, steps, n_test=300, snaps=20, final=1000, log=print, gap=60):
-    torch.manual_seed(rep); R = random.Random(f'{rep}-experience')
-    m = RowLearner(); hist = []; split = cond == 'events-split'
-    tests = make_tests(rep, split, n_test)
-    opt = torch.optim.AdamW(m.parameters(), lr=1e-3, weight_decay=0.01)
-    sch = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1, (s + 1) / 200) * max(0.05, 1 - s / steps))
-    ping = Ping(f'{cond} {rep}', gap)
-    t0 = time.time(); first = int(w.STAGE1_SHARE * steps); every = max(1, steps // snaps)
-    for s in range(steps + 1):
-        if s == steps: tests = make_tests(f'{rep}-final', split, final)
-        if s % every == 0 or s == steps:
-            hist.append(dict(step=s, secs=time.time() - t0, **evaluate(m, tests, ping)))
-            h = hist[-1]; log(cond, rep, s, f"{h['secs']:.0f}s", *(f'{k}={h[k]:.2f}' for k in
-                ('neighbour', 'recite', 'events-position', 'events-distance', 'position/stated', 'distance/stated', 'reversal/stated', 'removed/stated')), flush=True)
-        if s == steps: break
-        stage = 'mix' if cond == 'mixed-language' else 1 if s < first else 2
-        x = {k: torch.from_numpy(v) for k, v in w.collate([w.training_episode(R, cond, stage) for _ in range(BATCH)]).items()}
-        loss = loss_fn(m(x), x)
-        opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(m.parameters(), 1.); opt.step(); sch.step()
-        ping(f'step {s + 1}/{steps} loss {loss.item():.3f}')
-    return hist, m
+def rate(s, lang, steps):
+    """Learning rate at step s: full through the language stage, then falling to a twentieth."""
+    return LR * min(1, (s + 1) / 200) * (1 if s < lang else max(.05, 1 - (s - lang) / max(1, steps)))
+
+
+def train(m, opt, R, cond, stage, s, lang, steps):
+    for g in opt.param_groups: g['lr'] = rate(s, lang, steps)
+    x = {k: torch.from_numpy(v) for k, v in w.collate([w.training_episode(R, cond, stage) for _ in range(BATCH)]).items()}
+    loss = loss_fn(m(x), x)
+    opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(m.parameters(), 1.); opt.step()
+    return loss.item()
+
+
+def fresh(rep):
+    torch.manual_seed(rep); m = RowLearner()
+    return m, torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=0.01)
+
+
+def language(rep, most, cond='rows', level=MASTERY, fixed=False, n_test=300, every=250, log=print, gap=60):
+    """The language stage. Ends when every skill in LANGUAGE reaches `level` on two tests running, or
+    at `most` steps. With fixed=True it always runs `most` steps (for learners matched to another)."""
+    m, opt = fresh(rep); R = random.Random(f'{rep}-experience'); ping = Ping(f'language {rep}', gap)
+    tests = {k: v for k, v in make_tests(rep, False, n_test, LANGUAGE + ('neighbour',)).items()}
+    hist, good, t0 = [], 0, time.time()
+    for s in range(most + 1):
+        if s % every == 0 or s == most:
+            h = dict(step=s, secs=time.time() - t0, rate=rate(s, most, 0), **evaluate(m, tests, ping)); hist.append(h)
+            log('language', cond, rep, s, f"{h['secs']:.0f}s", f"rate={h['rate']:.5f}", *(f'{k}={h[k]:.2f}' for k in tests), flush=True)
+            good = good + 1 if all(h[k] >= level for k in LANGUAGE) else 0
+            if s == most or (good == 2 and not fixed): break
+        loss = train(m, opt, R, cond, 1, s, most, 0); ping(f'step {s + 1} loss {loss:.3f}')
+    return dict(rep=rep, cond=cond, lang=s, mastered=good >= 2, level=level, hist=hist), m, opt
+
+
+def run(cond, rep, steps, start=None, lang=None, n_test=300, snaps=12, final=1000, log=print, gap=60):
+    """Everything after language. start: a saved language stage to branch from. 'mixed-language' has
+    none: it gets the same total experience, `lang` + `steps`, with language spread throughout."""
+    split = cond == 'events-split'; m, opt = fresh(rep); s0 = 0
+    if cond == 'mixed-language': w.STAGE1_SHARE = lang / (lang + steps)
+    else:
+        lang = s0 = start['lang']; m.load_state_dict(start['model']); opt.load_state_dict(start['opt'])
+    R = random.Random(f'{rep}-experience-2'); tests = make_tests(rep, split, n_test); hist = []
+    ping = Ping(f'{cond} {rep}', gap); t0 = time.time(); end = lang + steps; every = max(1, (end - s0) // snaps)
+    for s in range(s0, end + 1):
+        if s == end: tests = make_tests(f'{rep}-final', split, final)
+        if (s - s0) % every == 0 or s == end:
+            h = dict(step=s, secs=time.time() - t0, rate=rate(s, lang, steps), **evaluate(m, tests, ping)); hist.append(h)
+            log(cond, rep, s, f"{h['secs']:.0f}s", f"rate={h['rate']:.5f}", *(f'{k}={h[k]:.2f}' for k in
+                ('naming-delayed', 'neighbour-inside', 'recite', 'events-position', 'events-distance',
+                 *(f'{t}/{g}' for g in ('stated', 'shown') for t in ('position', 'distance', 'reversal', 'removed')))), flush=True)
+        if s == end: break
+        loss = train(m, opt, R, cond, 'mix' if cond == 'mixed-language' else 2, s, lang, steps)
+        ping(f'step {s + 1}/{end} loss {loss:.3f}')
+    return dict(rep=rep, cond=cond, lang=lang, steps=steps, hist=hist), m, opt
 
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser()
-    a.add_argument('cond', choices=w.CONDITIONS); a.add_argument('rep', type=int); a.add_argument('steps', type=int)
-    a.add_argument('--out', default='runs/pilot'); a.add_argument('--n', type=int, default=300)
+    a.add_argument('what', choices=['language'] + w.CONDITIONS); a.add_argument('rep', type=int)
+    a.add_argument('steps', type=int, help='for language, the most steps allowed')
+    a.add_argument('--out', default='runs/pilot2'); a.add_argument('--n', type=int, default=300)
     a.add_argument('--final', type=int, default=1000)
+    a.add_argument('--level', type=float, default=MASTERY, help='skill level that ends the language stage')
+    a.add_argument('--cond', default='rows', choices=['rows', 'no-motor', 'no-joint'],
+                   help='language only: these two conditions need their own language stage')
+    a.add_argument('--match', action='store_true', help='language only: run as long as the ordinary learner of this replicate')
     a.add_argument('--ping', type=float, default=60, help='seconds between keep-alive lines')
     a = a.parse_args(); torch.set_num_threads(1); os.makedirs(a.out, exist_ok=True)
-    hist, m = run(a.cond, a.rep, a.steps, a.n, final=a.final, gap=a.ping)
-    f = f'{a.out}/{a.cond}_r{a.rep}_s{a.steps}'
-    json.dump(dict(cond=a.cond, rep=a.rep, steps=a.steps, params=sum(p.numel() for p in m.parameters()), hist=hist), open(f + '.json', 'w'))
-    torch.save(m.state_dict(), f + '.pt')
+    stage = lambda c: f'{a.out}/language{"_" + c if c in OWN_LANGUAGE else ""}_r{a.rep}'
+    load = lambda c: torch.load(stage(c) + '.pt')
+    if a.what == 'language':
+        res, m, opt = language(a.rep, load('rows')['lang'] if a.match else a.steps, a.cond, a.level, a.match, a.n, gap=a.ping)
+        f = stage(a.cond)
+    else:
+        mixed = a.what == 'mixed-language'
+        res, m, opt = run(a.what, a.rep, a.steps, None if mixed else load(a.what), load('rows')['lang'] if mixed else None, a.n, final=a.final, gap=a.ping)
+        f = f'{a.out}/{a.what}_r{a.rep}_s{a.steps}'
+    json.dump(res, open(f + '.json', 'w'))
+    torch.save(dict(lang=res['lang'], model=m.state_dict(), opt=opt.state_dict()), f + '.pt')

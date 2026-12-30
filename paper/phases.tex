@@ -1,0 +1,25 @@
+% The phases figure. Included by paper.tex.
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=2.2mm]},
+  box/.style={draw=black!55, rounded corners=2pt, align=left, inner sep=6pt, fill=black!3},
+  test/.style={box, fill=blue!7, draw=blue!50!black},
+  later/.style={box, dashed, fill=white},
+  ask/.style={align=left, text width=4.3cm, text=black!70, anchor=west},
+  flow/.style={->, draw=black!60, line width=.7pt}]
+\node[box, text width=9.2cm] (one) at (0,0) {\textbf{1. Language, no numbers}\\ Explores rows. Learns names, ``is,'' ``next,'' ``previous.''};
+\node[box, text width=4.2cm, minimum height=2.25cm, anchor=north west] (apart) at ([yshift=-9mm]one.south west) {\textbf{2a. Row and count apart}\\ Recites the count list, counts \emph{sounds}, explores rows. No row is ever counted.};
+\node[box, text width=4.2cm, minimum height=2.25cm, anchor=north east] (practice) at ([yshift=-9mm]one.south east) {\textbf{2b. Rows counted too}\\ The same, and also counts \emph{short rows}, told ``this is count'' or shown.};
+\coordinate (mid) at ($(apart.south)!.5!(practice.south)$);
+\node[test, text width=9.2cm, anchor=north] (told) at ([yshift=-9mm]mid) {\textbf{3. Told or shown (tests only, no learning)}\\ A new row. Hears ``this is count; start,'' or only ``one, two.''\\ What is three after dax? From the other end? With one removed?};
+\node[later, text width=9.2cm, anchor=north] (self) at ([yshift=-9mm]told.south) {\textbf{4. Unprompted (later work)}\\ A new row. Nobody mentions counting.};
+\draw[flow] (one.south -| apart.north) -- (apart.north);
+\draw[flow] (one.south -| practice.north) -- (practice.north);
+\draw[flow] (apart.south) -- (apart.south |- told.north);
+\draw[flow] (practice.south) -- (practice.south |- told.north);
+\draw[flow, dashed] (told) -- (self);
+\node[ask] at ([xshift=5mm]one.east) {Are the words and the row in place?};
+\node[ask] at ([xshift=5mm]practice.east) {After 2a, passing phase 3 means a view was applied where it had never been. After 2b, it means a practised view was extended.};
+\node[ask] at ([xshift=5mm]told.east) {Does it rebuild the row as a count when someone else supplies the view?};
+\node[ask] at ([xshift=5mm]self.east) {Does it reach for the view by itself?};
+\end{tikzpicture}

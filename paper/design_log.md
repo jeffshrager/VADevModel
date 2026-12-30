@@ -55,3 +55,12 @@ Still before any main run.
 - The continuation restarted the learning rate at its full value, so "longer" and "learning rate restarted" are not separated. An uninterrupted run is needed to confirm the length.
 - Showing "next" more often gave slightly higher scores at 10,000 steps, but two learners are too few to tell. Not adopted.
 - Weakest point: with two rows in the scene, objects with two neighbours were at 83% and 78%.
+
+### 2026-12-30, morning: the runner
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 10 | The language stage ends when naming, delayed naming, "next to", and "next"/"previous" (two-neighbour objects) all reach 85% on two tests running. **85% is provisional** | The time needed varied between learners | Pilot learners' language skills |
+| 11 | Conditions of one replicate share a language stage and branch from the same learner. `no-motor` and `no-joint` have their own, of equal length; `mixed-language` gets the same total experience | Saves time, and conditions start out identical | Planning |
+| 12 | The learning rate stays at full value through the language stage, then falls steadily | With no fixed length, there is no end point to fall towards | Planning, and the restart noted above |
+| 13 | "Next"/"previous" for two-neighbour objects, and the learning rate, are logged at every test | The overall score hid the failure on direction | Pilot learners' errors |

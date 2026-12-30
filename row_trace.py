@@ -1,6 +1,6 @@
 """Print exactly what the learner receives, moment by moment, in readable form.
 
-  python row_trace.py      writes traces/scenes.md and paper/trace_example.tex
+  python row_trace.py      writes traces/scenes.md, paper/trace_example.tex, paper/looks.pdf
 
 Scenes come from the same functions that make the training and test scenes. Only the labels are
 added here: letters for objects, and made-up words for the 16 arbitrary names."""
@@ -126,9 +126,34 @@ Each scene is the first one the generator produces that shows the feature descri
             s += (f'\n**Counted from {"one end" if i == 0 else "the other end"}.**\n' if len(eps) > 1 else '') + f'\nReally there: {layout(e)}\n\n' + table(e)
     return s
 
+def example():
+    """The one test scene shown whole in the paper."""
+    return find(lambda R: w.probe(R, 'distance', 'stated', length=5), aside)[0]
+
+def looks_figure(path):
+    """The 16 numbers behind each letter, for the moments of the example when an object is seen on the walk."""
+    import matplotlib; matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    from matplotlib.colors import LinearSegmentedColormap
+    e = example(); L = labels(e)
+    ts = [t for t in range(len(e.word)) if w.MOVES[e.move[t]] in ('jump', 'left', 'right')]
+    X = np.stack([e.look[t] for t in ts]); top = 2.5
+    cmap = LinearSegmentedColormap.from_list('d', ['#1757ac', '#84b9f3', '#efefef', '#f2a3a3', '#b92f30'])
+    plt.rcParams.update({'font.family': 'sans-serif', 'font.size': 8, 'pdf.fonttype': 42})
+    fig, ax = plt.subplots(figsize=(6.5, 2.1))
+    ax.pcolormesh(X, cmap=cmap, vmin=-top, vmax=top, edgecolors='white', linewidth=1.5)
+    for i, row in enumerate(X):
+        for j, v in enumerate(row):
+            r, g, b, _ = cmap((v + top) / (2 * top))
+            ax.text(j + .5, i + .5, f'{v:.2f}'.replace('-', '\u2212'), ha='center', va='center', fontsize=6.3,
+                    color='white' if .299 * r + .587 * g + .114 * b < .5 else '#191919')
+    ax.invert_yaxis(); ax.xaxis.tick_top(); ax.tick_params(length=0, colors='#666666')
+    ax.set_xticks(np.arange(16) + .5, range(1, 17)); ax.set_yticks(np.arange(len(ts)) + .5, [f'Moment {t + 1}: {L[seen(e, e.look[t])]}' for t in ts])
+    for s in ax.spines.values(): s.set_visible(False)
+    fig.tight_layout(pad=.3); fig.savefig(path, metadata={'CreationDate': None}); plt.close(fig)
+
 def latex():
-    """One whole test scene for the paper."""
-    e = find(lambda R: w.probe(R, 'distance', 'stated', length=5), aside)[0]
+    e = example()
     body = ''.join(' & '.join(str(x).replace('**', '').replace('(', '').replace(')', '') for x in r) + r' \\' + '\n' for r in rows(e))
     return ('% Made by row_trace.py. Do not edit by hand.\n\\begin{table}[ht]\n\\centering\\small\n\\begin{tabular}{@{}rlllll@{}}\n\\toprule\n'
             'Moment & Sees & Own movement & Caregiver attends to & Hears & \\\\ \\midrule\n' + body + '\\bottomrule\n\\end{tabular}\n'
@@ -140,3 +165,4 @@ if __name__ == '__main__':
     os.makedirs('traces', exist_ok=True)
     open('traces/scenes.md', 'w').write(markdown())
     open('paper/trace_example.tex', 'w').write(latex())
+    looks_figure('paper/looks.pdf')

@@ -145,7 +145,7 @@ def ask_neighbour(e, order, name, split=False, kind='neighbour'):
     if i + 1 < n: opts += [('next', 1), ('after', 1)]
     if i > 0: opts += [('previous', -1), ('before', -1)]
     w, d = R.choice(opts)
-    e.ask([W[w + '2' if split else w], name[order[i]]], [name[order[i + d]]], kind)
+    e.ask([W[w + '2' if split else w], name[order[i]]], [name[order[i + d]]], kind, inside=0 < i < n - 1)
 
 def ask_name(e, things, name):
     """Three equally common forms: named at once ("this: dax"); "this is dax" with the object in
@@ -299,9 +299,11 @@ LO = 3      # position 1 is shown by "start"; 1 and 2 are both spoken in the sho
 def probe(R, test, signal='stated', length=None, split=False, early=False):
     """One episode per item, except reversal and distance: the same row counted from each end.
     Only the LAST question of an episode is scored, and it is the only one about the count."""
-    if test in ('neighbour', 'beside', 'naming', 'naming-delayed'):
+    if test in ('neighbour', 'neighbour-inside', 'beside', 'naming', 'naming-delayed'):
+        # neighbour-inside: only objects with a neighbour on each side, so guessing the side gets half
         while True:
             e = ep_explore(R, nq=1); q = e.q[-1]
+            if test == 'neighbour-inside' and not q.get('inside'): continue
             if q['kind'] == test.split('-')[0] and q.get('kept', True) == (test != 'naming-delayed'): return [e]
     if test in ('recite', 'more'):
         while True:
