@@ -9,7 +9,7 @@ Conditions of one replicate share a language stage, so they start as the same le
 A replicate has its own experience and its own starting network, both set by REPLICATE.
 Test items are fixed per replicate and shared by all conditions, so conditions are compared
 on identical items."""
-import argparse, json, os, random, subprocess, time
+import argparse, json, os, platform, random, subprocess, time
 import torch, torch.nn as nn
 import row_world as w
 from row_model import RowLearner, loss_fn
@@ -105,6 +105,31 @@ def version():
     return git('rev-parse', '--short', 'HEAD') + ('+changes' if git('status', '--porcelain', '--', 'row_world.py', 'row_model.py', 'row_run.py') else '')
 
 
+EXPERIENCE = {
+    'language': 'the language stage only: naming, exploring rows, "next" and "previous"; no numbers',
+    'events': 'reciting and counting sounds; never counted a row',
+    'events-split': 'as events, but with different words for "next", "previous", "before" and "after" in the count list',
+    'rows': 'reciting, counting sounds, and counting rows of 5 or 6',
+    'scrambled': 'as rows, but objects after the first in a counted row have random numbers',
+    'mixed-language': 'as rows, with language spread throughout instead of coming first',
+    'no-motor': 'as rows, with left, right and jump scrambled from the start',
+    'no-joint': "as rows, with the caregiver's attention scrambled from the start",
+    'no-recitation': 'as rows, with the recited numbers scrambled'}
+
+def describe(what, res, m, code, f, parent):
+    """What a saved learner is, for the .json beside it."""
+    h = res['hist'][-1]; cond = res['cond']
+    text = EXPERIENCE[what] + (f' (scrambled as for {cond})' if what == 'language' and cond in OWN_LANGUAGE else '')
+    return dict(
+        description=f'Learner {res["rep"]} after {h["step"]} steps. Experience: {text}.', file=os.path.basename(f) + '.pt',
+        condition=what, replicate=res['rep'], step=h['step'], language_steps=res['lang'],
+        branched_from=os.path.basename(parent) + '.pt' if parent else None,
+        contains='model: weights; opt: optimizer state; lang: steps of language; about: this description',
+        network=dict(parameters=sum(p.numel() for p in m.parameters()), layers=len(m.tr), units=m.pos.shape[1], heads=m.tr[0].heads),
+        code=code, torch=torch.__version__, python=platform.python_version(), machine=platform.machine(),
+        saved=time.strftime('%Y-%m-%d %H:%M'), scores='hist: every test, proportion correct; the last entry is this learner')
+
+
 def fresh(rep):
     torch.manual_seed(rep); m = RowLearner()
     return m, torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=0.01)
@@ -169,7 +194,7 @@ if __name__ == '__main__':
         mixed = a.what == 'mixed-language'
         res, m, opt = run(a.what, a.rep, a.steps, None if mixed else load(a.what), load('rows')['lang'] if mixed else None, a.n, final=a.final, gap=a.ping)
         f = f'{a.out}/{a.what}_r{a.rep}_s{a.steps}'
-    json.dump(res, open(f + '.json', 'w'))
+    about = describe(a.what, res, m, code, f, None if a.what in ('language', 'mixed-language') else stage(a.what))
+    json.dump(dict(about=about, **res), open(f + '.json', 'w'), indent=1)
     # everything needed to branch from this learner later (say, several versions of phase 4)
-    torch.save(dict(lang=res['lang'], step=res['hist'][-1]['step'], cond=a.what, rep=a.rep, code=code, torch=torch.__version__,
-                    model=m.state_dict(), opt=opt.state_dict()), f + '.pt')
+    torch.save(dict(lang=res['lang'], about=about, model=m.state_dict(), opt=opt.state_dict()), f + '.pt')
