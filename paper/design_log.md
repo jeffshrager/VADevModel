@@ -101,3 +101,17 @@ Percentages are single questions from `row_diagnose.py`, 400 per length. The two
 **Next trial (started 12:30), in a separate copy; the world is unchanged:** `rows` for 24,000 steps, learners 101 and 102, practising on rows of 5, 6 and 8, never 7. The words "seven" and "eight" are then heard of objects in rows, but a row of seven is still new. If seven is near the level of six and eight, the failure was about going beyond the practised range or about unheard words. If seven stays low, the learner has fitted particular lengths. Main runs still held.
 
 **Last pilot pair, learner 100 (12,000 steps).** Same pattern as the other three. `events` stays low on rows (position 11-15%, distance 6-16% across lengths). `rows` has position 96 / 96 / 56 / 32 and distance 90 / 87 / 73 / 54 for rows of 5 / 6 / 7 / 8; the seventh object of seven was right 2% of the time. All four learners in `rows` therefore drop from practised to longer rows, and none of the four in `events` carries the count over to rows.
+
+### 2026-12-30, afternoon: the held-out length (practice on rows of 5, 6 and 8, never 7; 24,000 steps)
+
+| Learner | Position, rows of 5 / 6 / **7** / 8 | Distance, rows of 5 / 6 / **7** / 8 |
+|---|---|---|
+| 101 | 98 / 98 / **78** / 97 | 94 / 93 / **86** / 81 |
+| 102 | 98 / 98 / **70** / 98 | 96 / 95 / **91** / 92 |
+
+- **Neither of the two outcomes set out beforehand.** Position on the unpractised length is well above what learner 101 managed with practice on 5 and 6 for the same number of steps (49%), but below its neighbours (97-98%). Distance on seven is close to its neighbours. There is no matching 24,000-step run on 5 and 6 for learner 102.
+- **Errors on seven** in position are almost all off by one (86 of 87; 121 of 121), and grow along the row: 97% and 94% right at the third object, 37% and 33% at the seventh.
+- **Reading.** Practice on both sides of a length carries over to it in part. Much of the earlier failure was therefore about going beyond the practised range or unheard number words (this trial cannot separate those two), but not all of it: the learner still partly depends on having met that length.
+- **The unasked change still fails:** 29% and 7% (stated), 35% and 15% (shown), although position and reversal are at 91-94%. The view is not yet shown to be maintained when the row changes, and by our criterion (distance, reversal and unasked change together) neither learner shows VA. Counted practice never includes a removal.
+
+Main runs still held; the practised lengths are for Jeff to decide.

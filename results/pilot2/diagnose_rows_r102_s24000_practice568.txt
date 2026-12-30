@@ -1,0 +1,21 @@
+runs/pilot2/rows_r102_s24000.pt
+position answers, 5 in row: {'right': 393, 'one off': 7}
+distance answers, 5 in row: {'right': 383, 'right way, wrong number of steps': 11, 'wrong way': 3, 'wrong way, right steps': 3}
+position answers, 6 in row: {'right': 393, 'one off': 5, 'counted from other end': 2}
+distance answers, 6 in row: {'right': 381, 'right way, wrong number of steps': 11, 'wrong way, right steps': 6, 'wrong way': 2}
+position answers, 7 in row: {'right': 279, 'one off': 121}
+distance answers, 7 in row: {'right': 362, 'right way, wrong number of steps': 27, 'wrong way, right steps': 6, 'wrong way': 5}
+position answers, 8 in row: {'right': 391, 'one off': 7, 'counted from other end': 1, 'other number': 1}
+distance answers, 8 in row: {'right': 366, 'right way, wrong number of steps': 25, 'wrong way': 6, 'wrong way, right steps': 3}
+practised, last question           distance: 0.92 (827)  neighbour: 0.97 (281)  position: 0.99 (892)
+practised, first question          distance: 0.91 (778)  neighbour: 0.99 (323)  position: 0.99 (899)
+position, by length                5: 0.98 (400)  6: 0.98 (400)  7: 0.70 (400)  8: 0.98 (400)
+position, 5 in row, by place       3: 0.99 (134)  4: 0.99 (141)  5: 0.98 (125)
+distance, by length                5: 0.96 (400)  6: 0.95 (400)  7: 0.91 (400)  8: 0.92 (400)
+distance, 5 in row, by steps       1: 1.00 (105)  2: 0.87 (101)  3: 0.96 (103)  4: 1.00 (91)
+position, 6 in row, by place       3: 0.99 (96)  4: 0.97 (92)  5: 0.97 (104)  6: 1.00 (108)
+distance, 6 in row, by steps       1: 1.00 (87)  2: 0.89 (71)  3: 0.89 (91)  4: 0.99 (79)  5: 1.00 (72)
+position, 7 in row, by place       3: 0.94 (87)  4: 0.86 (77)  5: 0.84 (81)  6: 0.47 (80)  7: 0.33 (75)
+distance, 7 in row, by steps       1: 0.97 (67)  2: 0.83 (70)  3: 0.82 (55)  4: 0.89 (71)  5: 0.94 (77)  6: 0.98 (60)
+position, 8 in row, by place       3: 0.97 (71)  4: 0.97 (68)  5: 0.99 (68)  6: 0.99 (67)  7: 0.98 (66)  8: 0.97 (60)
+distance, 8 in row, by steps       1: 1.00 (51)  2: 0.93 (60)  3: 0.80 (69)  4: 0.86 (63)  5: 0.87 (45)  6: 0.98 (55)  7: 1.00 (57)
