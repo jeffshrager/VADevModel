@@ -18,21 +18,23 @@ def score(test, who, signal, n=1500, seed=0, **kw):
     return hit / n
 
 
+@pytest.mark.parametrize('lengths', w.LENGTHS)
 @pytest.mark.parametrize('signal', ['stated', 'shown'])
 @pytest.mark.parametrize('early', [False, True])
-def test_gate_ideal(signal, early):
+def test_gate_ideal(signal, early, lengths):
     for t in TESTS:
         if early and t == 'reversal': continue
-        assert score(t, 'ideal', signal, 400, early=early) > .99, t
+        assert score(t, 'ideal', signal, 400, early=early, length=w.LENGTHS[lengths]) > .99, t
 
 
 @pytest.mark.parametrize('signal', ['stated', 'shown'])
 @pytest.mark.parametrize('test', KEY)
-def test_gate_shortcuts(test, signal):
+@pytest.mark.parametrize('lengths', w.LENGTHS)
+def test_gate_shortcuts(test, signal, lengths):
     for s in SOLVERS[1:-1]:
         # without direction there are two candidates: 1 in 4 to get both ends, 1 in 2 when only one is asked
-        assert score(test, s, signal) < (.6 if (test, s) == ('removed', 'no-direction') else .35), s
-    if test == 'removed': assert score(test, 'ignore-change', signal) < .01
+        assert score(test, s, signal, length=w.LENGTHS[lengths]) < (.6 if (test, s) == ('removed', 'no-direction') else .35), s
+    if test == 'removed': assert score(test, 'ignore-change', signal, length=w.LENGTHS[lengths]) < .01
 
 
 def test_ideal_on_events():
@@ -67,7 +69,27 @@ def test_conditions():
                 if cond in ('events', 'events-split'): assert not (nums and row)
                 if cond == 'events-split' and nums:
                     assert not {w.W[x] for x in ('next', 'previous', 'after', 'before')} & set(e.word)
-                if nums and row: assert len({x for x in e.word if w.is_name(x)}) <= 6
+                if nums and row: assert len({x for x in e.word if w.is_name(x)}) in w.COUNTED
+
+
+def test_held_out():
+    """Counted practice uses only the practised lengths and never a number above HEARD of a row; the
+    tests use the lengths they say, and never need an unheard number. Sounds use every number."""
+    R = random.Random(8); sounds = set()
+    for _ in range(3000):
+        e = w.ep_counted(R)
+        assert sum(q['kind'] == 'position' and q['k'] > w.HEARD for q in e.q) == 0
+        assert len(w.Reading(e).byobj) in w.COUNTED
+        assert 'remove' not in {w.MOVES[m] for m in e.move}
+        sounds |= {x for x in w.ep_events(R).word if w.is_num(x)}
+    assert sounds == set(range(1, w.NNUM + 1))
+    for g, ns in w.LENGTHS.items():
+        assert g == 'practised' or not set(ns) & set(w.COUNTED)
+        for t in TESTS:
+            for _ in range(300):
+                for e in w.probe(R, t, 'stated', length=ns):
+                    r = w.Reading(e); assert len(r.byobj) in ns, (g, t)
+                    if t != 'distance': assert max(e.q[-1]['ok']) <= w.HEARD
 
 
 def test_scrambled_keeps_next():

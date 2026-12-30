@@ -22,6 +22,10 @@ D = 16                      # size of a look
 NOISE = 0.05                # looks vary slightly from glance to glance
 MAXLEN = 48
 NNUM, NNAME = 12, 16
+LONGEST = 12                # rows seen and sounds counted have 5 to 12 members
+COUNTED = (5, 6, 8, 9, 10)  # rows practised in counting: never 7, 11 or 12
+HEARD = max(COUNTED)        # the largest number ever said of an object in a row
+LENGTHS = dict(practised=COUNTED, between=(7,), longer=(11, 12))    # for the tests
 
 WORDS = (['<silence>'] + [str(i) for i in range(1, NNUM + 1)] + [f'name{i}' for i in range(NNAME)] +
          ['this', 'is', 'not', 'row', 'count', 'start', 'next', 'previous', 'next-to', 'after',
@@ -191,7 +195,7 @@ def ep_explore(R, nq=5, level=3):
     two = level == 3 and R.random() < .2
     rows, pool = [], names_for(R, 16)
     for r in range(2 if two else 1):
-        n = R.randrange(4, 6) if two else R.randrange(5, 9)
+        n = R.randrange(4, 6) if two else R.randrange(5, LONGEST + 1)
         row = [(r, i) for i in range(n)]
         rows.append((row, {o: pool.pop() for o in row}))
     if R.random() < .5:
@@ -234,7 +238,7 @@ def ep_recite(R, split=False, scramble=False):
 def ep_events(R, split=False, nq=5):
     """Sounds in time. The count may start partway through, so 'start' carries meaning."""
     e = Episode(R)
-    n = R.randrange(5, 9)
+    n = R.randrange(5, LONGEST + 1)
     series = [('s', i) for i in range(n)]
     name = dict(zip(series, names_for(R, n)))
     order = series[R.randrange(0, 3) if n > 5 else 0:]
@@ -254,9 +258,9 @@ def ask_count_questions(e, order, name, nq, split=False, row_order=None):
         else: ask_neighbour(e, row_order or order, name, split=split)
 
 def ep_counted(R, scramble=False, nq=5):
-    """Counted rows: short rows only, view always given after exploring, nothing ever removed."""
+    """Counted rows: only the lengths in COUNTED, view always given after exploring, nothing ever removed."""
     e = Episode(R)
-    n = R.randrange(5, 7)
+    n = R.choice(COUNTED)
     row = [('r', i) for i in range(n)]
     name = dict(zip(row, names_for(R, n)))
     explore_row(e, row, name)
@@ -298,7 +302,8 @@ LO = 3      # position 1 is shown by "start"; 1 and 2 are both spoken in the sho
 
 def probe(R, test, signal='stated', length=None, split=False, early=False):
     """One episode per item, except reversal and distance: the same row counted from each end.
-    Only the LAST question of an episode is scored, and it is the only one about the count."""
+    Only the LAST question of an episode is scored, and it is the only one about the count. length: one length, or several to
+    draw from. No answer about a row is a number above HEARD, so an unheard number never explains failure."""
     if test in ('neighbour', 'neighbour-inside', 'beside', 'naming', 'naming-delayed'):
         # neighbour-inside: only objects with a neighbour on each side, so guessing the side gets half
         while True:
@@ -309,7 +314,8 @@ def probe(R, test, signal='stated', length=None, split=False, early=False):
         while True:
             e = ep_recite(R, split)
             if e.q[-1]['kind'] == test: return [e]
-    n = length or R.randrange(6 if test == 'reversal' else 5, 9)   # reversal needs an off-centre object
+    ns = (length,) if isinstance(length, int) else length or range(5, LONGEST + 1)
+    n = R.choice([x for x in ns if x > 5 or test != 'reversal'])   # reversal needs an off-centre object
     if test.startswith('events-'):
         e = Episode(R)
         s = [('s', i) for i in range(n)]; name = dict(zip(s, names_for(R, n)))
@@ -358,14 +364,14 @@ def probe(R, test, signal='stated', length=None, split=False, early=False):
     if early: give_view(e, order, signal, wording)
     explore_row(e, row, name)
     if not early: give_view(e, order, signal, wording)
-    if test in ('position', 'bare', 'not'): ask_position(e, order, name, LO)
+    if test in ('position', 'bare', 'not'): ask_position(e, order, name, at=R.randrange(LO, min(n, HEARD) + 1))
     elif test == 'beside-counted': ask_beside(e, order, name)
     elif test in ('removed', 'removed-before'):
         # remove something the count passes (removed) or has not reached (removed-before)
         if test == 'removed':
-            r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), n + 1)
+            r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), min(n, HEARD + 1) + 1)
         else:
-            r = R.randrange(LO + 1, n + 1); k = R.randrange(LO, r)
+            r = R.randrange(LO + 1, n + 1); k = R.randrange(LO, min(r, HEARD + 1))
         target = order[k - 1]
         left = remove(e, order, order[r - 1])
         ask_position(e, left, name, at=left.index(target) + 1, was=k)

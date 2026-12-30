@@ -115,3 +115,15 @@ Percentages are single questions from `row_diagnose.py`, 400 per length. The two
 - **The unasked change still fails:** 29% and 7% (stated), 35% and 15% (shown), although position and reversal are at 91-94%. The view is not yet shown to be maintained when the row changes, and by our criterion (distance, reversal and unasked change together) neither learner shows VA. Counted practice never includes a removal.
 
 Main runs still held; the practised lengths are for Jeff to decide.
+
+### 2026-12-30, evening: the world after the pilot (approved by Jeff)
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 14 | Counting is practised on rows of 5, 6, 8, 9 and 10, instead of 5 and 6. Held out: 7 (in between), 11 and 12 (longer) | Two neighbouring lengths are too narrow a base from which to judge whether the count extends | Pilot learners' results |
+| 15 | Rows in the language stage, and series of sounds, now have 5 to 12 members instead of 5 to 8 | A row of 11 must be new only in being counted, not in being a row, and every number must be known from sounds | Follows from 14 |
+| 16 | No test about a row asks for a number above ten | In the pilot "seven" was never heard of an object in a row, so an unheard word could explain the failure | Pilot learners' errors |
+| 17 | Every count test is scored separately for practised, in-between and longer rows | The pooled scores hid what had been practised | Pilot diagnosis |
+| 18 | 24,000 steps after language, instead of 12,000 | Distance on practised rows was not mastered at 12,000 | Pilot trial |
+
+Removal stays out of counted practice, as before: it is the strictest test. Learners must be trained afresh, since the language stage has changed. Outputs go to `runs/pilot3`. Changes 14, 16 and 18 were made after seeing results, so the pilot learners cannot count as evidence for the final claims; the main runs use new replicates and predictions written beforehand.

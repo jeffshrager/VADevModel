@@ -30,7 +30,7 @@ def main(path, N=400):
     by = collections.defaultdict(lambda: collections.defaultdict(list))
     for e, (a, _) in T([w.ep_counted(R) for _ in range(5 * N)]): by['practised, last question'][e.q[-1]['kind']].append(a in e.q[-1]['ok'])
     for e, (a, _) in T([w.ep_counted(R, nq=1) for _ in range(5 * N)]): by['practised, first question'][e.q[-1]['kind']].append(a in e.q[-1]['ok'])
-    for n in (5, 6, 7, 8):
+    for n in range(5, w.LONGEST + 1):
         kinds = collections.Counter()
         for e, (a, _) in T([scene(R, n, 'position', R.choice(['stated', 'shown'])) for _ in range(N)]):
             q = e.q[-1]; k = q['k']; ok = a == k
