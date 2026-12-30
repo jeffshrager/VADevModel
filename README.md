@@ -25,7 +25,8 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 python3.12 -m venv .venv
 .venv/bin/pip install "torch==2.2.2" "numpy<2" pytest "matplotlib<3.10"
 .venv/bin/python -m pytest test_row_world.py
-.venv/bin/python row_run.py rows 0 10000
+.venv/bin/python row_run.py language 0 30000   # language, until its skills are learned (30000 at most)
+.venv/bin/python row_run.py rows 0 12000       # then a condition, branching from that learner
 ```
 
 ## Background
