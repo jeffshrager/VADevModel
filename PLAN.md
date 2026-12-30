@@ -146,5 +146,6 @@ If `rows` fails on longer rows, this learner has memorized counted rows and has 
 - **Preferred route, automatic:** withdraw the prompt gradually during training: "this is count", then only "one, two", then only "one", then nothing.
 - **Other route, metacognitive:** the learner prompts itself. It already predicts words, so it could come to produce "this is count" and then respond to it.
 - **Tests:** look at what it does unasked, since a number question suggests the view. Use rows longer than those practised, and something never counted in training. Include things that should not be counted, so that always counting does not pass.
+- **Noticing is not yet applying** (Jeff, 2026-12-30). Noticing an analogy is not making one, and the noticing step may be the same for analogy and VA. So phase 4 adds a test of *noticing*. Evidence for VA still has to come from what follows it: distance, reversal and unasked change together. Score the two separately.
 
 Learner-chosen gaze; "is like" as a contrast to "is"; number line (can a view built by VA be applied as a view?); grid and 3D (does each level get cheaper than in a non-composing control?); cortical development; swapping internal states between views, which is the useful remnant of the older LLM proposal.
