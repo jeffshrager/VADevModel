@@ -78,3 +78,24 @@ One learner per condition, so nothing here is a finding. Both recite and count s
 - **A gap in the tests.** The main tests mix practised and longer rows (5 to 8). They should report practised lengths separately, or a learner that never mastered the practised skill looks like one that failed to extend it.
 
 **Main runs held**, following the rule agreed beforehand: stop and think if learners that have practised counting rows fail on longer ones. Two trials started meanwhile, both from learner 101: `rows` for 24,000 steps, and `rows` with practice on rows of 3 to 6 (in a separate copy of the code; the world is unchanged).
+
+### 2026-12-30, midday: two trials, and pilot pairs 102 and 103
+
+Percentages are single questions from `row_diagnose.py`, 400 per length. The two trials have one learner each.
+
+| Learner, condition | Position, rows of 5 / 6 / 7 / 8 | Distance, rows of 5 / 6 / 7 / 8 |
+|---|---|---|
+| 101 `rows`, 12,000 steps | 98 / 96 / 49 / 33 | 81 / 68 / 62 / 51 |
+| 101 `rows`, 24,000 steps | 98 / 98 / 49 / 26 | 97 / 94 / 78 / 63 |
+| 101 `rows`, practice on 3 to 6, 12,000 steps | 86 / 76 / 40 / 22 | 90 / 83 / 53 / 34 |
+| 102 `rows`, 12,000 steps | 94 / 94 / 51 / 31 | 91 / 83 / 68 / 48 |
+| 103 `rows`, 12,000 steps | 75 / 70 / 29 / 18 | 72 / 60 / 47 / 38 |
+| 102 `events`, 12,000 steps | 17 / 14 / 10 / 10 | 25 / 20 / 18 / 12 |
+| 103 `events`, 12,000 steps | 12 / 10 / 7 / 7 | 23 / 15 / 13 / 12 |
+
+- **Training longer** brought distance on practised rows to mastery (practised questions: 72-76% to 95-96%) and raised it on longer rows. Position on longer rows did not improve at all. So undertraining explains some of the distance failure and none of the position failure.
+- **Practice on rows of 3 to 6** did not help longer rows. But this learner was also worse on rows of 5 and 6 for position, so at 12,000 steps it had not mastered its practice, and the trial does not settle whether variety helps.
+- **The seventh object** was right 0% of the time in rows of 7 in all three learner-101 runs. Objects 3 to 6, whose numbers are practised, are also worse in longer rows even after 24,000 steps (33-82% in rows of 7), so the unheard word is not the whole cause.
+- **The pattern of the first pair repeated** in 102 and 103: no transfer in `events`; in `rows`, a drop from practised to longer rows. Learner 103 had not mastered its practice.
+
+**Next trial (started 12:30), in a separate copy; the world is unchanged:** `rows` for 24,000 steps, learners 101 and 102, practising on rows of 5, 6 and 8, never 7. The words "seven" and "eight" are then heard of objects in rows, but a row of seven is still new. If seven is near the level of six and eight, the failure was about going beyond the practised range or about unheard words. If seven stays low, the learner has fitted particular lengths. Main runs still held.
