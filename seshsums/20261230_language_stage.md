@@ -41,3 +41,9 @@ Continues `20261229_row_as_count.md`.
 3. Rerun the pilot (`events`, `rows`).
 4. Commit `PREDICTIONS.md`, then start the main runs on new replicates.
 5. Still open for the paper: the claims marked in blue, 28 unchecked bibliography summaries, and the title of Shrager (1989).
+
+## Added later the same night
+
+- **Traces:** `traces/scenes.md` shows everything the learner receives, moment by moment, in each kind of scene. `row_trace.py` makes it from the same code that feeds the learner. The paper includes one complete scene and points to the rest.
+- **Learning curves:** `plot_learning.py` draws the paper's figure. "Next" is learned in two stages: first which objects are neighbours, then which side.
+- **To add to `row_run.py`:** log the two-neighbour score and the learning rate at every test. The current logs can't show direction on its own over time.

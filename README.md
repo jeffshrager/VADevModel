@@ -14,6 +14,8 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 | `test_row_world.py` | Checks, including that no scripted shortcut passes the key tests |
 | `PLAN.md` | The approved design |
 | `PREDICTIONS.md` | Not written yet. To be committed before the main runs |
+| `traces/scenes.md` | Everything the learner sees, does, attends to and hears, moment by moment, for each kind of scene. Made by `row_trace.py` |
+| `plot_learning.py` | Draws the paper's learning-curve figure from the logs in `results/naming/` |
 | `paper/` | The paper, in progress. Red marks are to do; blue marks are claims not yet checked against their source |
 | `related.bib` | Annotated bibliography. Check each entry's `summarybasis` before relying on its summary |
 | `results/` | Scores and logs (trained models are not in the repository) |
@@ -21,7 +23,7 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 
 ```
 python3.12 -m venv .venv
-.venv/bin/pip install "torch==2.2.2" "numpy<2" pytest
+.venv/bin/pip install "torch==2.2.2" "numpy<2" pytest "matplotlib<3.10"
 .venv/bin/python -m pytest test_row_world.py
 .venv/bin/python row_run.py rows 0 10000
 ```

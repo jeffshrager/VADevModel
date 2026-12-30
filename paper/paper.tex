@@ -3,7 +3,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{geometry}
 \geometry{margin=1in}
-\usepackage{amsmath,booktabs,xcolor}
+\usepackage{amsmath,booktabs,graphicx,xcolor}
 \usepackage[hidelinks]{hyperref}
 
 % ---- Drafting marks. Both print in colour; nothing should remain when the paper is done.
@@ -96,6 +96,10 @@ Joint attention & Where the caregiver is attending & What a word refers to \\
 
 \paragraph{How a view is signalled.} It is either \emph{stated} (``this is count,'' then ``start,'' looking at one end) or only \emph{shown} (``one,'' ``two,'' while looking at the first two objects). ``Is'' is learned from ordinary naming (``this is dax''), so it can apply any view. The two signals carry different information. The shown signal includes a movement from the first object to the second, so the learner feels which way the count runs. The stated signal gives only the starting end, and the direction must be worked out from the row.
 
+\paragraph{An example.} Table~\ref{tab:trace} shows everything the learner receives in one short test scene. The row is seen in two pieces, and at moment 3 the caregiver names an object the learner is not looking at. No one ever says what order the objects are in, that the row has five of them, or what number any of them has. To answer, the learner must join the two pieces, find the starting end, and count back from the object named. Similar traces of every kind of training scene, and of the main tests, are in the repository (\texttt{traces/scenes.md}). They are printed by the code that generates the learner's experience (\texttt{row\_trace.py}).
+
+\input{trace_example}
+
 \paragraph{Questions.} The caregiver asks a question in words and then supplies the answer. Nothing is in view during a question about a row or a count, so the learner cannot step along the row to find the answer. Some naming questions keep the object in view.
 
 \section{The learner}
@@ -125,7 +129,7 @@ One kind removed & Rows, with motor, joint attention, or recitation scrambled & 
 \label{tab:conditions}
 \end{table}
 
-\paragraph{Language.} Scenes are of two kinds. In \emph{naming} scenes, three to six loose objects are shown and named, then named again on request. In \emph{row} scenes, the learner explores a row, is shown ``this'' and ``next,'' and is asked about neighbours and names. Some row scenes contain a second row or the removal of an object. No numerals are heard. \todo{Mixture of easier and harder scenes, how often ``next'' is shown, and the rule for ending the stage. All three are still being settled. In pilot work, direction (``next'' against ``previous'') was the last skill to appear: two learners were at 47\% and 61\% after 10,000 steps, where guessing the side gives about 50\%, and at 92\% and 90\% after 20,000. Confirm the length with an uninterrupted run.}
+\paragraph{Language.} Scenes are of two kinds. In \emph{naming} scenes, three to six loose objects are shown and named, then named again on request. In \emph{row} scenes, the learner explores a row, is shown ``this'' and ``next,'' and is asked about neighbours and names. Some row scenes contain a second row or the removal of an object. No numerals are heard. \todo{Mixture of easier and harder scenes, how often ``next'' is shown, and the rule for ending the stage. All three are still being settled.}
 
 \paragraph{Reciting.} A stretch of five to nine numbers from the count list, starting anywhere from 1 to 7 and stopping at 12, followed by seven questions such as ``next, four,'' ``three, two, more,'' and ``two after three.'' No objects appear.
 
@@ -194,6 +198,21 @@ Ideal, but ignores removal & 1.00 & 1.00 & 1.00 & 0.00 \\
 This check mattered, and our first version of it was incomplete. An earlier distance test asked about a row counted from one end only. During the pilot we added a solver that knows the row and the meaning of ``three,'' but not which way the count runs. It scored 93\% on that test, because in a short row usually only one object is that far away. A pilot learner scored 50\% on that test and essentially zero on the corrected one, which asks about both ends.
 
 \paragraph{Changes made during pilot work.} The language scenes were revised several times because pilot learners failed to acquire ordinary skills. In the first version, for example, an object always vanished before its name was asked for, and following the caregiver gave no feeling of direction. These revisions were guided by naming, ``next'' and ``previous,'' not by scores on the count tests. The change to the distance test was prompted by a scripted solver, though a pilot learner's score on it was known by then. \todo{Confirm these statements against the dated log, \texttt{paper/design\_log.md}, and move the log to an appendix.}
+
+\section{Learning the language: pilot work}
+
+Figure~\ref{fig:curves} follows two pilot learners through the language stage. These learners had heard no numbers, so this says nothing about VA. It shows what must be in place before VA can be tested.
+
+\begin{figure}[ht]
+\centering
+\includegraphics{learning_curves}
+\caption{Language skills of two pilot learners, tested every 250 steps on the same 300 scenes per skill, none of them used in training. The dashed line is what a learner would score on ``next'' and ``previous'' if it knew every neighbour but guessed the side; it is above 50\% because a third of the questions are about end objects, which have only one neighbour. In the shaded periods the learning rate was a fifth of its usual value. It returned to full value at step 10,000, when training was extended.}
+\label{fig:curves}
+\end{figure}
+
+Names come first. ``Next'' and ``previous'' then improve in two stages. In the first, which is abrupt, the learner works out which objects are neighbours, and ``next to'' rises at the same moment. In the second it works out which side is meant. One learner spent some 8,000 steps between the two; the other moved on gradually. For objects with a neighbour on each side, where guessing the side gives about 50\%, the two learners scored 47\% and 61\% after 10,000 steps, and 92\% and 90\% after 20,000.
+
+Two learners are too few to say how typical this is. Because the timing differed between them, the language stage should end when the skills are learned, not at a fixed step. \todo{Repeat without interruption: the return to the full learning rate may have contributed to the second stage.}
 
 \section{Predictions}
 
