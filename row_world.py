@@ -1,0 +1,428 @@
+"""Row world: can a learner rebuild a spatial row AS A COUNT?
+
+Every time step carries four streams at once:
+  look : what is under the learner's gaze (a random vector per object; zeros = nothing seen)
+  move : the learner's own last movement
+  word : one word heard, or silence
+  care : where the caregiver attends, relative to the learner's gaze
+
+A word names what the CAREGIVER is attending to, which is often not what the learner sees,
+so names can only be bound to objects through joint attention.
+
+Episode types
+  explore : a row, seen as overlapping fragments, with names, "next", "previous" (no numerals)
+  recite  : the count list alone
+  events  : a series of sounds in time, counted
+  counted : a row, counted (only in some conditions)
+"""
+import random
+import numpy as np
+
+D = 16                      # size of a look
+NOISE = 0.05                # looks vary slightly from glance to glance
+MAXLEN = 48
+NNUM, NNAME = 12, 16
+
+WORDS = (['<silence>'] + [str(i) for i in range(1, NNUM + 1)] + [f'name{i}' for i in range(NNAME)] +
+         ['this', 'is', 'not', 'row', 'count', 'start', 'next', 'previous', 'next-to', 'after',
+          'before', 'more', 'next2', 'previous2', 'after2', 'before2'])
+W = {w: i for i, w in enumerate(WORDS)}
+NW = len(WORDS)
+SIL = 0
+def num(k): return k                       # numeral k has word id k
+def is_num(w): return 1 <= w <= NNUM
+def is_name(w): return NNUM < w <= NNUM + NNAME
+
+MOVES = ['none', 'left', 'right', 'jump', 'event', 'remove', 'follow', 'other-row']
+M = {m: i for i, m in enumerate(MOVES)}
+NM = len(MOVES)
+CARE_NONE, CARE_SWEEP, CARE_ZERO = 0, 1, 5  # CARE_ZERO + offset, offset in -3..3
+NC = 9
+
+CONDITIONS = ['events', 'events-split', 'rows', 'scrambled', 'mixed-language',
+              'no-motor', 'no-joint', 'no-list']
+
+
+class Episode:
+    """Steps, plus a record of each question: position of the answer, and the accepted answers."""
+    def __init__(s, R):
+        s.R, s.look, s.move, s.word, s.care, s.q = R, [], [], [], [], []
+        s.vec = {}
+
+    def step(s, obj=None, move='none', word=SIL, care=CARE_NONE):
+        if obj is None:
+            v = np.zeros(D, np.float32)
+        else:
+            if obj not in s.vec:
+                s.vec[obj] = np.array([s.R.gauss(0, 1) for _ in range(D)], np.float32)
+            v = s.vec[obj] + NOISE * np.array([s.R.gauss(0, 1) for _ in range(D)], np.float32)
+        s.look.append(v); s.move.append(M[move]); s.word.append(word); s.care.append(care)
+
+    def ask(s, words, answers, kind, **info):
+        """Words of the question, then the answer. Nothing is seen, so no stepping along the row."""
+        for w in words:
+            s.step(word=w)
+        s.q.append(dict(pos=len(s.word), ok=set(answers), kind=kind, asked=list(words), **info))
+        s.step(word=s.R.choice(sorted(answers)))
+
+
+# ---------------------------------------------------------------- pieces of a scene
+
+def names_for(R, n):
+    return [NNUM + 1 + i for i in R.sample(range(NNAME), n)]
+
+def explore_row(e, row, name):
+    """See the row as two overlapping fragments, each walked in its own direction."""
+    R, n = e.R, len(row)
+    c = R.randrange(1, n - 1)
+    d = min(n - 1, c + R.randrange(0, 2))            # fragments share one or two objects
+    frags = [list(range(0, d + 1)), list(range(c, n))]
+    R.shuffle(frags)
+    visits = []
+    for f in frags:
+        way = R.choice(['left', 'right'])
+        if way == 'left': f = f[::-1]
+        visits += [(p, 'jump' if i == 0 else way) for i, p in enumerate(f)]
+    said = []
+    for p, _ in visits:
+        u, off = R.random(), 0
+        if u < .4:                                    # caregiver names a neighbour, not this one
+            off = R.choice([o for o in (-1, 1) if 0 <= p + o < n])
+        said.append(off)
+    for p in range(n):                                # everything gets named at least once
+        if not any(v[0] + o == p for v, o in zip(visits, said)):
+            said[R.choice([i for i, v in enumerate(visits) if v[0] == p])] = 0
+    # a repair can un-name something; if so name everything in place
+    if {v[0] + o for v, o in zip(visits, said)} != set(range(n)):
+        said = [0] * len(visits)
+    for (p, mv), off in zip(visits, said):
+        e.step(row[p], mv, name[row[p + off]], CARE_ZERO + off)
+
+def play_series(e, series, name):
+    for o in series:
+        e.step(o, 'event', name[o], CARE_ZERO)
+
+def remove(e, seq, o):
+    e.step(o, 'remove')
+    return [x for x in seq if x != o]
+
+def give_view(e, order, signal, wording='is'):
+    """order: the things to be counted, first to last."""
+    if signal == 'stated':
+        ws = {'is': ['this', 'is', 'count'], 'bare': ['count'], 'not': ['this', 'is', 'not', 'count']}[wording]
+        for w in ws:
+            e.step(word=W[w], care=CARE_SWEEP if w in ('this', 'count') and w == ws[0] else CARE_NONE)
+        e.step(order[0], 'follow', W['start'], CARE_ZERO)
+    else:
+        for k in (0, 1):
+            e.step(order[k], 'follow', num(k + 1), CARE_ZERO)
+
+def show_direction(e, order):
+    i = e.R.randrange(len(order) - 1)
+    e.step(order[i], 'follow', W['this'], CARE_ZERO)
+    e.step(order[i + 1], 'follow', W['next'], CARE_ZERO)
+
+def ask_neighbour(e, order, name, split=False, kind='neighbour'):
+    R, n = e.R, len(order)
+    i = R.randrange(n); opts = []
+    if i + 1 < n: opts += [('next', 1), ('after', 1)]
+    if i > 0: opts += [('previous', -1), ('before', -1)]
+    w, d = R.choice(opts)
+    e.ask([W[w + '2' if split else w], name[order[i]]], [name[order[i + d]]], kind)
+
+def ask_beside(e, order, name, **info):
+    i = e.R.randrange(len(order))
+    ok = [name[order[j]] for j in (i - 1, i + 1) if 0 <= j < len(order)]
+    e.ask([W['next-to'], name[order[i]]], ok, 'beside', **info)
+
+def ask_position(e, order, name, lo=1, at=None, **info):
+    k = at if at is not None else e.R.randrange(lo, len(order) + 1)
+    e.ask([name[order[k - 1]], W['is']], [num(k)], 'position', k=k, n=len(order), **info)
+
+def ask_distance(e, order, name, lo=1, split=False, **info):
+    R, n = e.R, len(order)
+    d = R.randrange(lo, n)
+    i = R.randrange(0, n - d)
+    w, a, b = R.choice([('after', i, i + d), ('before', i + d, i)])
+    e.ask([num(d), W[w + '2' if split else w], name[order[a]]], [name[order[b]]], 'distance',
+          d=d, n=n, target=b + 1, **info)
+
+
+# ---------------------------------------------------------------- training episodes
+
+def ep_explore(R, nq=5):
+    e = Episode(R)
+    two = R.random() < .2
+    rows, pool = [], names_for(R, 16)
+    for r in range(2 if two else 1):
+        n = R.randrange(4, 6) if two else R.randrange(5, 9)
+        row = [(r, i) for i in range(n)]
+        rows.append((row, {o: pool.pop() for o in row}))
+    if R.random() < .5:
+        for w in ('this', 'is', 'row'):
+            e.step(word=W[w], care=CARE_SWEEP if w == 'this' else CARE_NONE)
+    for r, (row, name) in enumerate(rows):
+        if r: e.step(move='other-row')
+        explore_row(e, row, name)
+    row, name = R.choice(rows)
+    if not two and R.random() < .25:
+        row = remove(e, row, R.choice(row))
+    order = row if R.random() < .5 else row[::-1]
+    show_direction(e, order)
+    for _ in range(nq):
+        u = R.random()
+        if u < .65: ask_neighbour(e, order, name)
+        elif u < .8: ask_beside(e, order, name)
+        else:
+            o = R.choice(order)
+            e.step(o, 'follow', W['this'], CARE_ZERO)
+            if R.random() < .8: e.ask([W['is']], [name[o]], 'naming')
+            else: e.ask([W['is'], W['not']], [name[x] for x in order if x != o], 'not-naming')
+    return e
+
+def ep_recite(R, split=False, scramble=False):
+    e = Episode(R)
+    s = '2' if split else ''
+    a = R.randrange(1, 8)
+    run = list(range(a, min(NNUM, a + R.randrange(4, 9)) + 1))
+    if scramble: run = [R.randrange(1, NNUM + 1) for _ in run]
+    for k in run: e.step(word=num(k))
+    f = (lambda x: R.randrange(1, NNUM + 1)) if scramble else (lambda x: x)
+    for _ in range(7):
+        t = R.randrange(4); d = R.randrange(1, 8); k = R.randrange(1, NNUM + 1 - d)
+        if t == 0: e.ask([W['next' + s], num(min(k, 11))], [num(f(min(k, 11) + 1))], 'recite')
+        elif t == 1: e.ask([W['previous' + s], num(k + 1)], [num(f(k))], 'recite')
+        elif t == 2: e.ask([num(k), num(d), W['more']], [num(f(k + d))], 'more')
+        else:
+            w, x, y = R.choice([('after', k, k + d), ('before', k + d, k)])
+            e.ask([num(d), W[w + s], num(x)], [num(f(y))], 'more')
+    return e
+
+def ep_events(R, split=False, nq=5):
+    """Sounds in time. The count may start partway through, so 'start' carries meaning."""
+    e = Episode(R)
+    n = R.randrange(5, 9)
+    series = [('s', i) for i in range(n)]
+    name = dict(zip(series, names_for(R, n)))
+    order = series[R.randrange(0, 3) if n > 5 else 0:]
+    signal, early = R.choice(['stated', 'shown']), R.random() < .4
+    if early: give_view(e, order, signal)
+    play_series(e, series, name)
+    if not early: give_view(e, order, signal)
+    ask_count_questions(e, order, name, nq, split)
+    return e
+
+def ask_count_questions(e, order, name, nq, split=False):
+    for _ in range(nq):
+        u = e.R.random()
+        if u < .45: ask_position(e, order, name)
+        elif u < .85: ask_distance(e, order, name, split=split)
+        else: ask_neighbour(e, order, name, split=split)
+
+def ep_counted(R, scramble=False, nq=5):
+    """Counted rows: short rows only, view always given after exploring, nothing ever removed."""
+    e = Episode(R)
+    n = R.randrange(5, 7)
+    row = [('r', i) for i in range(n)]
+    name = dict(zip(row, names_for(R, n)))
+    explore_row(e, row, name)
+    order = row if R.random() < .5 else row[::-1]
+    if scramble: order = R.sample(row, n)
+    give_view(e, order, R.choice(['stated', 'shown']))
+    ask_count_questions(e, order, name, nq)
+    return e
+
+def training_episode(R, cond, stage):
+    """stage: 1 = prior language only, 2 = everything, 'mix' = both at overall proportions."""
+    split = cond == 'events-split'
+    if stage == 'mix':                                # same totals as stage 1 then stage 2
+        stage = 1 if R.random() < STAGE1_SHARE else 2
+    if stage == 1 or R.random() < .3:
+        e = ep_explore(R)
+    else:
+        u = R.random()
+        has_rows = cond not in ('events', 'events-split')
+        if u < .15: e = ep_recite(R, split, scramble=cond == 'no-list')
+        elif u < .55 or not has_rows: e = ep_events(R, split)
+        else: e = ep_counted(R, scramble=cond == 'scrambled')
+    if cond == 'no-motor':
+        e.move = [R.choice([M['left'], M['right'], M['jump']]) if m in (1, 2, 3) else m for m in e.move]
+    if cond == 'no-joint':
+        e.care = [CARE_ZERO + R.randrange(-1, 2) if c >= CARE_ZERO - 3 and c > 1 else c for c in e.care]
+    return e
+
+STAGE1_SHARE = 0.4
+
+
+# ---------------------------------------------------------------- tests
+
+LO = 3      # position 1 is shown by "start"; 1 and 2 are both spoken in the shown signal
+
+def probe(R, test, signal='stated', length=None, split=False, early=False):
+    """One episode per item, except reversal and distance: the same row counted from each end.
+    Only the LAST question of an episode is scored, and it is the only one about the count."""
+    if test in ('neighbour', 'beside', 'naming'):
+        while True:
+            e = ep_explore(R, nq=1)
+            if e.q[-1]['kind'] == test: return [e]
+    if test in ('recite', 'more'):
+        while True:
+            e = ep_recite(R, split)
+            if e.q[-1]['kind'] == test: return [e]
+    n = length or R.randrange(6 if test == 'reversal' else 5, 9)   # reversal needs an off-centre object
+    if test.startswith('events-'):
+        e = Episode(R)
+        s = [('s', i) for i in range(n)]; name = dict(zip(s, names_for(R, n)))
+        play_series(e, s, name); give_view(e, s, signal)
+        if test == 'events-position': ask_position(e, s, name, LO)
+        else: ask_distance(e, s, name, 2, split)
+        return [e]
+    row = [('r', i) for i in range(n)]
+    name = dict(zip(row, names_for(R, n)))
+    order = row if R.random() < .5 else row[::-1]
+    if test == 'reversal':
+        # an object numbered at least 3 from both ends, and not the middle one
+        ks = [k for k in range(LO, n - LO + 2) if k != n + 1 - k]
+        k, state = R.choice(ks), R.getrandbits(32)
+        out = []
+        for o, kk in ((order, k), (order[::-1], n + 1 - k)):
+            R2 = random.Random(state); e = Episode(R2)
+            explore_row(e, row, name); give_view(e, o, signal); ask_position(e, o, name, at=kk)
+            out.append(e)
+        return out
+    if test == 'distance':
+        # Same row counted from each end, about an object with room on BOTH sides. Otherwise the
+        # question can be answered without knowing which way the count runs.
+        d = R.randrange(2, (n - 1) // 2 + 1); i = R.randrange(d, n - d)
+        way, state, out = R.choice(['after', 'before']), R.getrandbits(32), []
+        for o in (order, order[::-1]):
+            R2 = random.Random(state); e = Episode(R2)
+            if early: give_view(e, o, signal)
+            explore_row(e, row, name)
+            if not early: give_view(e, o, signal)
+            j = o.index(row[i]); t = j + d if way == 'after' else j - d
+            e.ask([num(d), W[way + '2' if split else way], name[row[i]]], [name[o[t]]], 'distance', d=d, n=n, target=t + 1)
+            out.append(e)
+        return out
+    e = Episode(R)
+    if test == 'scope':                               # two rows, one counted, ask about the other
+        n2 = 4; row = row[:4]; other = [('o', i) for i in range(n2)]
+        nm = dict(zip(row + other, names_for(R, 8)))
+        a, b = (row, other) if R.random() < .5 else (other, row)
+        explore_row(e, a, nm); e.step(move='other-row'); explore_row(e, b, nm)
+        order = row if R.random() < .5 else row[::-1]
+        give_view(e, order, signal)
+        ask_position(e, other, nm, LO)
+        return [e]
+    wording = {'bare': 'bare', 'not': 'not'}.get(test, 'is')
+    if early: give_view(e, order, signal, wording)
+    explore_row(e, row, name)
+    if not early: give_view(e, order, signal, wording)
+    if test in ('position', 'bare', 'not'): ask_position(e, order, name, LO)
+    elif test == 'beside-counted': ask_beside(e, order, name)
+    elif test in ('removed', 'removed-before'):
+        # remove something the count passes (removed) or has not reached (removed-before)
+        if test == 'removed':
+            r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), n + 1)
+        else:
+            r = R.randrange(LO + 1, n + 1); k = R.randrange(LO, r)
+        target = order[k - 1]
+        left = remove(e, order, order[r - 1])
+        ask_position(e, left, name, at=left.index(target) + 1, was=k)
+    else: raise ValueError(test)
+    return [e]
+
+
+# ---------------------------------------------------------------- arrays
+
+def collate(eps):
+    L = max(len(e.word) for e in eps); B = len(eps)
+    assert L <= MAXLEN, L
+    x = dict(look=np.zeros((B, L, D), np.float32), move=np.zeros((B, L), np.int64),
+             word=np.zeros((B, L), np.int64), care=np.zeros((B, L), np.int64), on=np.zeros((B, L), bool))
+    for b, e in enumerate(eps):
+        l = len(e.word)
+        x['look'][b, :l] = np.stack(e.look); x['on'][b, :l] = True
+        for k in ('move', 'word', 'care'): x[k][b, :l] = getattr(e, k)
+    return x
+
+
+# ---------------------------------------------------------------- scripted solvers
+# These read ONLY the streams, up to the question, never the generator's own bookkeeping.
+
+class Reading:
+    """What a perfect observer can recover from the streams."""
+    def __init__(s, e):
+        p = s.p = e.q[-1]['pos']; s.asked = e.word[p - len(e.q[-1]['asked']):p]
+        s.vecs, s.name, s.links, s.gone = [], {}, set(), None
+        s.first = s.second = None; s.series = []; s.named_view = False; pend = []; prev = None; s.neg = False
+        for t in range(p - len(s.asked)):
+            mv, w, c = MOVES[e.move[t]], e.word[t], e.care[t]
+            o = s.ident(e.look[t]) if np.abs(e.look[t]).sum() > 0 else None
+            if w == W['not']: s.neg = True
+            if mv in ('left', 'right') and prev is not None:
+                s.links.add((prev, o) if mv == 'right' else (o, prev))
+            if mv == 'event': s.series.append(o)
+            if mv in ('left', 'right', 'jump', 'event') and is_name(w): pend.append((o, c - CARE_ZERO, w))
+            if mv == 'remove': s.gone = o
+            if mv == 'follow':
+                if w in (W['start'], num(1)): s.first = o
+                if w in (num(2), W['next']): s.second = o
+                if w == W['this']: s.first = o
+            prev = o if mv in ('left', 'right', 'jump') else None
+        s.right = dict(s.links); s.left = {b: a for a, b in s.links}
+        for _ in range(2):
+            for o, off, w in pend:
+                x = o
+                for _ in range(abs(off)): x = (s.right if off > 0 else s.left).get(x)
+                if x is not None: s.name[w] = x
+        s.byobj = {o: w for w, o in s.name.items()}
+
+    def ident(s, v):
+        for i, u in enumerate(s.vecs):
+            if ((u - v) ** 2).mean() < .1: return i
+        s.vecs.append(v); return len(s.vecs) - 1
+
+    def order(s):
+        """The things in counting order from the start, after any removal."""
+        if s.series: seq = s.series[s.series.index(s.first):]
+        else:
+            step = s.right if s.first in s.right else s.left
+            seq, o = [], s.first
+            while o is not None: seq.append(o); o = step.get(o)
+        return [o for o in seq if o != s.gone]
+
+def solve(who, e, R):
+    """Return a word. who: ideal, guess, neighbours, numerals, next-only, no-direction, copy, ignore-change."""
+    r = Reading(e); a = r.asked
+    numeric = a[-1] == W['is']                        # "dax is ?" wants a numeral
+    seen_names = sorted(r.name)
+    refer = next((w for w in a if is_name(w)), None)
+    others = [w for w in seen_names if w != refer] or [SIL]
+    n_seen = len(r.byobj)
+    def guess(): return R.randrange(LO, n_seen + 1) if numeric else R.choice(others)
+    if who == 'guess': return guess()
+    if who == 'copy':                                 # last numeral or name heard before the question
+        for t in range(r.p - len(a) - 1, -1, -1):
+            if (is_num if numeric else is_name)(e.word[t]): return e.word[t]
+        return guess()
+    if who == 'numerals':                             # knows the count list, not the objects
+        ns = [w for w in a if is_num(w)]
+        return guess() if not ns else R.choice(others)
+    if who == 'neighbours':                           # knows who is beside whom, no direction or number
+        if numeric: return guess()
+        o = r.name[refer]
+        nb = [r.byobj[x] for x in (r.right.get(o), r.left.get(o)) if x in r.byobj]
+        return R.choice(nb or others)
+    if who == 'no-direction':                         # knows the row and number, not which way the count runs
+        r.first = R.choice([o for o in r.byobj if (o in r.right) != (o in r.left)])
+    seq = r.order(); o = r.name[refer]
+    if who == 'next-only':                            # knows direction along the row, not number
+        if numeric: return guess()
+        i = seq.index(o) + (1 if a[1] == W['after'] else -1)
+        return r.byobj[seq[i]] if 0 <= i < len(seq) else guess()
+    if who == 'ignore-change':                        # counted once, does not update
+        r.gone = None; seq = r.order()
+    if numeric: return num(seq.index(o) + 1)
+    d = a[0]
+    return r.byobj[seq[seq.index(o) + (d if a[1] in (W['after'], W['after2']) else -d)]]

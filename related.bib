@@ -1,0 +1,573 @@
+% Work related to the VA development model. Started 2026-12-29.
+%
+% Each entry has an annote (brief summary and relevance) and a summarybasis field:
+%   "abstract or description read"  = summary written after reading an abstract or description
+%   "general knowledge..."          = summary NOT yet checked against the paper; check before citing
+% Bibliographic details were checked against Crossref, OpenAlex or a web listing, except the
+% publication details of gelmangallistel1978 and carey2009.
+
+% ======================================================================
+% View Application and its background
+% ======================================================================
+
+@article{shrager1987,
+  author = {Shrager, Jeff},
+  title = {Theory Change via View Application in Instructionless Learning},
+  journal = {Machine Learning},
+  volume = {2},
+  number = {3},
+  pages = {247--276},
+  year = {1987},
+  doi = {10.1007/BF00058681},
+  annote = {Learners given a complex device without instruction change their theories by applying abstract views, which keeps the search through possible theories fast and coherent. Evaluated for psychological validity, generality and constraint on search. RELEVANCE: The source of VA.},
+  summarybasis = {abstract or description read}
+}
+
+@article{shragerklahr1986,
+  author = {Shrager, Jeff and Klahr, David},
+  title = {Instructionless Learning about a Complex Device: The Paradigm and Observations},
+  journal = {International Journal of Man-Machine Studies},
+  volume = {25},
+  number = {2},
+  pages = {153--189},
+  year = {1986},
+  doi = {10.1016/S0020-7373(86)80075-X},
+  annote = {The experimental paradigm: people work out a programmable toy (BigTrak) with no instructions. RELEVANCE: The human data VA was built to explain.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@inproceedings{shrager1989,
+  author = {Shrager, Jeff},
+  title = {Reinterpretation and the Perceptual Microstructure of Conceptual Knowledge: Cognition Considered as a Perceptual Skill},
+  booktitle = {Proceedings of the 11th Annual Conference of the Cognitive Science Society},
+  year = {1989},
+  note = {TITLE TO CONFIRM: listed under each half of this title in different places},
+  annote = {Argues that conceptual knowledge has substantial perceptual content, using the BigTrak studies. RELEVANCE: Why our learner has perceptual and motor streams.},
+  summarybasis = {abstract or description read}
+}
+
+@incollection{shrager1990,
+  author = {Shrager, Jeff},
+  title = {Commonsense Perception and the Psychology of Theory Formation},
+  booktitle = {Computational Models of Scientific Discovery and Theory Formation},
+  editor = {Shrager, Jeff and Langley, Pat},
+  publisher = {Morgan Kaufmann},
+  address = {San Mateo, CA},
+  pages = {437--470},
+  year = {1990},
+  annote = {Interweaves perception and cognition in theory formation; VA treats the device as an instance of a commonsense abstraction. RELEVANCE: Perceptual grounding as the answer to views and theories that share no terms.},
+  summarybasis = {abstract or description read}
+}
+
+@article{shragerjohnson1996,
+  author = {Shrager, Jeff and Johnson, Mark H.},
+  title = {Dynamic Plasticity Influences the Emergence of Function in a Simple Cortical Array},
+  journal = {Neural Networks},
+  volume = {9},
+  number = {7},
+  pages = {1119--1129},
+  year = {1996},
+  doi = {10.1016/0893-6080(96)00033-0},
+  annote = {A wave of plasticity moving over a simple cortical array leads later-developing regions to acquire more complex functions. RELEVANCE: The cortical-development component set aside for now.},
+  summarybasis = {abstract or description read}
+}
+
+
+% ======================================================================
+% Akin to VA: analogy, blending, class inclusion, conceptual change, pretense
+% ======================================================================
+
+@article{gentner1983,
+  author = {Gentner, Dedre},
+  title = {Structure-Mapping: A Theoretical Framework for Analogy},
+  journal = {Cognitive Science},
+  volume = {7},
+  number = {2},
+  pages = {155--170},
+  year = {1983},
+  doi = {10.1207/s15516709cog0702_3},
+  annote = {Analogy maps relations from a base domain to a target, by rules that depend on the structure of the knowledge and not its content. RELEVANCE: The main contrast with VA: two things stay separate ("like", not "is").},
+  summarybasis = {abstract or description read}
+}
+
+@article{falkenhainer1989,
+  author = {Falkenhainer, Brian and Forbus, Kenneth D. and Gentner, Dedre},
+  title = {The Structure-Mapping Engine: Algorithm and Examples},
+  journal = {Artificial Intelligence},
+  volume = {41},
+  number = {1},
+  pages = {1--63},
+  year = {1989},
+  doi = {10.1016/0004-3702(89)90077-5},
+  annote = {A program that implements structure-mapping. RELEVANCE: A symbolic model to compare with; needs shared structure to be given in advance.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{gentner2010,
+  author = {Gentner, Dedre},
+  title = {Bootstrapping the Mind: Analogical Processes and Symbol Systems},
+  journal = {Cognitive Science},
+  volume = {34},
+  number = {5},
+  pages = {752--775},
+  year = {2010},
+  doi = {10.1111/j.1551-6709.2010.01114.x},
+  annote = {Analogy and symbolic language each strengthen the other over development. RELEVANCE: Close to our question of whether relational words such as "next" carry a view across.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{doumas2008,
+  author = {Doumas, Leonidas A. A. and Hummel, John E. and Sandhofer, Catherine M.},
+  title = {A Theory of the Discovery and Predication of Relational Concepts},
+  journal = {Psychological Review},
+  volume = {115},
+  number = {1},
+  pages = {1--43},
+  year = {2008},
+  doi = {10.1037/0033-295X.115.1.1},
+  annote = {DORA: a neural-style model that discovers relational concepts from examples and comes to represent them explicitly. RELEVANCE: A developmental model of how relations such as "next" might be learned.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{fauconnier1998,
+  author = {Fauconnier, Gilles and Turner, Mark},
+  title = {Conceptual Integration Networks},
+  journal = {Cognitive Science},
+  volume = {22},
+  number = {2},
+  pages = {133--187},
+  year = {1998},
+  doi = {10.1207/s15516709cog2202_1},
+  annote = {Presents blending as a general operation, on a par with analogy and categorization, that combines mental spaces. RELEVANCE: A second contrast: blending is more symmetric than VA.},
+  summarybasis = {abstract or description read}
+}
+
+@article{glucksberg1990,
+  author = {Glucksberg, Sam and Keysar, Boaz},
+  title = {Understanding Metaphorical Comparisons: Beyond Similarity},
+  journal = {Psychological Review},
+  volume = {97},
+  number = {1},
+  pages = {3--18},
+  year = {1990},
+  doi = {10.1037/0033-295X.97.1.3},
+  annote = {Metaphors ("my job is a jail") are understood as class-inclusion statements, not as implicit similes. RELEVANCE: Perhaps the closest account to VA's "is", as opposed to "like".},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{leslie1987,
+  author = {Leslie, Alan M.},
+  title = {Pretense and Representation: The Origins of ``Theory of Mind"},
+  journal = {Psychological Review},
+  volume = {94},
+  number = {4},
+  pages = {412--426},
+  year = {1987},
+  doi = {10.1037/0033-295X.94.4.412},
+  annote = {Pretending that a banana is a telephone needs a representation kept apart from the literal one. RELEVANCE: Pretense as early "treat A as B", as in the first PMM.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{vosniadou1992,
+  author = {Vosniadou, Stella and Brewer, William F.},
+  title = {Mental Models of the Earth: A Study of Conceptual Change in Childhood},
+  journal = {Cognitive Psychology},
+  volume = {24},
+  number = {4},
+  pages = {535--585},
+  year = {1992},
+  doi = {10.1016/0010-0285(92)90018-W},
+  annote = {Children fit the statement that the earth is round to existing beliefs, producing mixed models such as a hollow sphere. RELEVANCE: An old theory being rebuilt around a new view, with old facts kept.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+
+% ======================================================================
+% Development of number
+% ======================================================================
+
+@book{gelmangallistel1978,
+  author = {Gelman, Rochel and Gallistel, C. R.},
+  title = {The Child's Understanding of Number},
+  publisher = {Harvard University Press},
+  year = {1978},
+  annote = {Proposes that counting principles, such as one-to-one correspondence and stable order, guide learning to count from early on. RELEVANCE: The classic "principles first" position.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@book{fuson1988,
+  author = {Fuson, Karen C.},
+  title = {Children's Counting and Concepts of Number},
+  publisher = {Springer},
+  year = {1988},
+  doi = {10.1007/978-1-4612-3754-9},
+  annote = {A detailed account of how children learn the number-word sequence and connect it to counting and quantity. RELEVANCE: Supports our order: a recited list first, then a sequence that can be entered anywhere.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{wynn1990,
+  author = {Wynn, Karen},
+  title = {Children's Understanding of Counting},
+  journal = {Cognition},
+  volume = {36},
+  number = {2},
+  pages = {155--193},
+  year = {1990},
+  doi = {10.1016/0010-0277(90)90003-3},
+  annote = {Young children can recite and count without knowing that counting tells how many. RELEVANCE: The gap between knowing the list and applying it, which is our row-as-count test.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{wynn1992,
+  author = {Wynn, Karen},
+  title = {Children's Acquisition of the Number Words and the Counting System},
+  journal = {Cognitive Psychology},
+  volume = {24},
+  number = {2},
+  pages = {220--251},
+  year = {1992},
+  doi = {10.1016/0010-0285(92)90008-P},
+  annote = {Children learn the exact meanings of "one", "two" and "three" one at a time before grasping how counting gives cardinality. RELEVANCE: Developmental pattern a fuller model should show.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{lecorre2007,
+  author = {Le Corre, Mathieu and Carey, Susan},
+  title = {One, Two, Three, Four, Nothing More: An Investigation of the Conceptual Sources of the Verbal Counting Principles},
+  journal = {Cognition},
+  volume = {105},
+  number = {2},
+  pages = {395--438},
+  year = {2007},
+  doi = {10.1016/j.cognition.2006.10.005},
+  annote = {Asks which nonverbal systems give the first numerals their meaning, and how the counting principles are built on them. RELEVANCE: Counting principles as constructed, not given.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{sarnecka2008,
+  author = {Sarnecka, Barbara W. and Carey, Susan},
+  title = {How Counting Represents Number: What Children Must Learn and When They Learn It},
+  journal = {Cognition},
+  volume = {108},
+  number = {3},
+  pages = {662--674},
+  year = {2008},
+  doi = {10.1016/j.cognition.2008.05.007},
+  annote = {Children who understand cardinality also know that moving one word along the list means adding one item. RELEVANCE: "Next" in the list matched to "one more", our shared relational word.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@book{carey2009,
+  author = {Carey, Susan},
+  title = {The Origin of Concepts},
+  publisher = {Oxford University Press},
+  year = {2009},
+  annote = {Argues that number is bootstrapped: a meaningless ordered list is a placeholder that is later given meaning by analogy with small sets. RELEVANCE: The nearest developmental theory to a view (the count list) being applied and rebuilding a theory.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{davidson2012,
+  author = {Davidson, Kathryn and Eng, Kortney and Barner, David},
+  title = {Does Learning to Count Involve a Semantic Induction?},
+  journal = {Cognition},
+  volume = {123},
+  number = {1},
+  pages = {162--173},
+  year = {2012},
+  doi = {10.1016/j.cognition.2011.12.013},
+  annote = {Finds that children who can count sets correctly often still lack general knowledge of how successive numbers relate. RELEVANCE: A caution: passing one count test is not having the whole view.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{alibali1999,
+  author = {Alibali, Martha W. and DiRusso, Alyssa A.},
+  title = {The Function of Gesture in Learning to Count: More than Keeping Track},
+  journal = {Cognitive Development},
+  volume = {14},
+  number = {1},
+  pages = {37--56},
+  year = {1999},
+  doi = {10.1016/S0885-2014(99)80017-3},
+  annote = {Pointing while counting helps children keep track and coordinate words with objects. RELEVANCE: Motor and attention streams in counting.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+
+% ======================================================================
+% Number and space (the later rungs: number line and beyond)
+% ======================================================================
+
+@article{dehaene1993,
+  author = {Dehaene, Stanislas and Bossini, Serge and Giraux, Pascal},
+  title = {The Mental Representation of Parity and Number Magnitude},
+  journal = {Journal of Experimental Psychology: General},
+  volume = {122},
+  number = {3},
+  pages = {371--396},
+  year = {1993},
+  doi = {10.1037/0096-3445.122.3.371},
+  annote = {Smaller numbers are answered faster with the left hand and larger ones with the right (the SNARC effect). RELEVANCE: Number and spatial order are linked in adults.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{siegleropfer2003,
+  author = {Siegler, Robert S. and Opfer, John E.},
+  title = {The Development of Numerical Estimation: Evidence for Multiple Representations of Numerical Quantity},
+  journal = {Psychological Science},
+  volume = {14},
+  number = {3},
+  pages = {237--250},
+  year = {2003},
+  doi = {10.1111/1467-9280.02438},
+  annote = {When placing numbers on a line, children shift with age from roughly logarithmic to linear spacing. RELEVANCE: Target behaviour for the number-line rung.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{sieglerramani2008,
+  author = {Siegler, Robert S. and Ramani, Geetha B.},
+  title = {Playing Linear Numerical Board Games Promotes Low-Income Children's Numerical Development},
+  journal = {Developmental Science},
+  volume = {11},
+  number = {5},
+  pages = {655--661},
+  year = {2008},
+  doi = {10.1111/j.1467-7687.2008.00714.x},
+  annote = {Playing board games with numbered squares in a line improved preschoolers' number knowledge. RELEVANCE: Experience in which a row IS a count: the human version of our experiment.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+
+% ======================================================================
+% Computational models of number learning
+% ======================================================================
+
+@article{piantadosi2012,
+  author = {Piantadosi, Steven T. and Tenenbaum, Joshua B. and Goodman, Noah D.},
+  title = {Bootstrapping in a Language of Thought: A Formal Model of Numerical Concept Learning},
+  journal = {Cognition},
+  volume = {123},
+  number = {2},
+  pages = {199--217},
+  year = {2012},
+  doi = {10.1016/j.cognition.2011.11.005},
+  annote = {A Bayesian learner searching over small programs moves through child-like stages to a full counting concept. RELEVANCE: Symbolic rival: the parts of the view are built in and learning composes them.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@inproceedings{rucinski2012,
+  author = {Ruci{\'n}ski, Marek and Cangelosi, Angelo and Belpaeme, Tony},
+  title = {Robotic Model of the Contribution of Gesture to Learning to Count},
+  booktitle = {IEEE International Conference on Development and Learning and Epigenetic Robotics},
+  pages = {1--6},
+  year = {2012},
+  doi = {10.1109/DevLrn.2012.6400579},
+  annote = {A robot model in which the movement of pointing contributes to learning to count. RELEVANCE: Motor stream in a counting model.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@inproceedings{hamer2013,
+  author = {Hamer, Aaron and Doumas, Leonidas A. A.},
+  title = {Discovering Quantification and Number in a Role-Filler Model},
+  booktitle = {Proceedings of the 35th Annual Meeting of the Cognitive Science Society},
+  year = {2013},
+  annote = {Uses DORA to explain how quantification and number concepts are learned from experience. RELEVANCE: Number from general relational learning.},
+  summarybasis = {abstract or description read}
+}
+
+@inproceedings{fang2018,
+  author = {Fang, Mengting and Zhou, Zhenglong and Chen, Sharon and McClelland, James L.},
+  title = {Can a Recurrent Neural Network Learn to Count Things?},
+  booktitle = {Proceedings of the 40th Annual Meeting of the Cognitive Science Society},
+  year = {2018},
+  url = {https://escholarship.org/uc/item/33h3496v},
+  annote = {A recurrent attention network learns to point to each item in turn, say the next number and stop, with no built-in counting knowledge. RELEVANCE: VERY CLOSE: attention, action and count words together. It is trained directly to count rows; we ask whether counting transfers to rows never counted.},
+  summarybasis = {abstract or description read}
+}
+
+@inproceedings{sabathiel2020,
+  author = {Sabathiel, Silvester and McClelland, James L. and Solstad, Trygve},
+  title = {A Computational Model of Learning to Count in a Multimodal, Interactive Environment},
+  booktitle = {Proceedings of the 42nd Annual Meeting of the Cognitive Science Society},
+  year = {2020},
+  url = {https://escholarship.org/uc/item/0gn0b19r},
+  annote = {One network in a multimodal, interactive setting learns several counting tasks from demonstrations, using general-purpose components. RELEVANCE: VERY CLOSE: many streams plus a teacher. A natural comparison model.},
+  summarybasis = {abstract or description read}
+}
+
+@article{pecyna2022,
+  author = {Pecyna, Leszek and Cangelosi, Angelo and Di Nuovo, Alessandro},
+  title = {A Robot that Counts Like a Child: A Developmental Model of Counting and Pointing},
+  journal = {Psychological Research},
+  volume = {86},
+  number = {8},
+  pages = {2495--2511},
+  year = {2022},
+  doi = {10.1007/s00426-020-01428-8},
+  note = {Published online 2020},
+  annote = {A deep network on the iCub robot counts while pointing, and is compared with children aged about four. RELEVANCE: Embodied counting with developmental comparison.},
+  summarybasis = {abstract or description read}
+}
+
+@article{thompson2024,
+  author = {Thompson, Jessica A. F. and Sheahan, Hannah and Dumbalska, Tsvetomira and Sandbrink, Julian and Piazza, Manuela and Summerfield, Christopher},
+  title = {Zero-Shot Counting with a Dual-Stream Neural Network Model},
+  journal = {Neuron},
+  volume = {112},
+  number = {24},
+  pages = {4147--4158.e5},
+  year = {2024},
+  doi = {10.1016/j.neuron.2024.10.008},
+  annote = {A network with separate streams for what is seen and where it looks counts kinds of objects it has never seen. RELEVANCE: Transfer of counting to new objects, by separating content from position.},
+  summarybasis = {abstract or description read}
+}
+
+
+% ======================================================================
+% Joint attention and word learning
+% ======================================================================
+
+@article{tomasello1986,
+  author = {Tomasello, Michael and Farrar, Michael Jeffrey},
+  title = {Joint Attention and Early Language},
+  journal = {Child Development},
+  volume = {57},
+  number = {6},
+  pages = {1454--1463},
+  year = {1986},
+  doi = {10.2307/1130423},
+  annote = {Links joint attention between mother and child to early word learning; following the child's focus helps. RELEVANCE: Why words in our world refer to what the caregiver attends to.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{baldwin1991,
+  author = {Baldwin, Dare A.},
+  title = {Infants' Contribution to the Achievement of Joint Reference},
+  journal = {Child Development},
+  volume = {62},
+  number = {5},
+  pages = {875--890},
+  year = {1991},
+  doi = {10.1111/j.1467-8624.1991.tb01577.x},
+  annote = {Infants use the speaker's gaze, not just what they themselves are looking at, to decide what a new word names. RELEVANCE: Our off-gaze naming is this situation.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{yusmith2012,
+  author = {Yu, Chen and Smith, Linda B.},
+  title = {Embodied Attention and Word Learning by Toddlers},
+  journal = {Cognition},
+  volume = {125},
+  number = {2},
+  pages = {244--262},
+  year = {2012},
+  doi = {10.1016/j.cognition.2012.06.016},
+  annote = {Head-camera recordings show toddlers learn names best when one object dominates their view. RELEVANCE: Supports starting with simple naming scenes.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+
+% ======================================================================
+% Learning, reusing and transferring structure in networks
+% ======================================================================
+
+@article{elman1993,
+  author = {Elman, Jeffrey L.},
+  title = {Learning and Development in Neural Networks: The Importance of Starting Small},
+  journal = {Cognition},
+  volume = {48},
+  number = {1},
+  pages = {71--99},
+  year = {1993},
+  doi = {10.1016/0010-0277(93)90058-4},
+  annote = {A network learned complex sentences only when it started with simple input or limited memory. RELEVANCE: Order of experience matters: prior language, and the mixed-language control.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{kemp2008,
+  author = {Kemp, Charles and Tenenbaum, Joshua B.},
+  title = {The Discovery of Structural Form},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume = {105},
+  number = {31},
+  pages = {10687--10692},
+  year = {2008},
+  doi = {10.1073/pnas.0802631105},
+  annote = {A Bayesian model discovers which form, such as a line, ring, tree or grid, best organizes a set of data. RELEVANCE: Nearly our ladder of views, but the forms come from a given grammar.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{whittington2020,
+  author = {Whittington, James C. R. and Muller, Timothy H. and Mark, Shirley and Chen, Guifen and Barry, Caswell and Burgess, Neil and Behrens, Timothy E. J.},
+  title = {The Tolman-Eichenbaum Machine: Unifying Space and Relational Memory through Generalization in the Hippocampal Formation},
+  journal = {Cell},
+  volume = {183},
+  number = {5},
+  pages = {1249--1263.e23},
+  year = {2020},
+  doi = {10.1016/j.cell.2020.10.024},
+  annote = {A model of the hippocampal system separates abstract structure from sensory content and reuses the structure in new settings. RELEVANCE: A mechanism for one view applying to many things.},
+  summarybasis = {abstract or description read}
+}
+
+@article{nelli2023,
+  author = {Nelli, Stephanie and Braun, Lukas and Dumbalska, Tsvetomira and Saxe, Andrew and Summerfield, Christopher},
+  title = {Neural Knowledge Assembly in Humans and Neural Networks},
+  journal = {Neuron},
+  volume = {111},
+  number = {9},
+  pages = {1504--1516.e9},
+  year = {2023},
+  doi = {10.1016/j.neuron.2023.02.014},
+  annote = {After learning two separate orderings, a single linking fact lets people, and suitably modified networks, join them into one line. RELEVANCE: VERY CLOSE: one piece of information reorganizes existing knowledge, as "start" should here.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}
+
+@article{kay2024,
+  author = {Kay, Kenneth and Biderman, Natalie and Khajeh, Ramin and Beiran, Manuel and Cueva, Christopher J. and Shohamy, Daphna and others},
+  title = {Emergent Neural Dynamics and Geometry for Generalization in a Transitive Inference Task},
+  journal = {PLOS Computational Biology},
+  volume = {20},
+  number = {4},
+  pages = {e1011954},
+  year = {2024},
+  doi = {10.1371/journal.pcbi.1011954},
+  annote = {Analyses how networks trained on neighbouring pairs infer the order of distant ones. RELEVANCE: What an internal ordered line can look like.},
+  summarybasis = {abstract or description read}
+}
+
+@misc{geerts2025,
+  author = {Geerts, Jesse and Chan, Stephanie and Clopath, Claudia and Stachenfeld, Kimberly},
+  title = {Relational Reasoning and Inductive Bias in Transformers Trained on a Transitive Inference Task},
+  year = {2025},
+  eprint = {2506.04289},
+  archivePrefix = {arXiv},
+  note = {Later versions are retitled},
+  annote = {Transformers that store neighbouring pairs in their weights infer distant ones. Those given the pairs in context do not, unless pretrained on structured tasks, and instead match and copy. RELEVANCE: A WARNING for our design, where the row is learned in context.},
+  summarybasis = {abstract or description read}
+}
+
+@article{lakebaroni2023,
+  author = {Lake, Brenden M. and Baroni, Marco},
+  title = {Human-Like Systematic Generalization through a Meta-Learning Neural Network},
+  journal = {Nature},
+  volume = {623},
+  number = {7985},
+  pages = {115--121},
+  year = {2023},
+  doi = {10.1038/s41586-023-06668-3},
+  annote = {A network trained over a stream of changing composition tasks generalizes systematically in a human-like way. RELEVANCE: Suggests varied practice may be enough for apparent VA; our no-practice condition tests beyond that.},
+  summarybasis = {abstract or description read}
+}
+
+@article{webb2023,
+  author = {Webb, Taylor and Holyoak, Keith J. and Lu, Hongjing},
+  title = {Emergent Analogical Reasoning in Large Language Models},
+  journal = {Nature Human Behaviour},
+  volume = {7},
+  number = {9},
+  pages = {1526--1541},
+  year = {2023},
+  doi = {10.1038/s41562-023-01659-w},
+  annote = {Tests large language models on analogy problems and reports performance at or above human level on many. RELEVANCE: The LLM approach we moved away from.},
+  summarybasis = {general knowledge, not yet checked against the paper}
+}

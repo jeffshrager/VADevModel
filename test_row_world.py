@@ -1,0 +1,82 @@
+"""Checks on the row world, including the gate: the ideal observer passes every count test, and no
+shortcut does. Run `python test_row_world.py` for the full table, or use pytest."""
+import random
+import numpy as np
+import pytest
+import row_world as w
+
+SOLVERS = ['ideal', 'guess', 'neighbours', 'numerals', 'next-only', 'no-direction', 'copy', 'ignore-change']
+TESTS = ['position', 'distance', 'reversal', 'removed', 'removed-before']
+KEY = ['distance', 'reversal', 'removed']
+
+
+def score(test, who, signal, n=1500, seed=0, **kw):
+    R, G, hit = random.Random(seed), random.Random(seed + 1), 0
+    for _ in range(n):
+        eps = w.probe(R, test, signal, **kw)
+        hit += all(w.solve(who, e, G) in e.q[-1]['ok'] for e in eps)   # reversal, distance: both ends right
+    return hit / n
+
+
+@pytest.mark.parametrize('signal', ['stated', 'shown'])
+@pytest.mark.parametrize('early', [False, True])
+def test_gate_ideal(signal, early):
+    for t in TESTS:
+        if early and t == 'reversal': continue
+        assert score(t, 'ideal', signal, 400, early=early) > .99, t
+
+
+@pytest.mark.parametrize('signal', ['stated', 'shown'])
+@pytest.mark.parametrize('test', KEY)
+def test_gate_shortcuts(test, signal):
+    for s in SOLVERS[1:-1]:
+        # without direction there are two candidates: 1 in 4 to get both ends, 1 in 2 when only one is asked
+        assert score(test, s, signal) < (.6 if (test, s) == ('removed', 'no-direction') else .35), s
+    if test == 'removed': assert score(test, 'ignore-change', signal) < .01
+
+
+def test_ideal_on_events():
+    for t in ('events-position', 'events-distance'):
+        for signal in ('stated', 'shown'):
+            assert score(t, 'ideal', signal, 300) > .99
+
+
+def test_probe_answer_never_given():
+    """Before the question, no numeral that answers a position probe has been spoken."""
+    R = random.Random(3)
+    for signal in ('stated', 'shown'):
+        for t in ('position', 'reversal', 'removed'):
+            for _ in range(500):
+                for e in w.probe(R, t, signal):
+                    q = e.q[-1]
+                    assert not (q['ok'] & set(e.word[:q['pos']]) and t != 'removed'), t
+                    assert len(e.q) == 1
+
+
+def test_conditions():
+    """What each condition must and must not contain."""
+    R = random.Random(4)
+    for cond in w.CONDITIONS:
+        for stage in (1, 2, 'mix'):
+            for _ in range(400):
+                e = w.training_episode(R, cond, stage)
+                assert len(e.word) <= w.MAXLEN
+                nums = any(w.is_num(x) for x in e.word)
+                row = any(w.MOVES[m] in ('left', 'right', 'jump') for m in e.move)
+                if stage == 1: assert not nums
+                if cond in ('events', 'events-split'): assert not (nums and row)
+                if cond == 'events-split' and nums:
+                    assert not {w.W[x] for x in ('next', 'previous', 'after', 'before')} & set(e.word)
+                if nums and row: assert len({x for x in e.word if w.is_name(x)}) <= 6
+
+
+def test_reproducible():
+    a, b = (w.collate([w.training_episode(random.Random(5), 'rows', 2)]) for _ in range(2))
+    assert all(np.array_equal(a[k], b[k]) for k in a)
+
+
+if __name__ == '__main__':
+    for signal in ('stated', 'shown'):
+        print(f'\n{signal:16s}' + ''.join(f'{s:>14s}' for s in SOLVERS))
+        for t in TESTS:
+            print(f'{t:16s}' + ''.join(f'{score(t, s, signal):14.2f}' for s in SOLVERS))

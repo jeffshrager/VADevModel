@@ -2,6 +2,13 @@
 
 Brief for building this in Claude Code. Written 2026-12-28.
 
+> **Update, 2026-12-29.** The world described here has been replaced by the row-as-count world (see `README.md`). The question, rationale and definition of VA still stand. Reasons for the change:
+>
+> - Every kind is a row of one lookup table, so treating an A as a B only swaps rows. Nothing in A's theory has to be rebuilt.
+> - In about 30% of demonstration probes, the probed action has just been demonstrated, so the answer is in view.
+> - In about 13% of midway probes, the object was never acted on before the cue.
+> - `pmm.py` leaves the world number out of its output filenames, so replicates in different worlds overwrite each other.
+
 ## Question
 
 Can a small network with no built-in mechanism for View Application (VA) come to do VA through development? If so, what has to be in place first, and which experiences does it need?

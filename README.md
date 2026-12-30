@@ -1,0 +1,31 @@
+# VADevModel
+
+Can a small learner with no built-in mechanism for View Application (VA) come to do VA through perceptual, motor, language and joint-attention experience?
+
+## Current work: row-as-count
+
+A learner knows a row of objects by who is next to whom, and knows counting from elsewhere. Told "this is count", or shown someone starting to count it, can it rebuild the row *as a count*?
+
+| File | What it is |
+|---|---|
+| `row_world.py` | The world, the training experience, the tests, and scripted solvers |
+| `row_model.py` | The learner, a small causal transformer |
+| `row_run.py` | Training and testing |
+| `test_row_world.py` | Checks, including that no scripted shortcut passes the key tests |
+| `PLAN.md` | The approved design |
+| `PREDICTIONS.md` | Not written yet. To be committed before the main runs |
+| `related.bib` | Annotated bibliography. Check each entry's `summarybasis` before relying on its summary |
+| `results/` | Scores and logs (trained models are not in the repository) |
+| `seshsums/` | Session summaries. Start with the latest |
+
+```
+python3.12 -m venv .venv
+.venv/bin/pip install "torch==2.2.2" "numpy<2" pytest
+.venv/bin/python -m pytest test_row_world.py
+.venv/bin/python row_run.py rows 0 10000
+```
+
+## Background
+
+- `PMM.md`, `pmm.py`: the first version, with its brief and early results. The definition of VA and the rationale still apply. The world has been replaced.
+- `20260425_VA_Experiments_Proposal.md`, `VAandLLMs.tex`: earlier work looking for VA inside existing LLMs.
