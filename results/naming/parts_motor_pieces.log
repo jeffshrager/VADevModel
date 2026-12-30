@@ -1,0 +1,44 @@
+pieces 0 0s 0.00
+pieces 200 50s 0.19
+  ping 21:45:45 pieces 60s step 236 loss 2.181
+pieces 400 109s 0.21
+  ping 21:46:45 pieces 120s step 436 loss 1.980
+pieces 600 164s 0.24
+  ping 21:47:45 pieces 180s step 663 loss 1.941
+pieces 800 217s 0.20
+  ping 21:48:45 pieces 240s step 900 loss 1.931
+pieces 1000 265s 0.24
+  ping 21:49:45 pieces 301s step 1149 loss 1.906
+pieces 1200 313s 0.20
+pieces 1400 360s 0.24
+  ping 21:50:46 pieces 361s step 1405 loss 1.896
+pieces 1600 408s 0.27
+  ping 21:51:46 pieces 421s step 1653 loss 1.913
+pieces 1800 454s 0.28
+  ping 21:52:46 pieces 481s step 1924 loss 1.840
+pieces 2000 498s 0.51
+  ping 21:53:46 pieces 541s step 2188 loss 1.666
+pieces 2200 544s 0.67
+pieces 2400 593s 0.62
+  ping 21:54:46 pieces 601s step 2434 loss 1.597
+pieces 2600 640s 0.69
+  ping 21:55:46 pieces 661s step 2695 loss 1.587
+pieces 2800 686s 0.68
+  ping 21:56:46 pieces 721s step 2963 loss 1.562
+pieces 3000 729s 0.66
+pieces 3200 776s 0.65
+  ping 21:57:46 pieces 781s step 3228 loss 1.559
+pieces 3400 822s 0.64
+  ping 21:58:46 pieces 842s step 3487 loss 1.523
+pieces 3600 868s 0.66
+  ping 21:59:46 pieces 902s step 3750 loss 1.547
+pieces 3800 913s 0.67
+pieces 4000 961s 0.66
+  ping 22:00:46 pieces 962s step 4004 loss 1.550
+pieces 4200 1006s 0.66
+  ping 22:01:47 pieces 1022s step 4266 loss 1.555
+pieces 4400 1054s 0.66
+  ping 22:02:47 pieces 1082s step 4524 loss 1.504
+pieces 4600 1106s 0.70
+  ping 22:03:47 pieces 1142s step 4729 loss 1.509
+pieces 4800 1160s 0.98

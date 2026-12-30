@@ -72,9 +72,15 @@ class Episode:
 def names_for(R, n):
     return [NNUM + 1 + i for i in R.sample(range(NNAME), n)]
 
-def explore_row(e, row, name):
-    """See the row as two overlapping fragments, each walked in its own direction."""
+def explore_row(e, row, name, level=3):
+    """See the row as two overlapping fragments, each walked in its own direction. Easier levels:
+    1 = one walk from end to end; 1 and 2 = every object named while it is in view."""
     R, n = e.R, len(row)
+    if level == 1:
+        way = R.choice(['left', 'right'])
+        for i, o in enumerate(row if way == 'right' else row[::-1]):
+            e.step(o, way if i else 'jump', name[o], CARE_ZERO)
+        return
     c = R.randrange(1, n - 1)
     d = min(n - 1, c + R.randrange(0, 2))            # fragments share one or two objects
     frags = [list(range(0, d + 1)), list(range(c, n))]
@@ -87,7 +93,7 @@ def explore_row(e, row, name):
     said = []
     for p, _ in visits:
         u, off = R.random(), 0
-        if u < .4:                                    # caregiver names a neighbour, not this one
+        if u < .4 and level == 3:                     # caregiver names a neighbour, not this one
             off = R.choice([o for o in (-1, 1) if 0 <= p + o < n])
         said.append(off)
     for p in range(n):                                # everything gets named at least once
@@ -175,9 +181,10 @@ def ep_name(R, nq=6):
     for _ in range(nq): ask_name(e, things, name)
     return e
 
-def ep_explore(R, nq=5):
+def ep_explore(R, nq=5, level=3):
+    """Levels 1 and 2 ask only about neighbours; level 3 adds second rows, removal and naming."""
     e = Episode(R)
-    two = R.random() < .2
+    two = level == 3 and R.random() < .2
     rows, pool = [], names_for(R, 16)
     for r in range(2 if two else 1):
         n = R.randrange(4, 6) if two else R.randrange(5, 9)
@@ -188,14 +195,14 @@ def ep_explore(R, nq=5):
             e.step(word=W[w], care=CARE_SWEEP if w == 'this' else CARE_NONE)
     for r, (row, name) in enumerate(rows):
         if r: e.step(move='other-row')
-        explore_row(e, row, name)
+        explore_row(e, row, name, level)
     row, name = R.choice(rows)
-    if not two and R.random() < .25:
+    if level == 3 and not two and R.random() < .25:
         row = remove(e, row, R.choice(row))
     order = row if R.random() < .5 else row[::-1]
     show_direction(e, order)
     for _ in range(nq):
-        u = R.random()
+        u = R.random() if level == 3 else 0
         if u < .65: ask_neighbour(e, order, name)
         elif u < .8: ask_beside(e, order, name)
         else:
@@ -254,13 +261,14 @@ def ep_counted(R, scramble=False, nq=5):
     ask_count_questions(e, order, name, nq)
     return e
 
-def training_episode(R, cond, stage):
-    """stage: 1 = prior language only, 2 = everything, 'mix' = both at overall proportions."""
+def training_episode(R, cond, stage, level=None):
+    """stage: 1 = prior language only, 2 = everything, 'mix' = both at overall proportions.
+    level: difficulty of row scenes; None = an even mixture of easy, medium and full."""
     split = cond == 'events-split'
     if stage == 'mix':                                # same totals as stage 1 then stage 2
         stage = 1 if R.random() < STAGE1_SHARE else 2
     if stage == 1 or R.random() < .3:
-        e = ep_name(R) if R.random() < .3 else ep_explore(R)
+        e = ep_name(R) if R.random() < .3 else ep_explore(R, level=level or R.randrange(1, 4))
     else:
         u = R.random()
         has_rows = cond not in ('events', 'events-split')
