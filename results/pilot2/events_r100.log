@@ -1,0 +1,62 @@
+events 100 24250 0s rate=0.00100 naming-delayed=0.94 neighbour-inside=0.85 recite=0.00 events-position=0.00 events-distance=0.01 position/stated=0.00 distance/stated=0.00 reversal/stated=0.00 removed/stated=0.00 position/shown=0.00 distance/shown=0.00 reversal/shown=0.00 removed/shown=0.00
+  ping 12:00:07 events 100 60s step 24477/36250 loss 1.709
+  ping 12:01:08 events 100 120s step 24735/36250 loss 1.566
+  ping 12:02:08 events 100 180s step 24995/36250 loss 1.448
+  ping 12:03:08 events 100 241s testing more
+events 100 25250 239s rate=0.00092 naming-delayed=0.92 neighbour-inside=0.84 recite=0.99 events-position=0.91 events-distance=0.71 position/stated=0.13 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.10 position/shown=0.10 distance/shown=0.00 reversal/shown=0.02 removed/shown=0.07
+  ping 12:04:08 events 100 301s step 25480/36250 loss 1.449
+  ping 12:05:08 events 100 361s step 25740/36250 loss 1.417
+  ping 12:06:08 events 100 421s step 26000/36250 loss 1.374
+  ping 12:07:08 events 100 481s testing removed/stated
+events 100 26250 478s rate=0.00083 naming-delayed=0.86 neighbour-inside=0.81 recite=1.00 events-position=0.99 events-distance=0.99 position/stated=0.12 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.06 position/shown=0.10 distance/shown=0.00 reversal/shown=0.00 removed/shown=0.04
+  ping 12:08:08 events 100 541s step 26487/36250 loss 1.370
+  ping 12:09:08 events 100 601s step 26745/36250 loss 1.373
+  ping 12:10:08 events 100 661s step 27005/36250 loss 1.394
+  ping 12:11:09 events 100 721s testing reversal-long/stated
+events 100 27250 718s rate=0.00075 naming-delayed=0.92 neighbour-inside=0.84 recite=1.00 events-position=1.00 events-distance=0.99 position/stated=0.14 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.05 position/shown=0.12 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.04
+  ping 12:12:09 events 100 782s step 27492/36250 loss 1.345
+  ping 12:13:09 events 100 842s step 27753/36250 loss 1.380
+  ping 12:14:09 events 100 902s step 28012/36250 loss 1.347
+  ping 12:15:09 events 100 962s testing reversal/shown
+events 100 28250 957s rate=0.00067 naming-delayed=0.94 neighbour-inside=0.86 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.16 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.08 position/shown=0.13 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.06
+  ping 12:16:09 events 100 1022s step 28489/36250 loss 1.358
+  ping 12:17:09 events 100 1082s step 28750/36250 loss 1.403
+  ping 12:18:10 events 100 1142s step 29008/36250 loss 1.366
+  ping 12:19:10 events 100 1203s testing removed-long/stated
+events 100 29250 1199s rate=0.00058 naming-delayed=0.92 neighbour-inside=0.85 recite=1.00 events-position=0.99 events-distance=1.00 position/stated=0.14 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.12 position/shown=0.14 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.09
+  ping 12:20:10 events 100 1263s step 29488/36250 loss 1.380
+  ping 12:21:10 events 100 1323s step 29749/36250 loss 1.391
+  ping 12:22:10 events 100 1383s step 30008/36250 loss 1.396
+  ping 12:23:10 events 100 1443s testing removed-long/stated
+events 100 30250 1439s rate=0.00050 naming-delayed=0.94 neighbour-inside=0.85 recite=0.99 events-position=1.00 events-distance=1.00 position/stated=0.15 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.08 position/shown=0.13 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.06
+  ping 12:24:10 events 100 1503s step 30493/36250 loss 1.358
+  ping 12:25:10 events 100 1563s step 30756/36250 loss 1.375
+  ping 12:26:10 events 100 1623s step 31025/36250 loss 1.367
+events 100 31250 1675s rate=0.00042 naming-delayed=0.94 neighbour-inside=0.84 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.15 distance/stated=0.00 reversal/stated=0.04 removed/stated=0.08 position/shown=0.13 distance/shown=0.00 reversal/shown=0.02 removed/shown=0.06
+  ping 12:27:11 events 100 1684s step 31254/36250 loss 1.404
+  ping 12:28:11 events 100 1744s step 31502/36250 loss 1.389
+  ping 12:29:11 events 100 1804s step 31745/36250 loss 1.400
+  ping 12:30:11 events 100 1864s step 31984/36250 loss 1.340
+  ping 12:31:11 events 100 1924s step 32230/36250 loss 1.389
+events 100 32250 1929s rate=0.00033 naming-delayed=0.93 neighbour-inside=0.85 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.17 distance/stated=0.00 reversal/stated=0.05 removed/stated=0.11 position/shown=0.13 distance/shown=0.00 reversal/shown=0.02 removed/shown=0.05
+  ping 12:32:12 events 100 1984s step 32439/36250 loss 1.355
+  ping 12:33:12 events 100 2045s step 32687/36250 loss 1.381
+  ping 12:34:12 events 100 2105s step 32932/36250 loss 1.338
+  ping 12:35:12 events 100 2165s step 33180/36250 loss 1.378
+events 100 33250 2182s rate=0.00025 naming-delayed=0.93 neighbour-inside=0.86 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.13 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.08 position/shown=0.11 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.04
+  ping 12:36:12 events 100 2225s step 33393/36250 loss 1.294
+  ping 12:37:12 events 100 2285s step 33642/36250 loss 1.365
+  ping 12:38:12 events 100 2345s step 33890/36250 loss 1.328
+  ping 12:39:13 events 100 2406s step 34133/36250 loss 1.367
+events 100 34250 2434s rate=0.00017 naming-delayed=0.94 neighbour-inside=0.86 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.15 distance/stated=0.00 reversal/stated=0.04 removed/stated=0.09 position/shown=0.12 distance/shown=0.00 reversal/shown=0.02 removed/shown=0.06
+  ping 12:40:13 events 100 2466s step 34348/36250 loss 1.373
+  ping 12:41:13 events 100 2526s step 34597/36250 loss 1.328
+  ping 12:42:13 events 100 2586s step 34846/36250 loss 1.370
+  ping 12:43:13 events 100 2646s step 35093/36250 loss 1.332
+events 100 35250 2684s rate=0.00008 naming-delayed=0.94 neighbour-inside=0.86 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.14 distance/stated=0.00 reversal/stated=0.05 removed/stated=0.10 position/shown=0.10 distance/shown=0.00 reversal/shown=0.02 removed/shown=0.05
+  ping 12:44:13 events 100 2706s step 35308/36250 loss 1.359
+  ping 12:45:13 events 100 2766s step 35558/36250 loss 1.384
+  ping 12:46:13 events 100 2826s step 35807/36250 loss 1.360
+  ping 12:47:14 events 100 2886s step 36056/36250 loss 1.378
+  ping 12:48:25 events 100 2958s testing neighbour
+events 100 36250 2958s rate=0.00005 naming-delayed=0.93 neighbour-inside=0.90 recite=1.00 events-position=1.00 events-distance=1.00 position/stated=0.14 distance/stated=0.00 reversal/stated=0.02 removed/stated=0.10 position/shown=0.12 distance/shown=0.00 reversal/shown=0.01 removed/shown=0.09
