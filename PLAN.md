@@ -142,6 +142,7 @@ If `rows` fails on longer rows, this learner has memorized counted rows and has 
 - Run it after the main behavioural tests, and report it separately from the pass mark.
 
 **Applying the view unprompted** (phase 4 in the paper's figure). Useful, not critical (Jeff, 2026-12-30). A new row, and nobody mentions counting: does the learner begin to treat it as a count?
+- **No need to rerun phases 1-3:** every run saves its final learner and optimizer state, with the condition, replicate, step and code version. Each phase 4 attempt branches from those. Phase 3 only tests, so nothing is learned after phase 2.
 - **Preferred route, automatic:** withdraw the prompt gradually during training: "this is count", then only "one, two", then only "one", then nothing.
 - **Other route, metacognitive:** the learner prompts itself. It already predicts words, so it could come to produce "this is count" and then respond to it.
 - **Tests:** look at what it does unasked, since a number question suggests the view. Use rows longer than those practised, and something never counted in training. Include things that should not be counted, so that always counting does not pass.

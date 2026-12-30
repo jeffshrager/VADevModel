@@ -9,7 +9,7 @@ Conditions of one replicate share a language stage, so they start as the same le
 A replicate has its own experience and its own starting network, both set by REPLICATE.
 Test items are fixed per replicate and shared by all conditions, so conditions are compared
 on identical items."""
-import argparse, json, os, random, time
+import argparse, json, os, random, subprocess, time
 import torch, torch.nn as nn
 import row_world as w
 from row_model import RowLearner, loss_fn
@@ -99,6 +99,12 @@ def train(m, opt, R, cond, stage, s, lang, steps):
     return loss.item()
 
 
+def version():
+    """The code's git commit, marked if any of the code has been changed since."""
+    git = lambda *x: subprocess.run(['git', *x], capture_output=True, text=True, cwd=os.path.dirname(os.path.abspath(__file__))).stdout.strip()
+    return git('rev-parse', '--short', 'HEAD') + ('+changes' if git('status', '--porcelain', '--', 'row_world.py', 'row_model.py', 'row_run.py') else '')
+
+
 def fresh(rep):
     torch.manual_seed(rep); m = RowLearner()
     return m, torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=0.01)
@@ -153,7 +159,7 @@ if __name__ == '__main__':
                    help='language only: these two conditions need their own language stage')
     a.add_argument('--match', action='store_true', help='language only: run as long as the ordinary learner of this replicate')
     a.add_argument('--ping', type=float, default=60, help='seconds between keep-alive lines')
-    a = a.parse_args(); torch.set_num_threads(1); os.makedirs(a.out, exist_ok=True)
+    a = a.parse_args(); code = version(); torch.set_num_threads(1); os.makedirs(a.out, exist_ok=True)
     stage = lambda c: f'{a.out}/language{"_" + c if c in OWN_LANGUAGE else ""}_r{a.rep}'
     load = lambda c: torch.load(stage(c) + '.pt')
     if a.what == 'language':
@@ -164,4 +170,6 @@ if __name__ == '__main__':
         res, m, opt = run(a.what, a.rep, a.steps, None if mixed else load(a.what), load('rows')['lang'] if mixed else None, a.n, final=a.final, gap=a.ping)
         f = f'{a.out}/{a.what}_r{a.rep}_s{a.steps}'
     json.dump(res, open(f + '.json', 'w'))
-    torch.save(dict(lang=res['lang'], model=m.state_dict(), opt=opt.state_dict()), f + '.pt')
+    # everything needed to branch from this learner later (say, several versions of phase 4)
+    torch.save(dict(lang=res['lang'], step=res['hist'][-1]['step'], cond=a.what, rep=a.rep, code=code, torch=torch.__version__,
+                    model=m.state_dict(), opt=opt.state_dict()), f + '.pt')
