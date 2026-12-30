@@ -66,3 +66,15 @@ Still before any main run.
 | 13 | "Next"/"previous" for two-neighbour objects, and the learning rate, are logged at every test | The overall score hid the failure on direction | Pilot learners' errors |
 
 **Result.** Four learners trained without interruption all reached 85%, after 12,500 (learner 101), 16,000 (102), 24,250 (100) and 25,000 steps (103), under a limit of 30,000. This confirms that length was the problem, not the restarted learning rate. The learners differed mainly in when they stopped guessing the side: two-neighbour scores first passed 60% at 9,500, 11,250, 17,750 and 19,250 steps, and mastery came 3,000 to 6,500 steps later. The slowest learner used 83% of the limit, so the main runs should allow more than 30,000. Because replicates differ twofold in language experience, comparisons between conditions must be made within a replicate. Logs: `results/pilot2/`.
+
+### 2026-12-30, late morning: first pilot pair (learner 101, `events` and `rows`, 12,000 steps)
+
+One learner per condition, so nothing here is a finding. Both recite and count sounds almost perfectly by the end.
+
+- **`events`** (never saw a counted row) is near chance on every row test: position 14%, distance 0% and reversal 2% (both answers of a pair right), unasked change 17%. It does answer mostly with numbers (77% of the weight), so the words "this is count" have some effect, but not the right numbers.
+- **`rows`** (practised on rows of 5 or 6): position 69%, reversal 53%, unasked change 32%, distance 4%. On rows of 8: 35%, 19%, 38%, 6%.
+- **What the tests did not show.** `row_diagnose.py` (new) asks one question at a time, by row length, including the very questions practised. Position was right on 98% and 96% of rows of 5 and 6, 49% of 7, 33% of 8. Distance was right only 76% of the time on practised questions, and worst for two to four steps, so its failure on longer rows says little yet.
+- **A possible flaw in the design.** The seventh object of a row was never called "seven" (0 of 155). Practice stops at six, so no number above six is ever heard of an object in a row, and only two lengths are ever seen. A learner could fail on longer rows for that reason alone. This is not the whole story, since third to sixth objects also suffer in longer rows (31-78% for 7, 15-70% for 8).
+- **A gap in the tests.** The main tests mix practised and longer rows (5 to 8). They should report practised lengths separately, or a learner that never mastered the practised skill looks like one that failed to extend it.
+
+**Main runs held**, following the rule agreed beforehand: stop and think if learners that have practised counting rows fail on longer ones. Two trials started meanwhile, both from learner 101: `rows` for 24,000 steps, and `rows` with practice on rows of 3 to 6 (in a separate copy of the code; the world is unchanged).
