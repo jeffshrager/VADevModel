@@ -1,0 +1,1042 @@
+{
+ "about": {
+  "description": "Learner 103 after 25000 steps. Experience: the language stage only: naming, exploring rows, \"next\" and \"previous\"; no numbers.",
+  "file": "language_r103.pt",
+  "condition": "language",
+  "replicate": 103,
+  "step": 25000,
+  "language_steps": 25000,
+  "branched_from": null,
+  "contains": "model: weights; opt: optimizer state; lang: steps of language",
+  "network": {
+   "parameters": 819662,
+   "layers": 4,
+   "units": 128,
+   "heads": 4
+  },
+  "code": "1acf9cc (training began 08:35, minutes before this commit was made)",
+  "torch": "2.2.2",
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "saved": "2026-12-30 10:17",
+  "scores": "hist: every test, proportion correct; the last entry is this learner",
+  "note": "This description was added after the run; the .pt file does not contain it."
+ },
+ "rep": 103,
+ "cond": "rows",
+ "lang": 25000,
+ "mastered": true,
+ "level": 0.85,
+ "hist": [
+  {
+   "step": 0,
+   "secs": 2.1457672119140625e-06,
+   "rate": 5e-06,
+   "neighbour": 0.03,
+   "neighbour-inside": 0.04,
+   "beside": 0.03333333333333333,
+   "naming": 0.0,
+   "naming-delayed": 0.0
+  },
+  {
+   "step": 250,
+   "secs": 64.07365083694458,
+   "rate": 0.001,
+   "neighbour": 0.21333333333333335,
+   "neighbour-inside": 0.2,
+   "beside": 0.27,
+   "naming": 0.07333333333333333,
+   "naming-delayed": 0.06
+  },
+  {
+   "step": 500,
+   "secs": 126.09736490249634,
+   "rate": 0.001,
+   "neighbour": 0.18666666666666668,
+   "neighbour-inside": 0.18666666666666668,
+   "beside": 0.3233333333333333,
+   "naming": 0.07,
+   "naming-delayed": 0.15
+  },
+  {
+   "step": 750,
+   "secs": 187.58521914482117,
+   "rate": 0.001,
+   "neighbour": 0.23,
+   "neighbour-inside": 0.17,
+   "beside": 0.3566666666666667,
+   "naming": 0.11,
+   "naming-delayed": 0.12333333333333334
+  },
+  {
+   "step": 1000,
+   "secs": 251.71580910682678,
+   "rate": 0.001,
+   "neighbour": 0.21333333333333335,
+   "neighbour-inside": 0.19666666666666666,
+   "beside": 0.30333333333333334,
+   "naming": 0.4033333333333333,
+   "naming-delayed": 0.09666666666666666
+  },
+  {
+   "step": 1250,
+   "secs": 315.7700879573822,
+   "rate": 0.001,
+   "neighbour": 0.25,
+   "neighbour-inside": 0.17666666666666667,
+   "beside": 0.3233333333333333,
+   "naming": 0.6333333333333333,
+   "naming-delayed": 0.08666666666666667
+  },
+  {
+   "step": 1500,
+   "secs": 377.22115302085876,
+   "rate": 0.001,
+   "neighbour": 0.19333333333333333,
+   "neighbour-inside": 0.16,
+   "beside": 0.3233333333333333,
+   "naming": 0.7233333333333334,
+   "naming-delayed": 0.12
+  },
+  {
+   "step": 1750,
+   "secs": 439.6127669811249,
+   "rate": 0.001,
+   "neighbour": 0.18666666666666668,
+   "neighbour-inside": 0.16666666666666666,
+   "beside": 0.30333333333333334,
+   "naming": 0.8133333333333334,
+   "naming-delayed": 0.10333333333333333
+  },
+  {
+   "step": 2000,
+   "secs": 500.8537609577179,
+   "rate": 0.001,
+   "neighbour": 0.21666666666666667,
+   "neighbour-inside": 0.19,
+   "beside": 0.31666666666666665,
+   "naming": 0.8266666666666667,
+   "naming-delayed": 0.10666666666666667
+  },
+  {
+   "step": 2250,
+   "secs": 563.9577889442444,
+   "rate": 0.001,
+   "neighbour": 0.2,
+   "neighbour-inside": 0.19,
+   "beside": 0.2733333333333333,
+   "naming": 0.8033333333333333,
+   "naming-delayed": 0.10666666666666667
+  },
+  {
+   "step": 2500,
+   "secs": 628.7955541610718,
+   "rate": 0.001,
+   "neighbour": 0.22,
+   "neighbour-inside": 0.16,
+   "beside": 0.2966666666666667,
+   "naming": 0.82,
+   "naming-delayed": 0.02666666666666667
+  },
+  {
+   "step": 2750,
+   "secs": 690.1830148696899,
+   "rate": 0.001,
+   "neighbour": 0.18,
+   "neighbour-inside": 0.20666666666666667,
+   "beside": 0.32666666666666666,
+   "naming": 0.8033333333333333,
+   "naming-delayed": 0.17666666666666667
+  },
+  {
+   "step": 3000,
+   "secs": 751.2548260688782,
+   "rate": 0.001,
+   "neighbour": 0.30333333333333334,
+   "neighbour-inside": 0.2633333333333333,
+   "beside": 0.37,
+   "naming": 0.82,
+   "naming-delayed": 0.2866666666666667
+  },
+  {
+   "step": 3250,
+   "secs": 812.8873159885406,
+   "rate": 0.001,
+   "neighbour": 0.37333333333333335,
+   "neighbour-inside": 0.33,
+   "beside": 0.54,
+   "naming": 0.8266666666666667,
+   "naming-delayed": 0.66
+  },
+  {
+   "step": 3500,
+   "secs": 875.2142572402954,
+   "rate": 0.001,
+   "neighbour": 0.44,
+   "neighbour-inside": 0.38,
+   "beside": 0.64,
+   "naming": 0.8233333333333334,
+   "naming-delayed": 0.69
+  },
+  {
+   "step": 3750,
+   "secs": 937.8231859207153,
+   "rate": 0.001,
+   "neighbour": 0.49333333333333335,
+   "neighbour-inside": 0.43,
+   "beside": 0.7833333333333333,
+   "naming": 0.7566666666666667,
+   "naming-delayed": 0.6433333333333333
+  },
+  {
+   "step": 4000,
+   "secs": 1000.3688671588898,
+   "rate": 0.001,
+   "neighbour": 0.5466666666666666,
+   "neighbour-inside": 0.4166666666666667,
+   "beside": 0.7966666666666666,
+   "naming": 0.8,
+   "naming-delayed": 0.7066666666666667
+  },
+  {
+   "step": 4250,
+   "secs": 1065.6634149551392,
+   "rate": 0.001,
+   "neighbour": 0.5866666666666667,
+   "neighbour-inside": 0.47333333333333333,
+   "beside": 0.8433333333333334,
+   "naming": 0.7833333333333333,
+   "naming-delayed": 0.73
+  },
+  {
+   "step": 4500,
+   "secs": 1131.4957230091095,
+   "rate": 0.001,
+   "neighbour": 0.5833333333333334,
+   "neighbour-inside": 0.44666666666666666,
+   "beside": 0.8766666666666667,
+   "naming": 0.8033333333333333,
+   "naming-delayed": 0.7533333333333333
+  },
+  {
+   "step": 4750,
+   "secs": 1195.6144351959229,
+   "rate": 0.001,
+   "neighbour": 0.6066666666666667,
+   "neighbour-inside": 0.49666666666666665,
+   "beside": 0.88,
+   "naming": 0.81,
+   "naming-delayed": 0.7433333333333333
+  },
+  {
+   "step": 5000,
+   "secs": 1256.6523909568787,
+   "rate": 0.001,
+   "neighbour": 0.57,
+   "neighbour-inside": 0.51,
+   "beside": 0.8766666666666667,
+   "naming": 0.7966666666666666,
+   "naming-delayed": 0.8
+  },
+  {
+   "step": 5250,
+   "secs": 1315.9372231960297,
+   "rate": 0.001,
+   "neighbour": 0.5866666666666667,
+   "neighbour-inside": 0.4633333333333333,
+   "beside": 0.8933333333333333,
+   "naming": 0.8266666666666667,
+   "naming-delayed": 0.7833333333333333
+  },
+  {
+   "step": 5500,
+   "secs": 1375.5826981067657,
+   "rate": 0.001,
+   "neighbour": 0.55,
+   "neighbour-inside": 0.49333333333333335,
+   "beside": 0.89,
+   "naming": 0.84,
+   "naming-delayed": 0.7766666666666666
+  },
+  {
+   "step": 5750,
+   "secs": 1435.1172201633453,
+   "rate": 0.001,
+   "neighbour": 0.59,
+   "neighbour-inside": 0.48,
+   "beside": 0.89,
+   "naming": 0.8333333333333334,
+   "naming-delayed": 0.7766666666666666
+  },
+  {
+   "step": 6000,
+   "secs": 1494.830117225647,
+   "rate": 0.001,
+   "neighbour": 0.6233333333333333,
+   "neighbour-inside": 0.49666666666666665,
+   "beside": 0.9133333333333333,
+   "naming": 0.8433333333333334,
+   "naming-delayed": 0.7933333333333333
+  },
+  {
+   "step": 6250,
+   "secs": 1558.1744389533997,
+   "rate": 0.001,
+   "neighbour": 0.6066666666666667,
+   "neighbour-inside": 0.46,
+   "beside": 0.9166666666666666,
+   "naming": 0.83,
+   "naming-delayed": 0.8133333333333334
+  },
+  {
+   "step": 6500,
+   "secs": 1622.8775532245636,
+   "rate": 0.001,
+   "neighbour": 0.6266666666666667,
+   "neighbour-inside": 0.5066666666666667,
+   "beside": 0.9033333333333333,
+   "naming": 0.8266666666666667,
+   "naming-delayed": 0.7833333333333333
+  },
+  {
+   "step": 6750,
+   "secs": 1688.646912097931,
+   "rate": 0.001,
+   "neighbour": 0.6266666666666667,
+   "neighbour-inside": 0.4766666666666667,
+   "beside": 0.8866666666666667,
+   "naming": 0.86,
+   "naming-delayed": 0.81
+  },
+  {
+   "step": 7000,
+   "secs": 1753.9475810527802,
+   "rate": 0.001,
+   "neighbour": 0.6333333333333333,
+   "neighbour-inside": 0.47,
+   "beside": 0.8866666666666667,
+   "naming": 0.8333333333333334,
+   "naming-delayed": 0.8133333333333334
+  },
+  {
+   "step": 7250,
+   "secs": 1814.0184729099274,
+   "rate": 0.001,
+   "neighbour": 0.6,
+   "neighbour-inside": 0.51,
+   "beside": 0.91,
+   "naming": 0.8566666666666667,
+   "naming-delayed": 0.83
+  },
+  {
+   "step": 7500,
+   "secs": 1874.2879531383514,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.44333333333333336,
+   "beside": 0.9133333333333333,
+   "naming": 0.8666666666666667,
+   "naming-delayed": 0.8233333333333334
+  },
+  {
+   "step": 7750,
+   "secs": 1934.3707971572876,
+   "rate": 0.001,
+   "neighbour": 0.6066666666666667,
+   "neighbour-inside": 0.45,
+   "beside": 0.91,
+   "naming": 0.8466666666666667,
+   "naming-delayed": 0.8233333333333334
+  },
+  {
+   "step": 8000,
+   "secs": 1994.3239059448242,
+   "rate": 0.001,
+   "neighbour": 0.6033333333333334,
+   "neighbour-inside": 0.5,
+   "beside": 0.8966666666666666,
+   "naming": 0.85,
+   "naming-delayed": 0.8266666666666667
+  },
+  {
+   "step": 8250,
+   "secs": 2054.1698381900787,
+   "rate": 0.001,
+   "neighbour": 0.5933333333333334,
+   "neighbour-inside": 0.5233333333333333,
+   "beside": 0.9166666666666666,
+   "naming": 0.8466666666666667,
+   "naming-delayed": 0.7966666666666666
+  },
+  {
+   "step": 8500,
+   "secs": 2114.017086982727,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.4866666666666667,
+   "beside": 0.9066666666666666,
+   "naming": 0.88,
+   "naming-delayed": 0.85
+  },
+  {
+   "step": 8750,
+   "secs": 2173.7595961093903,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.47,
+   "beside": 0.93,
+   "naming": 0.8533333333333334,
+   "naming-delayed": 0.82
+  },
+  {
+   "step": 9000,
+   "secs": 2233.718854188919,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.4533333333333333,
+   "beside": 0.9266666666666666,
+   "naming": 0.8766666666666667,
+   "naming-delayed": 0.8533333333333334
+  },
+  {
+   "step": 9250,
+   "secs": 2294.086399078369,
+   "rate": 0.001,
+   "neighbour": 0.57,
+   "neighbour-inside": 0.49333333333333335,
+   "beside": 0.9133333333333333,
+   "naming": 0.8333333333333334,
+   "naming-delayed": 0.81
+  },
+  {
+   "step": 9500,
+   "secs": 2354.019721031189,
+   "rate": 0.001,
+   "neighbour": 0.6233333333333333,
+   "neighbour-inside": 0.5066666666666667,
+   "beside": 0.9266666666666666,
+   "naming": 0.8566666666666667,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 9750,
+   "secs": 2413.8268990516663,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.47333333333333333,
+   "beside": 0.9033333333333333,
+   "naming": 0.8833333333333333,
+   "naming-delayed": 0.8466666666666667
+  },
+  {
+   "step": 10000,
+   "secs": 2473.9548320770264,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.47333333333333333,
+   "beside": 0.9133333333333333,
+   "naming": 0.8633333333333333,
+   "naming-delayed": 0.8466666666666667
+  },
+  {
+   "step": 10250,
+   "secs": 2533.575109243393,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.5033333333333333,
+   "beside": 0.95,
+   "naming": 0.8633333333333333,
+   "naming-delayed": 0.8433333333333334
+  },
+  {
+   "step": 10500,
+   "secs": 2593.101630926132,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.48,
+   "beside": 0.9233333333333333,
+   "naming": 0.8533333333333334,
+   "naming-delayed": 0.8466666666666667
+  },
+  {
+   "step": 10750,
+   "secs": 2651.5487229824066,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.48,
+   "beside": 0.9266666666666666,
+   "naming": 0.84,
+   "naming-delayed": 0.81
+  },
+  {
+   "step": 11000,
+   "secs": 2710.1327860355377,
+   "rate": 0.001,
+   "neighbour": 0.6333333333333333,
+   "neighbour-inside": 0.5066666666666667,
+   "beside": 0.9233333333333333,
+   "naming": 0.87,
+   "naming-delayed": 0.8933333333333333
+  },
+  {
+   "step": 11250,
+   "secs": 2768.9341189861298,
+   "rate": 0.001,
+   "neighbour": 0.64,
+   "neighbour-inside": 0.47,
+   "beside": 0.93,
+   "naming": 0.88,
+   "naming-delayed": 0.85
+  },
+  {
+   "step": 11500,
+   "secs": 2827.1554210186005,
+   "rate": 0.001,
+   "neighbour": 0.6333333333333333,
+   "neighbour-inside": 0.48,
+   "beside": 0.9333333333333333,
+   "naming": 0.87,
+   "naming-delayed": 0.8633333333333333
+  },
+  {
+   "step": 11750,
+   "secs": 2887.9779481887817,
+   "rate": 0.001,
+   "neighbour": 0.6333333333333333,
+   "neighbour-inside": 0.48,
+   "beside": 0.93,
+   "naming": 0.87,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 12000,
+   "secs": 2949.778554201126,
+   "rate": 0.001,
+   "neighbour": 0.59,
+   "neighbour-inside": 0.48333333333333334,
+   "beside": 0.94,
+   "naming": 0.84,
+   "naming-delayed": 0.8466666666666667
+  },
+  {
+   "step": 12250,
+   "secs": 3012.4069340229034,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.4633333333333333,
+   "beside": 0.9133333333333333,
+   "naming": 0.8666666666666667,
+   "naming-delayed": 0.8533333333333334
+  },
+  {
+   "step": 12500,
+   "secs": 3073.435693025589,
+   "rate": 0.001,
+   "neighbour": 0.6033333333333334,
+   "neighbour-inside": 0.4866666666666667,
+   "beside": 0.9233333333333333,
+   "naming": 0.9,
+   "naming-delayed": 0.8766666666666667
+  },
+  {
+   "step": 12750,
+   "secs": 3131.154762983322,
+   "rate": 0.001,
+   "neighbour": 0.63,
+   "neighbour-inside": 0.4666666666666667,
+   "beside": 0.9333333333333333,
+   "naming": 0.8566666666666667,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 13000,
+   "secs": 3189.360284090042,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.5133333333333333,
+   "beside": 0.92,
+   "naming": 0.89,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 13250,
+   "secs": 3247.7966680526733,
+   "rate": 0.001,
+   "neighbour": 0.6,
+   "neighbour-inside": 0.5,
+   "beside": 0.92,
+   "naming": 0.8466666666666667,
+   "naming-delayed": 0.81
+  },
+  {
+   "step": 13500,
+   "secs": 3306.7186691761017,
+   "rate": 0.001,
+   "neighbour": 0.6133333333333333,
+   "neighbour-inside": 0.5266666666666666,
+   "beside": 0.92,
+   "naming": 0.8933333333333333,
+   "naming-delayed": 0.8833333333333333
+  },
+  {
+   "step": 13750,
+   "secs": 3365.6912701129913,
+   "rate": 0.001,
+   "neighbour": 0.63,
+   "neighbour-inside": 0.46,
+   "beside": 0.93,
+   "naming": 0.8866666666666667,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 14000,
+   "secs": 3438.061527967453,
+   "rate": 0.001,
+   "neighbour": 0.6266666666666667,
+   "neighbour-inside": 0.4666666666666667,
+   "beside": 0.92,
+   "naming": 0.8666666666666667,
+   "naming-delayed": 0.8533333333333334
+  },
+  {
+   "step": 14250,
+   "secs": 3506.7171709537506,
+   "rate": 0.001,
+   "neighbour": 0.6333333333333333,
+   "neighbour-inside": 0.45666666666666667,
+   "beside": 0.9266666666666666,
+   "naming": 0.91,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 14500,
+   "secs": 3569.487436056137,
+   "rate": 0.001,
+   "neighbour": 0.5966666666666667,
+   "neighbour-inside": 0.4266666666666667,
+   "beside": 0.94,
+   "naming": 0.8866666666666667,
+   "naming-delayed": 0.8633333333333333
+  },
+  {
+   "step": 14750,
+   "secs": 3633.4251260757446,
+   "rate": 0.001,
+   "neighbour": 0.6433333333333333,
+   "neighbour-inside": 0.5,
+   "beside": 0.93,
+   "naming": 0.9033333333333333,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 15000,
+   "secs": 3691.819985151291,
+   "rate": 0.001,
+   "neighbour": 0.6233333333333333,
+   "neighbour-inside": 0.4533333333333333,
+   "beside": 0.93,
+   "naming": 0.8633333333333333,
+   "naming-delayed": 0.89
+  },
+  {
+   "step": 15250,
+   "secs": 3753.304292201996,
+   "rate": 0.001,
+   "neighbour": 0.61,
+   "neighbour-inside": 0.49,
+   "beside": 0.9366666666666666,
+   "naming": 0.8833333333333333,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 15500,
+   "secs": 3813.539864063263,
+   "rate": 0.001,
+   "neighbour": 0.63,
+   "neighbour-inside": 0.5333333333333333,
+   "beside": 0.9266666666666666,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.85
+  },
+  {
+   "step": 15750,
+   "secs": 3872.6474640369415,
+   "rate": 0.001,
+   "neighbour": 0.6366666666666667,
+   "neighbour-inside": 0.4766666666666667,
+   "beside": 0.9366666666666666,
+   "naming": 0.91,
+   "naming-delayed": 0.8833333333333333
+  },
+  {
+   "step": 16000,
+   "secs": 3932.512015104294,
+   "rate": 0.001,
+   "neighbour": 0.62,
+   "neighbour-inside": 0.45,
+   "beside": 0.95,
+   "naming": 0.8933333333333333,
+   "naming-delayed": 0.86
+  },
+  {
+   "step": 16250,
+   "secs": 3986.8348019123077,
+   "rate": 0.001,
+   "neighbour": 0.62,
+   "neighbour-inside": 0.45666666666666667,
+   "beside": 0.9433333333333334,
+   "naming": 0.88,
+   "naming-delayed": 0.86
+  },
+  {
+   "step": 16500,
+   "secs": 4040.528401851654,
+   "rate": 0.001,
+   "neighbour": 0.6066666666666667,
+   "neighbour-inside": 0.48,
+   "beside": 0.9233333333333333,
+   "naming": 0.89,
+   "naming-delayed": 0.8466666666666667
+  },
+  {
+   "step": 16750,
+   "secs": 4094.866843223572,
+   "rate": 0.001,
+   "neighbour": 0.6566666666666666,
+   "neighbour-inside": 0.51,
+   "beside": 0.9266666666666666,
+   "naming": 0.8433333333333334,
+   "naming-delayed": 0.84
+  },
+  {
+   "step": 17000,
+   "secs": 4150.441015958786,
+   "rate": 0.001,
+   "neighbour": 0.6766666666666666,
+   "neighbour-inside": 0.45666666666666667,
+   "beside": 0.9333333333333333,
+   "naming": 0.9033333333333333,
+   "naming-delayed": 0.8266666666666667
+  },
+  {
+   "step": 17250,
+   "secs": 4209.214771986008,
+   "rate": 0.001,
+   "neighbour": 0.6266666666666667,
+   "neighbour-inside": 0.47,
+   "beside": 0.9233333333333333,
+   "naming": 0.8766666666666667,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 17500,
+   "secs": 4267.567533016205,
+   "rate": 0.001,
+   "neighbour": 0.6466666666666666,
+   "neighbour-inside": 0.4666666666666667,
+   "beside": 0.9233333333333333,
+   "naming": 0.9066666666666666,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 17750,
+   "secs": 4324.915633916855,
+   "rate": 0.001,
+   "neighbour": 0.6166666666666667,
+   "neighbour-inside": 0.47333333333333333,
+   "beside": 0.94,
+   "naming": 0.8833333333333333,
+   "naming-delayed": 0.8833333333333333
+  },
+  {
+   "step": 18000,
+   "secs": 4382.591280221939,
+   "rate": 0.001,
+   "neighbour": 0.63,
+   "neighbour-inside": 0.5066666666666667,
+   "beside": 0.93,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.85
+  },
+  {
+   "step": 18250,
+   "secs": 4440.296422243118,
+   "rate": 0.001,
+   "neighbour": 0.6066666666666667,
+   "neighbour-inside": 0.4633333333333333,
+   "beside": 0.9366666666666666,
+   "naming": 0.8866666666666667,
+   "naming-delayed": 0.8666666666666667
+  },
+  {
+   "step": 18500,
+   "secs": 4496.803938150406,
+   "rate": 0.001,
+   "neighbour": 0.6633333333333333,
+   "neighbour-inside": 0.4533333333333333,
+   "beside": 0.9333333333333333,
+   "naming": 0.8866666666666667,
+   "naming-delayed": 0.8433333333333334
+  },
+  {
+   "step": 18750,
+   "secs": 4556.856760025024,
+   "rate": 0.001,
+   "neighbour": 0.6033333333333334,
+   "neighbour-inside": 0.45,
+   "beside": 0.95,
+   "naming": 0.8933333333333333,
+   "naming-delayed": 0.8933333333333333
+  },
+  {
+   "step": 19000,
+   "secs": 4617.596666097641,
+   "rate": 0.001,
+   "neighbour": 0.6733333333333333,
+   "neighbour-inside": 0.5433333333333333,
+   "beside": 0.9233333333333333,
+   "naming": 0.8933333333333333,
+   "naming-delayed": 0.86
+  },
+  {
+   "step": 19250,
+   "secs": 4676.15280008316,
+   "rate": 0.001,
+   "neighbour": 0.8066666666666666,
+   "neighbour-inside": 0.75,
+   "beside": 0.92,
+   "naming": 0.88,
+   "naming-delayed": 0.88
+  },
+  {
+   "step": 19500,
+   "secs": 4738.1351952552795,
+   "rate": 0.001,
+   "neighbour": 0.8533333333333334,
+   "neighbour-inside": 0.8466666666666667,
+   "beside": 0.9266666666666666,
+   "naming": 0.8766666666666667,
+   "naming-delayed": 0.9
+  },
+  {
+   "step": 19750,
+   "secs": 4802.690980195999,
+   "rate": 0.001,
+   "neighbour": 0.85,
+   "neighbour-inside": 0.8233333333333334,
+   "beside": 0.9233333333333333,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.8566666666666667
+  },
+  {
+   "step": 20000,
+   "secs": 4874.5211482048035,
+   "rate": 0.001,
+   "neighbour": 0.8533333333333334,
+   "neighbour-inside": 0.8433333333333334,
+   "beside": 0.9333333333333333,
+   "naming": 0.88,
+   "naming-delayed": 0.88
+  },
+  {
+   "step": 20250,
+   "secs": 4943.211772203445,
+   "rate": 0.001,
+   "neighbour": 0.8666666666666667,
+   "neighbour-inside": 0.8433333333333334,
+   "beside": 0.94,
+   "naming": 0.91,
+   "naming-delayed": 0.8933333333333333
+  },
+  {
+   "step": 20500,
+   "secs": 5007.739252090454,
+   "rate": 0.001,
+   "neighbour": 0.8466666666666667,
+   "neighbour-inside": 0.82,
+   "beside": 0.9366666666666666,
+   "naming": 0.9,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 20750,
+   "secs": 5070.5440719127655,
+   "rate": 0.001,
+   "neighbour": 0.8533333333333334,
+   "neighbour-inside": 0.8466666666666667,
+   "beside": 0.94,
+   "naming": 0.9,
+   "naming-delayed": 0.8733333333333333
+  },
+  {
+   "step": 21000,
+   "secs": 5133.490925073624,
+   "rate": 0.001,
+   "neighbour": 0.87,
+   "neighbour-inside": 0.83,
+   "beside": 0.9333333333333333,
+   "naming": 0.8833333333333333,
+   "naming-delayed": 0.8766666666666667
+  },
+  {
+   "step": 21250,
+   "secs": 5195.480912208557,
+   "rate": 0.001,
+   "neighbour": 0.8733333333333333,
+   "neighbour-inside": 0.85,
+   "beside": 0.9333333333333333,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.8966666666666666
+  },
+  {
+   "step": 21500,
+   "secs": 5258.209306001663,
+   "rate": 0.001,
+   "neighbour": 0.8566666666666667,
+   "neighbour-inside": 0.8333333333333334,
+   "beside": 0.9333333333333333,
+   "naming": 0.9,
+   "naming-delayed": 0.8833333333333333
+  },
+  {
+   "step": 21750,
+   "secs": 5321.018299102783,
+   "rate": 0.001,
+   "neighbour": 0.8633333333333333,
+   "neighbour-inside": 0.84,
+   "beside": 0.9433333333333334,
+   "naming": 0.8933333333333333,
+   "naming-delayed": 0.89
+  },
+  {
+   "step": 22000,
+   "secs": 5384.335051059723,
+   "rate": 0.001,
+   "neighbour": 0.87,
+   "neighbour-inside": 0.8466666666666667,
+   "beside": 0.9233333333333333,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.9033333333333333
+  },
+  {
+   "step": 22250,
+   "secs": 5448.915904998779,
+   "rate": 0.001,
+   "neighbour": 0.8666666666666667,
+   "neighbour-inside": 0.8433333333333334,
+   "beside": 0.9266666666666666,
+   "naming": 0.88,
+   "naming-delayed": 0.8866666666666667
+  },
+  {
+   "step": 22500,
+   "secs": 5511.523535013199,
+   "rate": 0.001,
+   "neighbour": 0.8866666666666667,
+   "neighbour-inside": 0.8633333333333333,
+   "beside": 0.93,
+   "naming": 0.88,
+   "naming-delayed": 0.8766666666666667
+  },
+  {
+   "step": 22750,
+   "secs": 5573.923650026321,
+   "rate": 0.001,
+   "neighbour": 0.88,
+   "neighbour-inside": 0.8466666666666667,
+   "beside": 0.93,
+   "naming": 0.9033333333333333,
+   "naming-delayed": 0.8966666666666666
+  },
+  {
+   "step": 23000,
+   "secs": 5634.779575109482,
+   "rate": 0.001,
+   "neighbour": 0.8833333333333333,
+   "neighbour-inside": 0.85,
+   "beside": 0.95,
+   "naming": 0.8733333333333333,
+   "naming-delayed": 0.8933333333333333
+  },
+  {
+   "step": 23250,
+   "secs": 5696.728821992874,
+   "rate": 0.001,
+   "neighbour": 0.8533333333333334,
+   "neighbour-inside": 0.84,
+   "beside": 0.94,
+   "naming": 0.92,
+   "naming-delayed": 0.8933333333333333
+  },
+  {
+   "step": 23500,
+   "secs": 5756.741533041,
+   "rate": 0.001,
+   "neighbour": 0.8666666666666667,
+   "neighbour-inside": 0.83,
+   "beside": 0.9366666666666666,
+   "naming": 0.9033333333333333,
+   "naming-delayed": 0.8866666666666667
+  },
+  {
+   "step": 23750,
+   "secs": 5816.5744071006775,
+   "rate": 0.001,
+   "neighbour": 0.88,
+   "neighbour-inside": 0.8466666666666667,
+   "beside": 0.9366666666666666,
+   "naming": 0.9,
+   "naming-delayed": 0.87
+  },
+  {
+   "step": 24000,
+   "secs": 5878.083610057831,
+   "rate": 0.001,
+   "neighbour": 0.8766666666666667,
+   "neighbour-inside": 0.8366666666666667,
+   "beside": 0.94,
+   "naming": 0.89,
+   "naming-delayed": 0.9
+  },
+  {
+   "step": 24250,
+   "secs": 5937.591709852219,
+   "rate": 0.001,
+   "neighbour": 0.8866666666666667,
+   "neighbour-inside": 0.86,
+   "beside": 0.9366666666666666,
+   "naming": 0.9233333333333333,
+   "naming-delayed": 0.89
+  },
+  {
+   "step": 24500,
+   "secs": 5994.147816896439,
+   "rate": 0.001,
+   "neighbour": 0.8933333333333333,
+   "neighbour-inside": 0.8366666666666667,
+   "beside": 0.9433333333333334,
+   "naming": 0.9,
+   "naming-delayed": 0.8866666666666667
+  },
+  {
+   "step": 24750,
+   "secs": 6050.862961053848,
+   "rate": 0.001,
+   "neighbour": 0.8733333333333333,
+   "neighbour-inside": 0.85,
+   "beside": 0.9566666666666667,
+   "naming": 0.9,
+   "naming-delayed": 0.9033333333333333
+  },
+  {
+   "step": 25000,
+   "secs": 6107.14374089241,
+   "rate": 0.001,
+   "neighbour": 0.8766666666666667,
+   "neighbour-inside": 0.86,
+   "beside": 0.9433333333333334,
+   "naming": 0.8966666666666666,
+   "naming-delayed": 0.9033333333333333
+  }
+ ]
+}
