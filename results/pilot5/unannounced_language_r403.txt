@@ -1,0 +1,14 @@
+runs/pilot5/language_r403.pt
+  before the question     asked     right  one off  wrong way  other in row  not in row   (percent)
+  view only               2             0       49          0            49           1
+  view only               3             0        1          0            98           2
+  view only               4             0        0          0            98           2
+  direction, then view    2             1       98          0             1           0
+  direction, then view    3             0        0          0            99           0
+  direction, then view    4             0        0          0           100           0
+  direction only          2             1       96          0             3           0
+  direction only          3             1        2          0            97           0
+  direction only          4             0        0          0           100           0
+  neither                 2             1       54          0            45           0
+  neither                 3             0        0          0            98           1
+  neither                 4             0        0          0            98           1

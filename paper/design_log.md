@@ -283,3 +283,14 @@ Jeff: VA as claimed is implicit and ubiquitous, not something triggered by "is".
 
 - About as good without a view: the learner applies number to the row unannounced. Stepping along "next" three times would give the same answer, so this alone does not establish VA.
 - Much worse without a view: what was learned depends on the announcement.
+
+### 2026-12-31, 4 pm: two of four pass the language stage; counting goes ahead with two
+
+Learner 403 passed at 56,250 steps and 400 at 74,000. 400 sat at 50% on "next" inside a row until about 70,000 steps and then rose to 90% within about 5,000. 401 and 402 did not pass by 80,000: over their last tests they average 83% across an unseen gap (95-97% inside a row), reaching 85 now and then but never twice running. They are therefore little behind 403 (84-87% when it passed), and the difference between passing and not is partly chance in a 300-item test.
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 32 | Counting starts with the two learners that passed, though the rule set beforehand asked for three. The pass mark stays; 401 and 402 are kept as they are | A pilot with two learners can still show whether renumbering is selective. **Decided after seeing the results.** It cannot support any claim about how common that is | Results; Jeff's standing instruction to carry on |
+| 33 | `row_unannounced.py`: the test without a view that was set down this afternoon, with and without a view on otherwise equal scenes | Implicit VA is the target | Jeff |
+
+Before any counting, 403 ignores the number in "three after dax" and answers with some object of the row, usually a neighbour when asked for two (0-1% right).
