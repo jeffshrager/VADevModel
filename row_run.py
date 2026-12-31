@@ -26,7 +26,7 @@ COUNT = {f'{t}-{g}': (t, dict(length=ns)) for t in ('position', 'distance', 'rev
          for g, ns in (w.REMOVAL_LENGTHS if t.startswith('removed') else w.LENGTHS).items()}
 COUNT.update({'position-early': ('position', dict(early=True)), 'distance-early': ('distance', dict(early=True)),
               'beside-counted': ('beside-counted', {}), 'scope': ('scope', {})})
-WORDING = {'bare': ('bare', {}), 'not': ('not', {})}
+WORDING = {'bare': ('bare', {})}
 
 
 class Ping:
@@ -81,7 +81,7 @@ def evaluate(model, tests, ping=lambda *a: None):
             right += all(a in e.q[-1]['ok'] for (a, _), e in zip(rs, it))   # reversal needs both ends
             mass += rs[0][1]; stale += rs[0][0] == it[0].q[-1].get('was')
         out[name] = right / len(items)
-        if name in ('not', 'bare') or name.startswith(('scope', 'position-')): out[name + ':numeral'] = mass / len(items)
+        if name == 'bare' or name.startswith(('scope', 'position-')): out[name + ':numeral'] = mass / len(items)
         if 'removed' in name: out[name + ':old-number'] = stale / len(items)
     model.train(); return out
 

@@ -205,3 +205,11 @@ Percent correct, 1,000 items each, final test, view stated / shown. Distance and
 **Next trial, reading set down beforehand.** New condition `rows-few`: as `rows`, with seven in nine of the counted-row scenes replaced by sounds, so that counted rows are 7% of experience and loose objects are unchanged. Same four learners, 36,000 steps. If practice with unchanging rows suppresses renumbering, `rows-few` should renumber counted rows more than `rows` at the end, in at least three of the four, with no later fall, while still numbering rows of practised lengths well. If it does not, that explanation is wrong or incomplete. If position itself is poor (below 85%), the trial does not tell.
 
 **Result of `rows-few`** (final test, view stated, practised lengths, percent, learners 300 / 301 / 302 / 303): position 81 / 79 / 85 / 30; counted row renumbered 44 / 48 / 53 / 23, against 18 / 72 / 30 / 26 in `rows`. **By the reading set down beforehand, the trial does not tell.** Position was meant to be 85% or better, and only 302 reached that, narrowly; 303 never learned to number rows. The prediction also fails as stated: renumbering was higher in two of four learners, not three. In those two (300, 302) there was no lasting fall late in training, unlike in `rows`, but in 300 `rows` had renumbered about as often (50-57%) when *its* position score was at 72-81%. So less practice may merely have kept learners at an earlier point on the same path. Whether practice with unchanging rows suppresses renumbering remains open.
+
+### 2026-12-31, morning
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 25 | "This is not count" is no longer tested | The learners have heard "not" only in naming ("this is not ..." is answered with another object's name), never cancelling anything, so the test could say nothing about VA. In young children, too, a negative may simply prime the positive | Jeff |
+
+**Correction to the pilot 4 entry above.** Treating "this is not count" as "this is count" was listed there as a limit of the learners. It is not evidence of one. Likewise, learners never met a question for which not giving a number was right, so expecting numbers for an uncounted second row is reported only as a description. Training is unchanged: "not" still occurs in naming.

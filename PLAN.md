@@ -86,7 +86,7 @@ Score only the first answer, with gaze hidden so the learner cannot step along t
 | Scope | Two rows, one counted | Simple priming |
 | Late view | View given after exploring, versus before | Setting the view once at the start |
 | Stated or shown | Every test above, run with each signal | VA that depends on being told, or on a cue word |
-| Wording | "This is count", "count" alone, "this is not count" | "Count" as a mere trigger for number-talk |
+| Wording | "This is count", "count" alone (negatives dropped 2026-12-31) | "Count" as a mere trigger for number-talk |
 
 Passing means beating every shortcut below on **distance, reversal, and unasked change** together.
 
@@ -120,7 +120,6 @@ Passing means beating every shortcut below on **distance, reversal, and unasked 
 - `events` beats `events-split`: shared relational words help the view transfer.
 - `rows` beats `mixed-language`: language helps more when it comes first.
 - The stated view transfers to rows before the shown one does.
-- "This is not count" leaves the row as it was.
 - Position appears before distance, and distance before unasked change.
 - `no-joint` hurts most, because neither names nor "next" can be tied to objects.
 

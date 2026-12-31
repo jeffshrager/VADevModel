@@ -134,7 +134,7 @@ def follow(a, b):
 def give_view(e, order, signal, wording='is'):
     """order: the things to be counted, first to last."""
     if signal == 'stated':
-        ws = {'is': ['this', 'is', 'count'], 'bare': ['count'], 'not': ['this', 'is', 'not', 'count']}[wording]
+        ws = {'is': ['this', 'is', 'count'], 'bare': ['count']}[wording]
         for w in ws:
             e.step(word=W[w], care=CARE_SWEEP if w in ('this', 'count') and w == ws[0] else CARE_NONE)
         e.step(order[0], 'follow', W['start'], CARE_ZERO)
@@ -423,11 +423,11 @@ def probe(R, test, signal='stated', length=None, split=False, early=False):
         left = remove(e, order, order[r - 1]); give_view(e, left, signal)
         ask_position(e, left, name, at=k - 1, was=k)
         return [e]
-    wording = {'bare': 'bare', 'not': 'not'}.get(test, 'is')
+    wording = 'bare' if test == 'bare' else 'is'
     if early: give_view(e, order, signal, wording)
     explore_row(e, row, name)
     if not early: give_view(e, order, signal, wording)
-    if test in ('position', 'bare', 'not'): ask_position(e, order, name, at=R.randrange(LO, min(n, HEARD) + 1))
+    if test in ('position', 'bare'): ask_position(e, order, name, at=R.randrange(LO, min(n, HEARD) + 1))
     elif test == 'beside-counted': ask_beside(e, order, name)
     elif test in ('removed', 'removed-closed', 'removed-before'):
         # remove something the count passes (removed) or has not reached (removed-before);
@@ -466,11 +466,10 @@ class Reading:
     def __init__(s, e):
         p = s.p = e.q[-1]['pos']; s.asked = e.word[p - len(e.q[-1]['asked']):p]
         s.vecs, s.name, s.links, s.gone = [], {}, set(), None
-        s.first = s.second = None; s.series = []; s.named_view = False; pend = []; prev = None; s.neg = False
+        s.first = s.second = None; s.series = []; s.named_view = False; pend = []; prev = None
         for t in range(p - len(s.asked)):
             mv, w, c = MOVES[e.move[t]], e.word[t], e.care[t]
             o = s.ident(e.look[t]) if np.abs(e.look[t]).sum() > 0 else None
-            if w == W['not']: s.neg = True
             led = w in (W['this'], W['next'], W['start'], num(1), num(2)) and o is not None
             if mv in ('left', 'right') and prev is not None and not led and s.gone is None:
                 s.links.add((prev, o) if mv == 'right' else (o, prev))
