@@ -6,7 +6,7 @@ import pytest
 import row_world as w
 
 SOLVERS = ['ideal', 'guess', 'neighbours', 'numerals', 'next-only', 'no-direction', 'copy', 'ignore-change']
-TESTS = ['position', 'distance', 'reversal', 'removed', 'removed-before']
+TESTS = ['position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first', 'removed-before']
 KEY = ['distance', 'reversal', 'removed']
 
 
@@ -38,7 +38,7 @@ def test_gate_shortcuts(test, signal, lengths):
 
 
 def test_ideal_on_events():
-    for t in ('events-position', 'events-distance'):
+    for t in ('events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first'):
         for signal in ('stated', 'shown'):
             assert score(t, 'ideal', signal, 300) > .99
 
@@ -70,6 +70,33 @@ def test_conditions():
                 if cond == 'events-split' and nums:
                     assert not {w.W[x] for x in ('next', 'previous', 'after', 'before')} & set(e.word)
                 if nums and row: assert len({x for x in e.word if w.is_name(x)}) in w.COUNTED
+
+
+def test_removals():
+    """No learner sees anything taken from a counted row. Only 'rows-still' never sees a counted thing
+    taken away. About half the single rows of the language stage (levels 2 and 3) have a removal."""
+    R = random.Random(9)
+    for cond in w.CONDITIONS:
+        both = 0
+        for _ in range(3000):
+            e = w.training_episode(R, cond, 2)
+            nums = any(w.is_num(x) for x in e.word); gone = w.M['remove'] in e.move
+            row = any(w.MOVES[m] in ('left', 'right', 'jump') for m in e.move)
+            assert not (nums and gone and row), cond
+            both += nums and gone
+        assert (both == 0) == (cond == 'rows-still'), cond
+    for level, lo, hi in ((1, 0, 0), (2, .45, .55), (3, .33, .47)):        # a fifth of level 3 has two rows
+        share = sum(w.M['remove'] in w.ep_explore(R, level=level).move for _ in range(3000)) / 3000
+        assert lo <= share <= hi, (level, share)
+
+
+def test_across_gap():
+    """The question about the gap has the answer a perfect observer gives, and nothing showed it."""
+    R = random.Random(10)
+    for _ in range(500):
+        e, = w.probe(R, 'neighbour-across'); q = e.q[-1]; r = w.Reading(e); o = r.name[q['asked'][1]]
+        walk = lambda m, o: m.get(m.get(o)) if m.get(o) == r.gone else None
+        assert next(iter(q['ok'])) in {r.byobj.get(walk(m, o)) for m in (r.right, r.left)}
 
 
 def test_held_out():

@@ -13,7 +13,9 @@ Episode types
   explore : a row, seen as overlapping fragments, with names, "next", "previous" (no numerals)
   recite  : the count list alone
   events  : a series of sounds in time, counted
-  counted : a row, counted (only in some conditions)
+  loose   : objects not in a row, counted; in most conditions one may then be taken away, so that
+            the numbers after it change
+  counted : a row, counted (only in some conditions); nothing is ever taken from a counted row
 """
 import random
 import numpy as np
@@ -26,6 +28,7 @@ LONGEST = 12                # rows seen and sounds counted have 5 to 12 members
 COUNTED = (5, 6, 8, 9, 10)  # rows practised in counting: never 7, 11 or 12
 HEARD = max(COUNTED)        # the largest number ever said of an object in a row
 LENGTHS = dict(practised=COUNTED, between=(7,), longer=(11, 12))    # for the tests
+REMOVAL_LENGTHS = dict(LENGTHS, practised=(6, 9, 10))   # the row left is also of a practised length
 
 WORDS = (['<silence>'] + [str(i) for i in range(1, NNUM + 1)] + [f'name{i}' for i in range(NNAME)] +
          ['this', 'is', 'not', 'row', 'count', 'start', 'next', 'previous', 'next-to', 'after',
@@ -43,7 +46,7 @@ NM = len(MOVES)
 CARE_NONE, CARE_SWEEP, CARE_ZERO = 0, 1, 5  # CARE_ZERO + offset, offset in -3..3
 NC = 9
 
-CONDITIONS = ['events', 'events-split', 'rows', 'scrambled', 'mixed-language',
+CONDITIONS = ['events', 'events-split', 'rows', 'rows-still', 'scrambled', 'mixed-language',
               'no-motor', 'no-joint', 'no-recitation']
 
 
@@ -117,6 +120,11 @@ def remove(e, seq, o):
     e.step(o, 'remove')
     return [x for x in seq if x != o]
 
+def close_up(e, left, g, name):
+    """The gaze crosses the gap in one step. g: place of the first object beyond it."""
+    a, b = (left[g - 1], left[g]) if e.R.random() < .5 else (left[g], left[g - 1])
+    e.step(a, 'jump', name[a], CARE_ZERO); e.step(b, follow(a, b), name[b], CARE_ZERO)
+
 def follow(a, b):
     """The learner's own movement when following the caregiver from a to b: along a row it is felt
     as left or right; sounds and loose objects have no direction."""
@@ -150,6 +158,11 @@ def ask_neighbour(e, order, name, split=False, kind='neighbour'):
     if i > 0: opts += [('previous', -1), ('before', -1)]
     w, d = R.choice(opts)
     e.ask([W[w + '2' if split else w], name[order[i]]], [name[order[i + d]]], kind, inside=0 < i < n - 1)
+
+def ask_across(e, order, g, name, **info):
+    """"Next" or "previous" from one side of a gap to the other. g: place of the first object beyond it."""
+    w, a, b = e.R.choice([('next', g - 1, g), ('after', g - 1, g), ('previous', g, g - 1), ('before', g, g - 1)])
+    e.ask([W[w], name[order[a]]], [name[order[b]]], 'across', **info)
 
 def ask_name(e, things, name):
     """Three equally common forms: named at once ("this: dax"); "this is dax" with the object in
@@ -190,7 +203,9 @@ def ep_name(R, nq=6):
     return e
 
 def ep_explore(R, nq=5, level=3):
-    """Levels 1 and 2 ask only about neighbours; level 3 adds second rows, removal and naming."""
+    """Levels 1 and 2 ask only about neighbours; level 3 adds second rows and naming. At levels 2 and 3
+    an object is removed from half of the single rows. If it was not at an end, the gaze crosses the
+    gap half the time, and the first question is about the gap half the time."""
     e = Episode(R)
     two = level == 3 and R.random() < .2
     rows, pool = [], names_for(R, 16)
@@ -205,11 +220,19 @@ def ep_explore(R, nq=5, level=3):
         if r: e.step(move='other-row')
         explore_row(e, row, name, level)
     row, name = R.choice(rows)
-    if level == 3 and not two and R.random() < .25:
-        row = remove(e, row, R.choice(row))
-    order = row if R.random() < .5 else row[::-1]
+    gap, closed = None, False
+    if level > 1 and not two and R.random() < .5:
+        g = R.randrange(len(row)); row = remove(e, row, row[g])
+        if 0 < g < len(row):
+            gap, closed = g, R.random() < .5
+            if closed: close_up(e, row, g, name)
+    way = R.random() < .5
+    order = row if way else row[::-1]
+    if gap is not None and not way: gap = len(row) - gap
     show_direction(e, order, SHOWN[level])
-    for _ in range(nq):
+    for j in range(nq):
+        if j == 0 and gap is not None and R.random() < .5:
+            ask_across(e, order, gap, name, closed=closed); continue
         u = R.random() if level == 3 else 0
         if u < .65: ask_neighbour(e, order, name)
         elif u < .8: ask_beside(e, order, name)
@@ -249,6 +272,20 @@ def ep_events(R, split=False, nq=5):
     ask_count_questions(e, order, name, nq, split)
     return e
 
+def ep_loose(R, nq=5, change=True, when=None, split=False):
+    """Loose objects, laid out one by one and counted in that order. With change, one is taken away in
+    half the scenes, before the count (when=-1) or after some of the questions (when=0, 1, 2)."""
+    e = Episode(R); n = R.randrange(5, LONGEST + 1)
+    order = [('b', i) for i in range(n)]; name = dict(zip(order, names_for(R, n)))
+    for o in order: e.step(o, 'follow', name[o], CARE_ZERO)
+    if when is None: when = R.choice([-1, 0, 1, 2]) if change and R.random() < .5 else 99
+    if when == -1: order = remove(e, order, R.choice(order))
+    give_view(e, order, R.choice(['stated', 'shown']))
+    for j in range(nq):
+        if j == when: order = remove(e, order, R.choice(order[1:]))      # never the start of the count
+        ask_count_questions(e, order, name, 1, split)
+    return e
+
 def ask_count_questions(e, order, name, nq, split=False, row_order=None):
     """row_order: order used for "next" and "previous", when it differs from the count's."""
     for _ in range(nq):
@@ -284,8 +321,10 @@ def training_episode(R, cond, stage, level=None):
     else:
         u = R.random()
         has_rows = cond not in ('events', 'events-split')
+        if not has_rows and u > .55: u = R.uniform(.15, .55)
         if u < .15: e = ep_recite(R, split, scramble=cond == 'no-recitation')
-        elif u < .55 or not has_rows: e = ep_events(R, split)
+        elif u < .3: e = ep_events(R, split)
+        elif u < .55: e = ep_loose(R, change=cond != 'rows-still', split=split)
         else: e = ep_counted(R, scramble=cond == 'scrambled')
     if cond == 'no-motor':
         e.move = [R.choice([M['left'], M['right'], M['jump']]) if m in (1, 2, 3) else m for m in e.move]
@@ -310,6 +349,23 @@ def probe(R, test, signal='stated', length=None, split=False, early=False):
             e = ep_explore(R, nq=1); q = e.q[-1]
             if test == 'neighbour-inside' and not q.get('inside'): continue
             if q['kind'] == test.split('-')[0] and q.get('kept', True) == (test != 'naming-delayed'): return [e]
+    if test == 'neighbour-across':                    # across a gap that was never crossed in view
+        while True:
+            e = ep_explore(R, nq=1)
+            if e.q[-1]['kind'] == 'across' and not e.q[-1]['closed']: return [e]
+    if test.startswith('loose-'):
+        # loose-position: nothing removed. loose-removed(-first): removed after (before) the count is
+        # given; the question is about an object beyond it
+        n = R.randrange(5, LONGEST + 1); order = [('b', i) for i in range(n)]
+        e = Episode(R); name = dict(zip(order, names_for(R, n)))
+        for o in order: e.step(o, 'follow', name[o], CARE_ZERO)
+        if test == 'loose-position': give_view(e, order, signal); ask_position(e, order, name, LO); return [e]
+        r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), n + 1); target = order[k - 1]
+        if test == 'loose-removed': give_view(e, order, signal)
+        left = remove(e, order, order[r - 1])
+        if test == 'loose-removed-first': give_view(e, left, signal)
+        ask_position(e, left, name, at=k - 1, was=k)
+        return [e]
     if test in ('recite', 'more'):
         while True:
             e = ep_recite(R, split)
@@ -360,20 +416,28 @@ def probe(R, test, signal='stated', length=None, split=False, early=False):
         give_view(e, order, signal)
         ask_position(e, other, nm, LO)
         return [e]
+    if test == 'removed-first':                       # removed before the view is given
+        explore_row(e, row, name)
+        r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), min(n, HEARD + 1) + 1); target = order[k - 1]
+        left = remove(e, order, order[r - 1]); give_view(e, left, signal)
+        ask_position(e, left, name, at=k - 1, was=k)
+        return [e]
     wording = {'bare': 'bare', 'not': 'not'}.get(test, 'is')
     if early: give_view(e, order, signal, wording)
     explore_row(e, row, name)
     if not early: give_view(e, order, signal, wording)
     if test in ('position', 'bare', 'not'): ask_position(e, order, name, at=R.randrange(LO, min(n, HEARD) + 1))
     elif test == 'beside-counted': ask_beside(e, order, name)
-    elif test in ('removed', 'removed-before'):
-        # remove something the count passes (removed) or has not reached (removed-before)
-        if test == 'removed':
+    elif test in ('removed', 'removed-closed', 'removed-before'):
+        # remove something the count passes (removed) or has not reached (removed-before);
+        # removed-closed: the gaze then crosses the gap in one step
+        if test != 'removed-before':
             r = R.randrange(2, n - 1); k = R.randrange(max(r + 1, LO + 1), min(n, HEARD + 1) + 1)
         else:
             r = R.randrange(LO + 1, n + 1); k = R.randrange(LO, min(r, HEARD + 1))
         target = order[k - 1]
         left = remove(e, order, order[r - 1])
+        if test == 'removed-closed': close_up(e, left, r - 1, name)
         ask_position(e, left, name, at=left.index(target) + 1, was=k)
     else: raise ValueError(test)
     return [e]
@@ -407,10 +471,10 @@ class Reading:
             o = s.ident(e.look[t]) if np.abs(e.look[t]).sum() > 0 else None
             if w == W['not']: s.neg = True
             led = w in (W['this'], W['next'], W['start'], num(1), num(2)) and o is not None
-            if mv in ('left', 'right') and prev is not None and not led:
+            if mv in ('left', 'right') and prev is not None and not led and s.gone is None:
                 s.links.add((prev, o) if mv == 'right' else (o, prev))
-            if mv == 'event': s.series.append(o)
-            if mv in ('left', 'right', 'jump', 'event') and is_name(w): pend.append((o, c - CARE_ZERO, w))
+            if mv == 'event' or mv == 'follow' and is_name(w): s.series.append(o)      # sounds, loose objects
+            if mv in ('left', 'right', 'jump', 'event', 'follow') and is_name(w): pend.append((o, c - CARE_ZERO, w))
             if mv == 'remove': s.gone = o
             if led:
                 if w in (W['start'], num(1)): s.first = o

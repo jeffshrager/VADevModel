@@ -159,3 +159,18 @@ The count carries over well to a length between those practised, and less the fu
 **Conclusion.** The removal failures so far say nothing about VA. The learners did not understand removal, and nothing in their experience shows a count changing: a view can carry over only what is known of the schema.
 
 **Decision (Jeff): train from the start with and without removals.** Rows in the language stage will come with and without a removal in balance, and the closing of the gap will be shown. Things that are not in a row will be counted, and in one group something will then be taken away from them; the other group will count the same things with no removal. No learner will ever see a removal from a *counted row*. If only the first group renumbers a row, what it knows of counts has carried over.
+
+### 2026-12-30, evening: training with and without removals (Jeff's design)
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 19 | Half of the single rows at difficulty levels 2 and 3 of the language stage lose an object (before: a quarter, at level 3 only). The gaze crosses an inner gap in one step half the time, and the first question is about the gap half the time | Learners must know what a removal does to a row | `row_removal.py` |
+| 20 | "Next"/"previous" across a gap that was not crossed in view is a new skill test, and one of those that must reach 85% to end the language stage | Same | Same |
+| 21 | New scene: loose objects, not in a row, counted. In half, one is taken away and the later numbers change | A view can carry over only what is known of the schema, and nothing had shown a count changing | Jeff |
+| 22 | New condition `rows-still`: as `rows`, but no counted loose object is taken away. The two branch from the same learner | "With and without" removals | Jeff |
+| 23 | New count tests: gap crossed in view before the question; removal before the view is given. For practised lengths, removal tests use rows of 6, 9 and 10, so that the row left is also of a practised length | To tell where a failure arises | `row_removal.py` |
+| 24 | 36,000 steps after language, instead of 24,000 | Distance was still not mastered in pilot 3 | Pilot 3 |
+
+A removal from a counted row is never seen in training, in any condition; a check enforces this. All 38 checks pass. Pilot 4 runs new learners 300-303, `rows` and `rows-still`, in `runs/pilot4`.
+
+**What to look for, set down before the pilot.** First, `rows` learners must renumber loose objects (`loose-removed`) and cross gaps in uncounted rows; otherwise their result on counted rows cannot be interpreted. Given that, `rows` renumbering a counted row while `rows-still` does not would show that knowledge of the count carried over to the row. If `rows` fails on counted rows despite both skills, the view has not carried it over.

@@ -15,14 +15,15 @@ import row_world as w
 from row_model import RowLearner, loss_fn
 
 BATCH, LR = 64, 1e-3
-LANGUAGE = ('naming', 'naming-delayed', 'beside', 'neighbour-inside')     # skills that end the language stage
+LANGUAGE = ('naming', 'naming-delayed', 'beside', 'neighbour-inside', 'neighbour-across')     # skills that end the language stage
 MASTERY = .85
 OWN_LANGUAGE = ('no-motor', 'no-joint')
 # name: (test, options). 'stated'/'shown' versions are made of everything in COUNT.
-SKILLS = {k: (k, {}) for k in ('neighbour', 'neighbour-inside', 'beside', 'naming', 'naming-delayed', 'recite', 'more', 'events-position', 'events-distance')}
+SKILLS = {k: (k, {}) for k in ('neighbour', 'neighbour-inside', 'neighbour-across', 'beside', 'naming', 'naming-delayed', 'recite', 'more',
+                               'events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first')}
 # every count test separately for rows of practised lengths, of a length in between, and longer
-COUNT = {f'{t}-{g}': (t, dict(length=ns)) for t in ('position', 'distance', 'reversal', 'removed', 'removed-before')
-         for g, ns in w.LENGTHS.items()}
+COUNT = {f'{t}-{g}': (t, dict(length=ns)) for t in ('position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first', 'removed-before')
+         for g, ns in (w.REMOVAL_LENGTHS if t.startswith('removed') else w.LENGTHS).items()}
 COUNT.update({'position-early': ('position', dict(early=True)), 'distance-early': ('distance', dict(early=True)),
               'beside-counted': ('beside-counted', {}), 'scope': ('scope', {})})
 WORDING = {'bare': ('bare', {}), 'not': ('not', {})}
@@ -81,7 +82,7 @@ def evaluate(model, tests, ping=lambda *a: None):
             mass += rs[0][1]; stale += rs[0][0] == it[0].q[-1].get('was')
         out[name] = right / len(items)
         if name in ('not', 'bare') or name.startswith(('scope', 'position-')): out[name + ':numeral'] = mass / len(items)
-        if name.startswith('removed'): out[name + ':old-number'] = stale / len(items)
+        if 'removed' in name: out[name + ':old-number'] = stale / len(items)
     model.train(); return out
 
 
@@ -106,9 +107,10 @@ def version():
 
 EXPERIENCE = {
     'language': 'the language stage only: naming, exploring rows, "next" and "previous"; no numbers',
-    'events': 'reciting and counting sounds; never counted a row',
+    'events': 'reciting, counting sounds, and counting loose objects, with some then taken away; never counted a row',
     'events-split': 'as events, but with different words for "next", "previous", "before" and "after" in the count list',
-    'rows': 'reciting, counting sounds, and counting rows of ' + ', '.join(map(str, w.COUNTED)),
+    'rows': 'reciting, counting sounds, counting loose objects, with some then taken away, and counting rows of ' + ', '.join(map(str, w.COUNTED)),
+    'rows-still': 'as rows, but no loose object is ever taken away once or before it is counted',
     'scrambled': 'as rows, but objects after the first in a counted row have random numbers',
     'mixed-language': 'as rows, with language spread throughout instead of coming first',
     'no-motor': 'as rows, with left, right and jump scrambled from the start',
@@ -164,8 +166,8 @@ def run(cond, rep, steps, start=None, lang=None, n_test=300, snaps=12, final=100
         if (s - s0) % every == 0 or s == end:
             h = dict(step=s, secs=time.time() - t0, rate=rate(s, lang, steps), **evaluate(m, tests, ping)); hist.append(h)
             log(cond, rep, s, f"{h['secs']:.0f}s", f"rate={h['rate']:.5f}", *(f'{k}={h[k]:.2f}' for k in
-                ('naming-delayed', 'neighbour-inside', 'recite', 'events-position', 'events-distance',
-                 *(f'{t}-{g}/stated' for g in w.LENGTHS for t in ('position', 'distance', 'reversal', 'removed')))), flush=True)
+                ('neighbour-inside', 'neighbour-across', 'recite', 'events-position', 'loose-position', 'loose-removed', 'loose-removed-first',
+                 *(f'{t}-{g}/stated' for g in w.LENGTHS for t in ('position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first')))), flush=True)
         if s == end: break
         loss = train(m, opt, R, cond, 'mix' if cond == 'mixed-language' else 2, s, lang, steps)
         ping(f'step {s + 1}/{end} loss {loss:.3f}')
@@ -176,7 +178,7 @@ if __name__ == '__main__':
     a = argparse.ArgumentParser()
     a.add_argument('what', choices=['language'] + w.CONDITIONS); a.add_argument('rep', type=int)
     a.add_argument('steps', type=int, help='for language, the most steps allowed')
-    a.add_argument('--out', default='runs/pilot3'); a.add_argument('--n', type=int, default=300)
+    a.add_argument('--out', default='runs/pilot4'); a.add_argument('--n', type=int, default=300)
     a.add_argument('--final', type=int, default=1000)
     a.add_argument('--level', type=float, default=MASTERY, help='skill level that ends the language stage')
     a.add_argument('--cond', default='rows', choices=['rows', 'no-motor', 'no-joint'],
