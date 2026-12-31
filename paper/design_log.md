@@ -272,3 +272,14 @@ Means over the last few tests (45,000-49,750 steps), percent; mastery is 85 on e
 | 31 | Learners 400-403 go on from step 50,000, to at most 80,000. The pass mark (85 on every skill, twice running) and the rule that at least three must pass are unchanged | The limit was a guess, and three of the four lacked one skill that was still improving. **Decided after seeing the results above**, so step limits for the main runs must be fixed beforehand | Results of the language stage |
 
 Continued learners meet new scenes, not a repeat of the first 50,000 steps. The learners as they stood at 50,000 are kept.
+
+### 2026-12-31, afternoon: the target is implicit VA
+
+Jeff: VA as claimed is implicit and ubiquitous, not something triggered by "is". The target is a learner that views a row as a count because the situation calls for it, with nothing announcing the view. Phase 4 was "useful but not critical"; it now becomes the aim, and announced views become scaffolding or a comparison.
+
+**What pilot 5 trains.** Every question with a number in it follows a view, either stated ("this is count") or shown (the caregiver begins to count). Uncounted rows are followed only by "next", "previous", "next to" and naming. So pilot 5 remains a test of announced views.
+
+**What it can still tell us, set down before any counting result is seen.** Explore a row, show which way "next" runs, give no view, and ask "three after dax". The question calls for number but does not say that the row is a count. No learner has met this. The answer is an object, not a number, and the starting object is not the first, so no remembered number can supply it. Compared with the same question after a view:
+
+- About as good without a view: the learner applies number to the row unannounced. Stepping along "next" three times would give the same answer, so this alone does not establish VA.
+- Much worse without a view: what was learned depends on the announcement.
