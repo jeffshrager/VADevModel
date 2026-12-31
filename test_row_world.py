@@ -63,6 +63,7 @@ def test_conditions():
             for _ in range(400):
                 e = w.training_episode(R, cond, stage)
                 assert len(e.word) <= w.MAXLEN
+                assert w.W['not'] not in e.word
                 nums = any(w.is_num(x) for x in e.word)
                 row = any(w.MOVES[m] in ('left', 'right', 'jump') for m in e.move)
                 if stage == 1: assert not nums

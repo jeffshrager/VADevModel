@@ -70,9 +70,15 @@ has = lambda e, m: w.M[m] in e.move
 says = lambda e, x: w.W[x] in e.word
 aside = lambda e: any(c >= 2 and c != w.CARE_ZERO for c in e.care)
 stated = lambda e: says(e, 'start')
+def shifted(e):
+    """A number is asked for after something before that object was taken from a count already given."""
+    if not has(e, 'remove') or not stated(e): return False
+    t = e.move.index(w.M['remove']); r = w.Reading(e); gone = r.series.index(r.ident(e.look[t]))
+    return e.word.index(w.W['start']) < t and any(
+        q['kind'] == 'position' and q['pos'] > t and r.series.index(r.name[q['asked'][0]]) > gone for q in e.q)
 
 SCENES = [
- ('Naming', 'Loose objects are named, then named again on request.', lambda R: w.ep_name(R), lambda e: says(e, 'not')),
+ ('Naming', 'Loose objects are named, then named again on request.', lambda R: w.ep_name(R), None),
  ('A row, easy', 'One walk from end to end, each object named while in view.', lambda R: w.ep_explore(R, level=1), None),
  ('A row, medium', 'Two overlapping pieces, each object named while in view.', lambda R: w.ep_explore(R, level=2), None),
  ('A row, full', 'The caregiver sometimes names a neighbour of the object the learner sees. Here one object is also removed.',
@@ -81,6 +87,7 @@ SCENES = [
  ('Reciting', 'The count list alone.', lambda R: w.ep_recite(R), None),
  ('Counting sounds, view stated', '"This is count", then "start".', lambda R: w.ep_events(R), stated),
  ('Counting sounds, view shown', 'The caregiver just begins to count.', lambda R: w.ep_events(R), lambda e: not stated(e)),
+ ('Counting loose objects', 'One is taken away partway through the questions, and later numbers change.', lambda R: w.ep_loose(R), shifted),
  ('Counting a row, view stated', 'Only in conditions with counted rows.', lambda R: w.ep_counted(R), stated),
  ('Counting a row, view shown', 'Only in conditions with counted rows.', lambda R: w.ep_counted(R), lambda e: not stated(e)),
  ('Counting a row, scrambled control', 'Numbers after the first object are random. "Next" still follows the row.', lambda R: w.ep_counted(R, scramble=True), stated),
@@ -118,7 +125,7 @@ Each scene is the first one the generator produces that shows the feature descri
     for title, about, make, want in SCENES:
         e = find(make, want or (lambda e: True))
         s += f'\n## {title}\n\n{about}\n\n' + (f'Really there: {layout(e)}\n\n' if e.vec else '') + table(e)
-    s += '\n# Test scenes\n\nOnly the last answer is scored. All of these use rows of six; the real tests use five to eight.\n'
+    s += '\n# Test scenes\n\nOnly the last answer is scored. All of these use rows of six; the real tests use five to twelve.\n'
     for title, about, t, sig in TESTS:
         eps = find(lambda R: w.probe(R, t, sig, length=6))
         s += f'\n## {title}, view {sig}\n\n{about}\n'

@@ -211,5 +211,8 @@ Percent correct, 1,000 items each, final test, view stated / shown. Distance and
 | # | Change | Why | Prompted by |
 |---|---|---|---|
 | 25 | "This is not count" is no longer tested | The learners have heard "not" only in naming ("this is not ..." is answered with another object's name), never cancelling anything, so the test could say nothing about VA. In young children, too, a negative may simply prime the positive | Jeff |
+| 26 | "Not" is removed from training too | About one naming question in eight was "this is not ...", answered with another object's name chosen at random. An object was followed by a wrong name, which worked against learning the right one | Jeff |
 
-**Correction to the pilot 4 entry above.** Treating "this is not count" as "this is count" was listed there as a limit of the learners. It is not evidence of one. Likewise, learners never met a question for which not giving a number was right, so expecting numbers for an uncounted second row is reported only as a description. Training is unchanged: "not" still occurs in naming.
+**Correction to the pilot 4 entry above.** Treating "this is not count" as "this is count" was listed there as a limit of the learners. It is not evidence of one. Likewise, learners never met a question for which not giving a number was right, so expecting numbers for an uncounted second row is reported only as a description.
+
+All learners up to pilot 4 were trained with "not"; the main runs will be the first without it. The word's place in the vocabulary is kept, unused, so that saved learners still load. The traces and the paper's example scene were made again from the current code.

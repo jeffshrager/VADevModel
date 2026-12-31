@@ -30,6 +30,8 @@ HEARD = max(COUNTED)        # the largest number ever said of an object in a row
 LENGTHS = dict(practised=COUNTED, between=(7,), longer=(11, 12))    # for the tests
 REMOVAL_LENGTHS = dict(LENGTHS, practised=(6, 9, 10))   # the row left is also of a practised length
 
+# 'not' is never heard: "this is not ..." was followed by a wrong name, which worked against learning
+# the right one. Its place is kept so that learners saved earlier can still be loaded.
 WORDS = (['<silence>'] + [str(i) for i in range(1, NNUM + 1)] + [f'name{i}' for i in range(NNAME)] +
          ['this', 'is', 'not', 'row', 'count', 'start', 'next', 'previous', 'next-to', 'after',
           'before', 'more', 'next2', 'previous2', 'after2', 'before2'])
@@ -171,8 +173,7 @@ def ask_name(e, things, name):
     R = e.R; o = R.choice(things); form = R.randrange(3); seen = o if form == 1 else None
     e.step(o, 'follow', W['this'], CARE_ZERO)
     if form == 0: return e.ask([], [name[o]], 'naming-at-once')
-    if R.random() < .8: e.ask([W['is']], [name[o]], 'naming', seen, kept=seen is not None)
-    else: e.ask([W['is'], W['not']], [name[x] for x in things if x != o], 'not-naming', seen)
+    e.ask([W['is']], [name[o]], 'naming', seen, kept=seen is not None)
 
 def ask_beside(e, order, name, **info):
     i = e.R.randrange(len(order))
