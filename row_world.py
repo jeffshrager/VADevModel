@@ -46,7 +46,7 @@ NM = len(MOVES)
 CARE_NONE, CARE_SWEEP, CARE_ZERO = 0, 1, 5  # CARE_ZERO + offset, offset in -3..3
 NC = 9
 
-CONDITIONS = ['events', 'events-split', 'rows', 'rows-still', 'scrambled', 'mixed-language',
+CONDITIONS = ['events', 'events-split', 'rows', 'rows-still', 'rows-few', 'scrambled', 'mixed-language',
               'no-motor', 'no-joint', 'no-recitation']
 
 
@@ -322,6 +322,7 @@ def training_episode(R, cond, stage, level=None):
         u = R.random()
         has_rows = cond not in ('events', 'events-split')
         if not has_rows and u > .55: u = R.uniform(.15, .55)
+        if cond == 'rows-few' and .55 < u < .9: u = .2       # sounds in place of most counted rows
         if u < .15: e = ep_recite(R, split, scramble=cond == 'no-recitation')
         elif u < .3: e = ep_events(R, split)
         elif u < .55: e = ep_loose(R, change=cond != 'rows-still', split=split)

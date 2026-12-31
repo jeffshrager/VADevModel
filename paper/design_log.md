@@ -174,3 +174,32 @@ The count carries over well to a length between those practised, and less the fu
 A removal from a counted row is never seen in training, in any condition; a check enforces this. All 38 checks pass. Pilot 4 runs new learners 300-303, `rows` and `rows-still`, in `runs/pilot4`.
 
 **What to look for, set down before the pilot.** First, `rows` learners must renumber loose objects (`loose-removed`) and cross gaps in uncounted rows; otherwise their result on counted rows cannot be interpreted. Given that, `rows` renumbering a counted row while `rows-still` does not would show that knowledge of the count carried over to the row. If `rows` fails on counted rows despite both skills, the view has not carried it over.
+
+### 2026-12-31, early morning: pilot 4 (learners 300-303, `rows` and `rows-still`, 36,000 steps)
+
+Language took 47,000, 49,000, 21,250 and 35,250 steps, up to the limit of 50,000, now that crossing a gap must be learned too.
+
+Percent correct, 1,000 items each, final test, view stated / shown. Distance and reversal need both answers of a pair.
+
+| | 300 | 301 | 302 | 303 |
+|---|---|---|---|---|
+| **`rows`**: renumbers loose objects | 100 | 100 | 100 | 100 |
+| Position, practised lengths | 99 / 98 | 98 / 98 | 98 / 99 | 98 / 99 |
+| Reversal | 98 / 98 | 98 / 97 | 98 / 98 | 96 / 97 |
+| Distance | 77 / 84 | 76 / 77 | 79 / 81 | 56 / 59 |
+| **Counted row renumbered after a removal** | 18 / 20 | **72 / 69** | 30 / 29 | 26 / 34 |
+| ... old number given | 79 / 78 | 20 / 22 | 69 / 69 | 16 / 18 |
+| ... removal before the view | 20 / 24 | 72 / 70 | 31 / 46 | 74 / 64 |
+| Object *before* the removed one keeps its number | 86 / 86 | 69 / 69 | 90 / 90 | 28 / 35 |
+| **`rows-still`**: renumbers loose objects | 7 | 11 | 28 | 1 |
+| Counted row renumbered | 2 / 24 | 18 / 45 | 12 / 6 | 6 / 9 |
+
+- **The conditions for interpreting the test now hold:** every `rows` learner renumbers loose objects perfectly and names the neighbour across a gap (88-92%).
+- **By the reading set down beforehand, the view did not carry renumbering over to the row in three learners of four.** In 301 it largely did, although no learner has ever seen a counted row change. 301 also alters 31% of the numbers that should stay, so its renumbering is imprecise.
+- `rows` is ahead of `rows-still` in all four replicates when the view is stated, and in three of four when it is shown. In 300 and 302 the gain is small.
+- On rows of seven, which are never counted in practice, 301 has distance 78 / 78, reversal 97 / 96, unasked change 80 / 75: at or above the provisional pass mark of 75 on all three. This is one learner of four in a pilot, picked out after the fact.
+- **Time course.** In 300, renumbering of counted rows rose to 57% at 9,000 steps, while position was still at 72%, and then fell to 18% as position approached 99%. 302 went from 51% (6,000 steps) to 30%, though its early answers were less selective. 301 rose and stayed. A possible reason: counted rows are 31.5% of experience and never change, so practice itself may teach that a row's numbers are fixed.
+- **Other limits.** After one row of two is counted, all but one learner expect a number for objects of the *other* row too. "This is *not* count" is treated as "this is count". A view given before the row is seen is hardly used (position 13-26%). None of these were ever practised.
+- `rows-still` 301 is odd: the shown signal works but the stated one does not (position 53, reversal 2). Not explained.
+
+**Next trial, reading set down beforehand.** New condition `rows-few`: as `rows`, with seven in nine of the counted-row scenes replaced by sounds, so that counted rows are 7% of experience and loose objects are unchanged. Same four learners, 36,000 steps. If practice with unchanging rows suppresses renumbering, `rows-few` should renumber counted rows more than `rows` at the end, in at least three of the four, with no later fall, while still numbering rows of practised lengths well. If it does not, that explanation is wrong or incomplete. If position itself is poor (below 85%), the trial does not tell.

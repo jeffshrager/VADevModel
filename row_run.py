@@ -111,6 +111,7 @@ EXPERIENCE = {
     'events-split': 'as events, but with different words for "next", "previous", "before" and "after" in the count list',
     'rows': 'reciting, counting sounds, counting loose objects, with some then taken away, and counting rows of ' + ', '.join(map(str, w.COUNTED)),
     'rows-still': 'as rows, but no loose object is ever taken away once or before it is counted',
+    'rows-few': 'as rows, with sounds in place of seven in nine of the counted rows',
     'scrambled': 'as rows, but objects after the first in a counted row have random numbers',
     'mixed-language': 'as rows, with language spread throughout instead of coming first',
     'no-motor': 'as rows, with left, right and jump scrambled from the start',

@@ -1,0 +1,172 @@
+rows-still 303 35250 0s rate=0.00100 neighbour-inside=0.93 neighbour-across=0.86 recite=0.00 events-position=0.00 loose-position=0.00 loose-removed=0.00 loose-removed-first=0.00 position-practised/stated=0.00 distance-practised/stated=0.00 reversal-practised/stated=0.00 removed-practised/stated=0.00 removed-closed-practised/stated=0.00 removed-first-practised/stated=0.00 position-between/stated=0.00 distance-between/stated=0.00 reversal-between/stated=0.00 removed-between/stated=0.00 removed-closed-between/stated=0.00 removed-first-between/stated=0.00 position-longer/stated=0.00 distance-longer/stated=0.00 reversal-longer/stated=0.00 removed-longer/stated=0.00 removed-closed-longer/stated=0.00 removed-first-longer/stated=0.00
+  ping 01:18:10 rows-still 303 60s step 35413/71250 loss 1.842
+  ping 01:19:10 rows-still 303 120s step 35638/71250 loss 1.827
+  ping 01:20:10 rows-still 303 180s step 35862/71250 loss 1.712
+  ping 01:21:10 rows-still 303 241s step 36086/71250 loss 1.733
+  ping 01:22:10 rows-still 303 301s step 36310/71250 loss 1.695
+  ping 01:23:10 rows-still 303 361s step 36534/71250 loss 1.737
+  ping 01:24:10 rows-still 303 421s step 36757/71250 loss 1.712
+  ping 01:25:11 rows-still 303 481s step 36980/71250 loss 1.716
+  ping 01:26:11 rows-still 303 541s step 37202/71250 loss 1.628
+  ping 01:27:11 rows-still 303 601s step 37424/71250 loss 1.638
+  ping 01:28:11 rows-still 303 662s step 37649/71250 loss 1.608
+  ping 01:29:11 rows-still 303 722s step 37873/71250 loss 1.658
+  ping 01:30:11 rows-still 303 782s step 38095/71250 loss 1.650
+rows-still 303 38250 824s rate=0.00092 neighbour-inside=0.89 neighbour-across=0.80 recite=0.99 events-position=0.19 loose-position=0.83 loose-removed=0.00 loose-removed-first=0.04 position-practised/stated=0.30 distance-practised/stated=0.07 reversal-practised/stated=0.03 removed-practised/stated=0.06 removed-closed-practised/stated=0.04 removed-first-practised/stated=0.24 position-between/stated=0.15 distance-between/stated=0.03 reversal-between/stated=0.03 removed-between/stated=0.02 removed-closed-between/stated=0.00 removed-first-between/stated=0.30 position-longer/stated=0.14 distance-longer/stated=0.01 reversal-longer/stated=0.01 removed-longer/stated=0.03 removed-closed-longer/stated=0.10 removed-first-longer/stated=0.17
+  ping 01:31:12 rows-still 303 842s step 38255/71250 loss 1.665
+  ping 01:32:12 rows-still 303 902s step 38481/71250 loss 1.561
+  ping 01:33:12 rows-still 303 962s step 38705/71250 loss 1.554
+  ping 01:34:12 rows-still 303 1022s step 38929/71250 loss 1.633
+  ping 01:35:12 rows-still 303 1082s step 39150/71250 loss 1.679
+  ping 01:36:12 rows-still 303 1142s step 39359/71250 loss 1.583
+  ping 01:37:12 rows-still 303 1202s step 39575/71250 loss 1.634
+  ping 01:38:12 rows-still 303 1263s step 39800/71250 loss 1.595
+  ping 01:39:12 rows-still 303 1323s step 40025/71250 loss 1.537
+  ping 01:40:12 rows-still 303 1383s step 40249/71250 loss 1.648
+  ping 01:41:12 rows-still 303 1443s step 40473/71250 loss 1.566
+  ping 01:42:12 rows-still 303 1503s step 40698/71250 loss 1.584
+  ping 01:43:12 rows-still 303 1563s step 40922/71250 loss 1.551
+  ping 01:44:13 rows-still 303 1623s step 41144/71250 loss 1.586
+rows-still 303 41250 1651s rate=0.00083 neighbour-inside=0.90 neighbour-across=0.83 recite=1.00 events-position=0.97 loose-position=1.00 loose-removed=0.00 loose-removed-first=0.05 position-practised/stated=0.58 distance-practised/stated=0.13 reversal-practised/stated=0.35 removed-practised/stated=0.04 removed-closed-practised/stated=0.09 removed-first-practised/stated=0.32 position-between/stated=0.43 distance-between/stated=0.10 reversal-between/stated=0.47 removed-between/stated=0.07 removed-closed-between/stated=0.10 removed-first-between/stated=0.42 position-longer/stated=0.33 distance-longer/stated=0.01 reversal-longer/stated=0.06 removed-longer/stated=0.00 removed-closed-longer/stated=0.05 removed-first-longer/stated=0.18
+  ping 01:45:13 rows-still 303 1683s step 41308/71250 loss 1.653
+  ping 01:46:13 rows-still 303 1743s step 41534/71250 loss 1.524
+  ping 01:47:13 rows-still 303 1803s step 41759/71250 loss 1.583
+  ping 01:48:13 rows-still 303 1863s step 41984/71250 loss 1.557
+  ping 01:49:13 rows-still 303 1923s step 42208/71250 loss 1.604
+  ping 01:50:13 rows-still 303 1984s step 42434/71250 loss 1.585
+  ping 01:51:13 rows-still 303 2044s step 42660/71250 loss 1.603
+  ping 01:52:13 rows-still 303 2104s step 42886/71250 loss 1.638
+  ping 01:53:13 rows-still 303 2164s step 43110/71250 loss 1.577
+  ping 01:54:13 rows-still 303 2224s step 43334/71250 loss 1.552
+  ping 01:55:14 rows-still 303 2284s step 43559/71250 loss 1.552
+  ping 01:56:14 rows-still 303 2344s step 43784/71250 loss 1.593
+  ping 01:57:14 rows-still 303 2404s step 44009/71250 loss 1.589
+  ping 01:58:14 rows-still 303 2465s step 44234/71250 loss 1.575
+rows-still 303 44250 2469s rate=0.00075 neighbour-inside=0.90 neighbour-across=0.86 recite=1.00 events-position=0.99 loose-position=1.00 loose-removed=0.00 loose-removed-first=0.07 position-practised/stated=0.80 distance-practised/stated=0.15 reversal-practised/stated=0.54 removed-practised/stated=0.03 removed-closed-practised/stated=0.10 removed-first-practised/stated=0.46 position-between/stated=0.60 distance-between/stated=0.14 reversal-between/stated=0.68 removed-between/stated=0.12 removed-closed-between/stated=0.16 removed-first-between/stated=0.50 position-longer/stated=0.37 distance-longer/stated=0.03 reversal-longer/stated=0.12 removed-longer/stated=0.00 removed-closed-longer/stated=0.08 removed-first-longer/stated=0.36
+  ping 01:59:14 rows-still 303 2525s step 44399/71250 loss 1.622
+  ping 02:00:14 rows-still 303 2585s step 44621/71250 loss 1.562
+  ping 02:01:14 rows-still 303 2645s step 44843/71250 loss 1.557
+  ping 02:02:14 rows-still 303 2705s step 45067/71250 loss 1.568
+  ping 02:03:15 rows-still 303 2765s step 45290/71250 loss 1.519
+  ping 02:04:15 rows-still 303 2825s step 45515/71250 loss 1.521
+  ping 02:05:15 rows-still 303 2886s step 45739/71250 loss 1.572
+  ping 02:06:15 rows-still 303 2946s step 45964/71250 loss 1.552
+  ping 02:07:15 rows-still 303 3006s step 46189/71250 loss 1.544
+  ping 02:08:15 rows-still 303 3066s step 46413/71250 loss 1.466
+  ping 02:09:15 rows-still 303 3126s step 46638/71250 loss 1.536
+  ping 02:10:15 rows-still 303 3186s step 46869/71250 loss 1.546
+  ping 02:11:16 rows-still 303 3246s step 47091/71250 loss 1.565
+rows-still 303 47250 3288s rate=0.00067 neighbour-inside=0.92 neighbour-across=0.85 recite=1.00 events-position=0.98 loose-position=0.99 loose-removed=0.01 loose-removed-first=0.03 position-practised/stated=0.86 distance-practised/stated=0.17 reversal-practised/stated=0.70 removed-practised/stated=0.03 removed-closed-practised/stated=0.10 removed-first-practised/stated=0.46 position-between/stated=0.66 distance-between/stated=0.16 reversal-between/stated=0.80 removed-between/stated=0.11 removed-closed-between/stated=0.19 removed-first-between/stated=0.55 position-longer/stated=0.48 distance-longer/stated=0.03 reversal-longer/stated=0.29 removed-longer/stated=0.00 removed-closed-longer/stated=0.03 removed-first-longer/stated=0.44
+  ping 02:12:16 rows-still 303 3306s step 47258/71250 loss 1.588
+  ping 02:13:16 rows-still 303 3366s step 47480/71250 loss 1.510
+  ping 02:14:16 rows-still 303 3426s step 47704/71250 loss 1.569
+  ping 02:15:16 rows-still 303 3486s step 47928/71250 loss 1.528
+  ping 02:16:16 rows-still 303 3547s step 48155/71250 loss 1.510
+  ping 02:17:16 rows-still 303 3607s step 48380/71250 loss 1.553
+  ping 02:18:17 rows-still 303 3667s step 48605/71250 loss 1.516
+  ping 02:19:17 rows-still 303 3727s step 48833/71250 loss 1.568
+  ping 02:20:17 rows-still 303 3787s step 49055/71250 loss 1.523
+  ping 02:21:17 rows-still 303 3847s step 49285/71250 loss 1.558
+  ping 02:22:17 rows-still 303 3908s step 49510/71250 loss 1.508
+  ping 02:23:17 rows-still 303 3968s step 49734/71250 loss 1.543
+  ping 02:24:17 rows-still 303 4028s step 49957/71250 loss 1.597
+  ping 02:25:17 rows-still 303 4088s step 50182/71250 loss 1.542
+rows-still 303 50250 4107s rate=0.00058 neighbour-inside=0.93 neighbour-across=0.89 recite=1.00 events-position=0.99 loose-position=0.99 loose-removed=0.01 loose-removed-first=0.24 position-practised/stated=0.88 distance-practised/stated=0.19 reversal-practised/stated=0.73 removed-practised/stated=0.05 removed-closed-practised/stated=0.10 removed-first-practised/stated=0.54 position-between/stated=0.64 distance-between/stated=0.22 reversal-between/stated=0.71 removed-between/stated=0.13 removed-closed-between/stated=0.20 removed-first-between/stated=0.62 position-longer/stated=0.50 distance-longer/stated=0.06 reversal-longer/stated=0.26 removed-longer/stated=0.00 removed-closed-longer/stated=0.01 removed-first-longer/stated=0.42
+  ping 02:26:18 rows-still 303 4148s step 50345/71250 loss 1.563
+  ping 02:27:18 rows-still 303 4208s step 50569/71250 loss 1.567
+  ping 02:28:18 rows-still 303 4268s step 50793/71250 loss 1.550
+  ping 02:29:18 rows-still 303 4329s step 51015/71250 loss 1.557
+  ping 02:30:18 rows-still 303 4389s step 51236/71250 loss 1.451
+  ping 02:31:18 rows-still 303 4449s step 51462/71250 loss 1.452
+  ping 02:32:19 rows-still 303 4509s step 51686/71250 loss 1.535
+  ping 02:33:19 rows-still 303 4569s step 51910/71250 loss 1.509
+  ping 02:34:19 rows-still 303 4629s step 52131/71250 loss 1.510
+  ping 02:35:19 rows-still 303 4689s step 52343/71250 loss 1.516
+  ping 02:36:19 rows-still 303 4750s step 52558/71250 loss 1.500
+  ping 02:37:19 rows-still 303 4810s step 52779/71250 loss 1.471
+  ping 02:38:20 rows-still 303 4870s step 52999/71250 loss 1.491
+  ping 02:39:20 rows-still 303 4930s step 53225/71250 loss 1.530
+rows-still 303 53250 4937s rate=0.00050 neighbour-inside=0.91 neighbour-across=0.86 recite=1.00 events-position=0.98 loose-position=1.00 loose-removed=0.00 loose-removed-first=0.11 position-practised/stated=0.93 distance-practised/stated=0.24 reversal-practised/stated=0.81 removed-practised/stated=0.06 removed-closed-practised/stated=0.12 removed-first-practised/stated=0.57 position-between/stated=0.70 distance-between/stated=0.29 reversal-between/stated=0.81 removed-between/stated=0.15 removed-closed-between/stated=0.22 removed-first-between/stated=0.70 position-longer/stated=0.51 distance-longer/stated=0.08 reversal-longer/stated=0.26 removed-longer/stated=0.00 removed-closed-longer/stated=0.02 removed-first-longer/stated=0.40
+  ping 02:40:20 rows-still 303 4990s step 53389/71250 loss 1.481
+  ping 02:41:20 rows-still 303 5051s step 53614/71250 loss 1.498
+  ping 02:42:20 rows-still 303 5111s step 53837/71250 loss 1.549
+  ping 02:43:20 rows-still 303 5171s step 54061/71250 loss 1.523
+  ping 02:44:21 rows-still 303 5231s step 54287/71250 loss 1.498
+  ping 02:45:21 rows-still 303 5291s step 54510/71250 loss 1.511
+  ping 02:46:21 rows-still 303 5351s step 54737/71250 loss 1.556
+  ping 02:47:21 rows-still 303 5412s step 54961/71250 loss 1.493
+  ping 02:48:21 rows-still 303 5472s step 55186/71250 loss 1.539
+  ping 02:49:22 rows-still 303 5532s step 55411/71250 loss 1.551
+  ping 02:50:22 rows-still 303 5592s step 55637/71250 loss 1.487
+  ping 02:51:22 rows-still 303 5652s step 55862/71250 loss 1.516
+  ping 02:52:22 rows-still 303 5712s step 56084/71250 loss 1.556
+  ping 02:53:22 rows-still 303 5772s testing beside-counted/shown
+rows-still 303 56250 5757s rate=0.00042 neighbour-inside=0.92 neighbour-across=0.87 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.00 loose-removed-first=0.09 position-practised/stated=0.94 distance-practised/stated=0.31 reversal-practised/stated=0.86 removed-practised/stated=0.05 removed-closed-practised/stated=0.07 removed-first-practised/stated=0.53 position-between/stated=0.72 distance-between/stated=0.29 reversal-between/stated=0.91 removed-between/stated=0.13 removed-closed-between/stated=0.23 removed-first-between/stated=0.62 position-longer/stated=0.59 distance-longer/stated=0.10 reversal-longer/stated=0.35 removed-longer/stated=0.00 removed-closed-longer/stated=0.02 removed-first-longer/stated=0.43
+  ping 02:54:22 rows-still 303 5833s step 56472/71250 loss 1.477
+  ping 02:55:22 rows-still 303 5893s step 56697/71250 loss 1.473
+  ping 02:56:22 rows-still 303 5953s step 56919/71250 loss 1.544
+  ping 02:57:22 rows-still 303 6013s step 57149/71250 loss 1.496
+  ping 02:58:22 rows-still 303 6073s step 57371/71250 loss 1.496
+  ping 02:59:23 rows-still 303 6133s step 57603/71250 loss 1.484
+  ping 03:00:23 rows-still 303 6193s step 57848/71250 loss 1.460
+  ping 03:01:23 rows-still 303 6253s step 58097/71250 loss 1.467
+  ping 03:02:23 rows-still 303 6313s step 58345/71250 loss 1.545
+  ping 03:03:23 rows-still 303 6374s step 58592/71250 loss 1.521
+  ping 03:04:23 rows-still 303 6434s step 58839/71250 loss 1.470
+  ping 03:05:23 rows-still 303 6494s step 59087/71250 loss 1.484
+rows-still 303 59250 6533s rate=0.00033 neighbour-inside=0.91 neighbour-across=0.87 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.01 loose-removed-first=0.16 position-practised/stated=0.95 distance-practised/stated=0.34 reversal-practised/stated=0.87 removed-practised/stated=0.06 removed-closed-practised/stated=0.10 removed-first-practised/stated=0.58 position-between/stated=0.74 distance-between/stated=0.33 reversal-between/stated=0.94 removed-between/stated=0.12 removed-closed-between/stated=0.26 removed-first-between/stated=0.62 position-longer/stated=0.58 distance-longer/stated=0.11 reversal-longer/stated=0.32 removed-longer/stated=0.00 removed-closed-longer/stated=0.04 removed-first-longer/stated=0.33
+  ping 03:06:24 rows-still 303 6554s step 59274/71250 loss 1.498
+  ping 03:07:24 rows-still 303 6614s step 59521/71250 loss 1.532
+  ping 03:08:24 rows-still 303 6674s step 59769/71250 loss 1.494
+  ping 03:09:24 rows-still 303 6734s step 60016/71250 loss 1.508
+  ping 03:10:24 rows-still 303 6794s step 60263/71250 loss 1.548
+  ping 03:11:24 rows-still 303 6854s step 60510/71250 loss 1.475
+  ping 03:12:24 rows-still 303 6914s step 60758/71250 loss 1.540
+  ping 03:13:24 rows-still 303 6975s step 61006/71250 loss 1.492
+  ping 03:14:24 rows-still 303 7035s step 61256/71250 loss 1.502
+  ping 03:15:24 rows-still 303 7095s step 61505/71250 loss 1.518
+  ping 03:16:25 rows-still 303 7155s step 61755/71250 loss 1.456
+  ping 03:17:25 rows-still 303 7215s step 62005/71250 loss 1.538
+  ping 03:18:25 rows-still 303 7275s testing beside
+rows-still 303 62250 7275s rate=0.00025 neighbour-inside=0.94 neighbour-across=0.90 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.01 loose-removed-first=0.04 position-practised/stated=0.94 distance-practised/stated=0.43 reversal-practised/stated=0.89 removed-practised/stated=0.06 removed-closed-practised/stated=0.11 removed-first-practised/stated=0.60 position-between/stated=0.71 distance-between/stated=0.38 reversal-between/stated=0.88 removed-between/stated=0.11 removed-closed-between/stated=0.22 removed-first-between/stated=0.65 position-longer/stated=0.56 distance-longer/stated=0.13 reversal-longer/stated=0.33 removed-longer/stated=0.00 removed-closed-longer/stated=0.05 removed-first-longer/stated=0.52
+  ping 03:19:25 rows-still 303 7335s step 62441/71250 loss 1.471
+  ping 03:20:25 rows-still 303 7396s step 62690/71250 loss 1.509
+  ping 03:21:25 rows-still 303 7456s step 62939/71250 loss 1.438
+  ping 03:22:25 rows-still 303 7516s step 63189/71250 loss 1.536
+  ping 03:23:26 rows-still 303 7576s step 63438/71250 loss 1.501
+  ping 03:24:26 rows-still 303 7636s step 63687/71250 loss 1.563
+  ping 03:25:26 rows-still 303 7696s step 63937/71250 loss 1.556
+  ping 03:26:26 rows-still 303 7756s step 64186/71250 loss 1.529
+  ping 03:27:26 rows-still 303 7817s step 64435/71250 loss 1.542
+  ping 03:28:26 rows-still 303 7877s step 64682/71250 loss 1.537
+  ping 03:29:26 rows-still 303 7937s step 64931/71250 loss 1.543
+  ping 03:30:26 rows-still 303 7997s step 65178/71250 loss 1.479
+rows-still 303 65250 8014s rate=0.00017 neighbour-inside=0.94 neighbour-across=0.89 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.01 loose-removed-first=0.14 position-practised/stated=0.97 distance-practised/stated=0.47 reversal-practised/stated=0.95 removed-practised/stated=0.06 removed-closed-practised/stated=0.09 removed-first-practised/stated=0.57 position-between/stated=0.78 distance-between/stated=0.50 reversal-between/stated=0.95 removed-between/stated=0.13 removed-closed-between/stated=0.25 removed-first-between/stated=0.62 position-longer/stated=0.62 distance-longer/stated=0.25 reversal-longer/stated=0.35 removed-longer/stated=0.00 removed-closed-longer/stated=0.04 removed-first-longer/stated=0.47
+  ping 03:31:27 rows-still 303 8057s step 65368/71250 loss 1.459
+  ping 03:32:27 rows-still 303 8117s step 65617/71250 loss 1.473
+  ping 03:33:27 rows-still 303 8177s step 65864/71250 loss 1.558
+  ping 03:34:27 rows-still 303 8238s step 66112/71250 loss 1.490
+  ping 03:35:27 rows-still 303 8298s step 66360/71250 loss 1.497
+  ping 03:36:27 rows-still 303 8358s step 66597/71250 loss 1.542
+  ping 03:37:27 rows-still 303 8418s step 66835/71250 loss 1.452
+  ping 03:38:27 rows-still 303 8478s step 67082/71250 loss 1.480
+  ping 03:39:27 rows-still 303 8538s step 67329/71250 loss 1.449
+  ping 03:40:28 rows-still 303 8598s step 67577/71250 loss 1.460
+  ping 03:41:28 rows-still 303 8658s step 67823/71250 loss 1.487
+  ping 03:42:28 rows-still 303 8718s step 68070/71250 loss 1.493
+rows-still 303 68250 8762s rate=0.00008 neighbour-inside=0.94 neighbour-across=0.91 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.02 loose-removed-first=0.06 position-practised/stated=0.98 distance-practised/stated=0.54 reversal-practised/stated=0.96 removed-practised/stated=0.05 removed-closed-practised/stated=0.09 removed-first-practised/stated=0.55 position-between/stated=0.76 distance-between/stated=0.54 reversal-between/stated=0.94 removed-between/stated=0.10 removed-closed-between/stated=0.24 removed-first-between/stated=0.66 position-longer/stated=0.64 distance-longer/stated=0.23 reversal-longer/stated=0.36 removed-longer/stated=0.00 removed-closed-longer/stated=0.03 removed-first-longer/stated=0.44
+  ping 03:43:28 rows-still 303 8779s step 68258/71250 loss 1.472
+  ping 03:44:28 rows-still 303 8839s step 68507/71250 loss 1.473
+  ping 03:45:28 rows-still 303 8899s step 68755/71250 loss 1.501
+  ping 03:46:29 rows-still 303 8959s step 69004/71250 loss 1.554
+  ping 03:47:29 rows-still 303 9019s step 69253/71250 loss 1.499
+  ping 03:48:29 rows-still 303 9079s step 69500/71250 loss 1.445
+  ping 03:49:29 rows-still 303 9139s step 69749/71250 loss 1.459
+  ping 03:50:29 rows-still 303 9200s step 69998/71250 loss 1.504
+  ping 03:51:29 rows-still 303 9260s step 70247/71250 loss 1.480
+  ping 03:52:29 rows-still 303 9320s step 70494/71250 loss 1.454
+  ping 03:53:29 rows-still 303 9380s step 70741/71250 loss 1.470
+  ping 03:54:29 rows-still 303 9440s step 70988/71250 loss 1.481
+  ping 03:55:30 rows-still 303 9500s step 71235/71250 loss 1.494
+  ping 03:56:30 rows-still 303 9560s testing distance-practised/stated
+rows-still 303 71250 9550s rate=0.00005 neighbour-inside=0.94 neighbour-across=0.89 recite=1.00 events-position=1.00 loose-position=1.00 loose-removed=0.01 loose-removed-first=0.03 position-practised/stated=0.98 distance-practised/stated=0.51 reversal-practised/stated=0.97 removed-practised/stated=0.06 removed-closed-practised/stated=0.11 removed-first-practised/stated=0.57 position-between/stated=0.76 distance-between/stated=0.54 reversal-between/stated=0.94 removed-between/stated=0.13 removed-closed-between/stated=0.21 removed-first-between/stated=0.62 position-longer/stated=0.62 distance-longer/stated=0.27 reversal-longer/stated=0.38 removed-longer/stated=0.00 removed-closed-longer/stated=0.03 removed-first-longer/stated=0.50
