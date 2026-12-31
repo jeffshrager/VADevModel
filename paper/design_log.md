@@ -127,3 +127,35 @@ Main runs still held; the practised lengths are for Jeff to decide.
 | 18 | 24,000 steps after language, instead of 12,000 | Distance on practised rows was not mastered at 12,000 | Pilot trial |
 
 Removal stays out of counted practice, as before: it is the strictest test. Learners must be trained afresh, since the language stage has changed. Outputs go to `runs/pilot3`. Changes 14, 16 and 18 were made after seeing results, so the pilot learners cannot count as evidence for the final claims; the main runs use new replicates and predictions written beforehand.
+
+### 2026-12-30, evening: pilot 3 (practice on 5, 6, 8, 9, 10) and what learners make of a removal
+
+**Language.** 200, 203 and 201 reached mastery at 20,750, 22,500 and 25,750 steps. 202 did not in 50,000: it learned names and neighbours but still guessed the side (two-neighbour objects 52%). Its counting run was stopped early, as it could not be interpreted.
+
+**Counting rows**, 24,000 steps, single questions, percent correct for learners 200 / 201 / 203:
+
+| Row length | Position | Distance |
+|---|---|---|
+| 5, 6, 8, 9, 10 (practised; lowest and highest) | 97-98 / 94-98 / 95-99 | 81-95 / 74-91 / 78-93 |
+| 7 (in between) | 83 / 89 / 90 | 91 / 78 / 85 |
+| 11 | 73 / 70 / 77 | 72 / 58 / 69 |
+| 12 | 41 / 39 / 45 | 55 / 47 / 47 |
+
+The count carries over well to a length between those practised, and less the further a row goes beyond them. Distance with both answers of a pair right is 70 / 28 / 57 on practised lengths, so that skill is still not mastered.
+
+**Removal.** On practised lengths, objects beyond the one removed kept their old number (87%, 85%, 94% in the runs' own test, view stated; the new number 8%, 9%, 2%). Jeff asked whether the learner sees a gap. It sees neither a gap nor the row closing up: the object is looked at with a "removed" signal and never appears again. `row_removal.py` (new) therefore asks more, on the same learners:
+
+| On practised lengths | New number | Old number |
+|---|---|---|
+| View, remove, ask (original test) | 0-18 | 71-97 |
+| The same, then the gaze crosses the gap in one step | 2-20 | 49-77 |
+| Remove first, then give the view | 1-16 | 79-94 |
+| View, remove, give the view again | 1-8 | 52-97 |
+
+- Even when the view comes *after* the removal, the removed object is still counted. An ordinary row of the size left scores 84-100% (five objects or more), so the length is not the reason.
+- "Next" across the gap, with nothing counted, is right 75-76% for learner 200, 30-48% for 201 and 33-41% for 203. The learners had not properly learned what a removal does to a row.
+- On rows of 11 and 12 the new number is given 28-53% of the time, but with nothing removed these learners are right only 36-59% of the time there, so this may be ordinary misnumbering.
+
+**Conclusion.** The removal failures so far say nothing about VA. The learners did not understand removal, and nothing in their experience shows a count changing: a view can carry over only what is known of the schema.
+
+**Decision (Jeff): train from the start with and without removals.** Rows in the language stage will come with and without a removal in balance, and the closing of the gap will be shown. Things that are not in a row will be counted, and in one group something will then be taken away from them; the other group will count the same things with no removal. No learner will ever see a removal from a *counted row*. If only the first group renumbers a row, what it knows of counts has carried over.

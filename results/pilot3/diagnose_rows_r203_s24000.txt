@@ -1,0 +1,37 @@
+runs/pilot3/rows_r203_s24000.pt
+position answers, 5 in row: {'right': 382, 'one off': 17, 'other number': 1}
+distance answers, 5 in row: {'right': 371, 'right way, wrong number of steps': 21, 'wrong way, right steps': 6, 'wrong way': 2}
+position answers, 6 in row: {'right': 395, 'one off': 3, 'counted from other end': 2}
+distance answers, 6 in row: {'right': 357, 'right way, wrong number of steps': 35, 'wrong way': 6, 'wrong way, right steps': 2}
+position answers, 7 in row: {'right': 361, 'one off': 38, 'other number': 1}
+distance answers, 7 in row: {'right': 340, 'right way, wrong number of steps': 45, 'wrong way, right steps': 7, 'wrong way': 7, 'same object': 1}
+position answers, 8 in row: {'right': 384, 'one off': 12, 'other number': 3, 'counted from other end': 1}
+distance answers, 8 in row: {'right': 350, 'right way, wrong number of steps': 39, 'wrong way': 8, 'wrong way, right steps': 2, 'same object': 1}
+position answers, 9 in row: {'right': 391, 'one off': 9}
+distance answers, 9 in row: {'right': 343, 'right way, wrong number of steps': 48, 'wrong way': 7, 'wrong way, right steps': 2}
+position answers, 10 in row: {'right': 379, 'one off': 19, 'other number': 2}
+distance answers, 10 in row: {'right': 310, 'right way, wrong number of steps': 82, 'wrong way': 4, 'wrong way, right steps': 3, 'not in row': 1}
+position answers, 11 in row: {'right': 307, 'one off': 86, 'other number': 5, 'not a number': 1, 'counted from other end': 1}
+distance answers, 11 in row: {'right': 275, 'right way, wrong number of steps': 108, 'wrong way': 14, 'wrong way, right steps': 2, 'same object': 1}
+position answers, 12 in row: {'right': 180, 'one off': 132, 'other number': 59, 'not a number': 15, 'counted from other end': 14}
+distance answers, 12 in row: {'right': 190, 'right way, wrong number of steps': 178, 'wrong way': 28, 'wrong way, right steps': 2, 'same object': 2}
+practised, last question           distance: 0.84 (795)  neighbour: 0.97 (287)  position: 0.98 (918)
+practised, first question          distance: 0.87 (784)  neighbour: 0.94 (299)  position: 0.98 (917)
+position, by length                5: 0.95 (400)  6: 0.99 (400)  7: 0.90 (400)  8: 0.96 (400)  9: 0.98 (400)  10: 0.95 (400)  11: 0.77 (400)  12: 0.45 (400)
+position, 5 in row, by place       3: 0.95 (137)  4: 0.96 (142)  5: 0.95 (121)
+distance, by length                5: 0.93 (400)  6: 0.89 (400)  7: 0.85 (400)  8: 0.88 (400)  9: 0.86 (400)  10: 0.78 (400)  11: 0.69 (400)  12: 0.47 (400)
+distance, 5 in row, by steps       1: 0.94 (96)  2: 0.90 (86)  3: 0.90 (102)  4: 0.97 (116)
+position, 6 in row, by place       3: 1.00 (86)  4: 0.97 (120)  5: 0.99 (90)  6: 1.00 (104)
+distance, 6 in row, by steps       1: 0.95 (76)  2: 0.84 (85)  3: 0.86 (84)  4: 0.86 (72)  5: 0.96 (83)
+position, 7 in row, by place       3: 0.96 (82)  4: 0.99 (77)  5: 0.90 (67)  6: 0.95 (86)  7: 0.73 (88)
+distance, 7 in row, by steps       1: 0.97 (58)  2: 0.76 (67)  3: 0.75 (67)  4: 0.82 (80)  5: 0.88 (69)  6: 0.95 (59)
+position, 8 in row, by place       3: 0.94 (69)  4: 1.00 (75)  5: 0.95 (56)  6: 0.94 (64)  7: 0.94 (63)  8: 0.99 (73)
+distance, 8 in row, by steps       1: 0.98 (55)  2: 0.78 (55)  3: 0.76 (58)  4: 0.82 (61)  5: 0.90 (59)  6: 0.94 (51)  7: 0.95 (61)
+position, 9 in row, by place       3: 0.96 (56)  4: 1.00 (57)  5: 1.00 (59)  6: 0.94 (48)  7: 0.96 (57)  8: 1.00 (63)  9: 0.97 (60)
+distance, 9 in row, by steps       1: 0.98 (53)  2: 0.86 (43)  3: 0.74 (46)  4: 0.69 (39)  5: 0.81 (54)  6: 0.87 (67)  7: 0.88 (52)  8: 0.98 (46)
+position, 10 in row, by place      3: 0.92 (51)  4: 0.98 (41)  5: 0.94 (52)  6: 0.94 (51)  7: 0.98 (59)  8: 0.96 (50)  9: 0.96 (51)  10: 0.89 (45)
+distance, 10 in row, by steps      1: 0.98 (53)  2: 0.70 (43)  3: 0.78 (46)  4: 0.65 (46)  5: 0.61 (49)  6: 0.65 (40)  7: 0.86 (43)  8: 0.79 (42)  9: 0.95 (38)
+position, 11 in row, by place      3: 0.80 (56)  4: 0.90 (40)  5: 0.88 (42)  6: 0.88 (48)  7: 0.83 (36)  8: 0.78 (46)  9: 0.77 (57)  10: 0.88 (34)  11: 0.17 (41)
+distance, 11 in row, by steps      1: 0.93 (45)  2: 0.74 (39)  3: 0.58 (33)  4: 0.54 (39)  5: 0.64 (42)  6: 0.65 (40)  7: 0.62 (32)  8: 0.55 (47)  9: 0.55 (38)  10: 0.98 (45)
+position, 12 in row, by place      3: 0.38 (42)  4: 0.63 (35)  5: 0.64 (39)  6: 0.50 (30)  7: 0.49 (45)  8: 0.40 (43)  9: 0.40 (45)  10: 0.82 (45)  11: 0.07 (44)  12: 0.16 (32)
+distance, 12 in row, by steps      1: 0.97 (37)  2: 0.41 (29)  3: 0.60 (35)  4: 0.29 (38)  5: 0.49 (35)  6: 0.45 (38)  7: 0.38 (34)  8: 0.49 (47)  9: 0.49 (37)  10: 0.11 (38)  11: 0.56 (32)

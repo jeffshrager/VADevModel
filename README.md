@@ -11,6 +11,7 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 | `row_world.py` | The world, the training experience, the tests, and scripted solvers |
 | `row_model.py` | The learner, a small causal transformer |
 | `row_run.py` | Training and testing |
+| `row_diagnose.py`, `row_removal.py` | Where a saved learner goes wrong: by row length, and after a removal |
 | `test_row_world.py` | Checks, including that no scripted shortcut passes the key tests |
 | `PLAN.md` | The approved design |
 | `PREDICTIONS.md` | Not written yet. To be committed before the main runs |
@@ -25,8 +26,8 @@ A learner knows a row of objects by who is next to whom, and knows counting from
 python3.12 -m venv .venv
 .venv/bin/pip install "torch==2.2.2" "numpy<2" pytest "matplotlib<3.10"
 .venv/bin/python -m pytest test_row_world.py
-.venv/bin/python row_run.py language 0 30000   # language, until its skills are learned (30000 at most)
-.venv/bin/python row_run.py rows 0 12000       # then a condition, branching from that learner
+.venv/bin/python row_run.py language 0 50000   # language, until its skills are learned (50000 at most)
+.venv/bin/python row_run.py rows 0 24000       # then a condition, branching from that learner
 ```
 
 ## Background
