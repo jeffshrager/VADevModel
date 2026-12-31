@@ -20,9 +20,10 @@ MASTERY = .85
 OWN_LANGUAGE = ('no-motor', 'no-joint')
 # name: (test, options). 'stated'/'shown' versions are made of everything in COUNT.
 SKILLS = {k: (k, {}) for k in ('neighbour', 'neighbour-inside', 'neighbour-across', 'beside', 'naming', 'naming-delayed', 'recite', 'more',
-                               'events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first')}
+                               'events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first', 'loose-moved', 'loose-seen', 'neighbour-moved')}
 # every count test separately for rows of practised lengths, of a length in between, and longer
-COUNT = {f'{t}-{g}': (t, dict(length=ns)) for t in ('position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first', 'removed-before')
+COUNT = {f'{t}-{g}': (t, dict(length=ns)) for t in ('position', 'distance', 'reversal', 'removed', 'removed-crossed', 'removed-first', 'removed-before',
+                                                                   'spread', 'seen', 'stranger')
          for g, ns in (w.REMOVAL_LENGTHS if t.startswith('removed') else w.LENGTHS).items()}
 COUNT.update({'position-early': ('position', dict(early=True)), 'distance-early': ('distance', dict(early=True)),
               'beside-counted': ('beside-counted', {}), 'scope': ('scope', {})})
@@ -83,6 +84,7 @@ def evaluate(model, tests, ping=lambda *a: None):
         out[name] = right / len(items)
         if name == 'bare' or name.startswith(('scope', 'position-')): out[name + ':numeral'] = mass / len(items)
         if 'removed' in name: out[name + ':old-number'] = stale / len(items)
+        if any(x in name for x in ('spread', 'seen', 'stranger', 'loose-moved')): out[name + ':one-less'] = stale / len(items)
     model.train(); return out
 
 
@@ -110,7 +112,7 @@ EXPERIENCE = {
     'events': 'reciting, counting sounds, and counting loose objects, with some then taken away; never counted a row',
     'events-split': 'as events, but with different words for "next", "previous", "before" and "after" in the count list',
     'rows': 'reciting, counting sounds, counting loose objects, with some then taken away, and counting rows of ' + ', '.join(map(str, w.COUNTED)),
-    'rows-still': 'as rows, but no loose object is ever taken away once or before it is counted',
+    'rows-still': 'as rows, but loose objects are only moved or looked at again, never taken away',
     'rows-few': 'as rows, with sounds in place of seven in nine of the counted rows',
     'scrambled': 'as rows, but objects after the first in a counted row have random numbers',
     'mixed-language': 'as rows, with language spread throughout instead of coming first',
@@ -167,8 +169,8 @@ def run(cond, rep, steps, start=None, lang=None, n_test=300, snaps=12, final=100
         if (s - s0) % every == 0 or s == end:
             h = dict(step=s, secs=time.time() - t0, rate=rate(s, lang, steps), **evaluate(m, tests, ping)); hist.append(h)
             log(cond, rep, s, f"{h['secs']:.0f}s", f"rate={h['rate']:.5f}", *(f'{k}={h[k]:.2f}' for k in
-                ('neighbour-inside', 'neighbour-across', 'recite', 'events-position', 'loose-position', 'loose-removed', 'loose-removed-first',
-                 *(f'{t}-{g}/stated' for g in w.LENGTHS for t in ('position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first')))), flush=True)
+                ('neighbour-inside', 'neighbour-across', 'recite', 'events-position', 'loose-position', 'loose-removed', 'loose-moved',
+                 *(f'{t}-{g}/stated' for g in w.LENGTHS for t in ('position', 'distance', 'reversal', 'removed', 'spread', 'seen', 'stranger')))), flush=True)
         if s == end: break
         loss = train(m, opt, R, cond, 'mix' if cond == 'mixed-language' else 2, s, lang, steps)
         ping(f'step {s + 1}/{end} loss {loss:.3f}')
@@ -179,7 +181,7 @@ if __name__ == '__main__':
     a = argparse.ArgumentParser()
     a.add_argument('what', choices=['language'] + w.CONDITIONS); a.add_argument('rep', type=int)
     a.add_argument('steps', type=int, help='for language, the most steps allowed')
-    a.add_argument('--out', default='runs/pilot4'); a.add_argument('--n', type=int, default=300)
+    a.add_argument('--out', default='runs/pilot5'); a.add_argument('--n', type=int, default=300)
     a.add_argument('--final', type=int, default=1000)
     a.add_argument('--level', type=float, default=MASTERY, help='skill level that ends the language stage')
     a.add_argument('--cond', default='rows', choices=['rows', 'no-motor', 'no-joint'],

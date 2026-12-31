@@ -27,7 +27,7 @@ def item(R, kind, n, gone=True):
     if gone: left = w.remove(e, order, order[r - 1])
     if kind == 'closed-up':
         a, b = left[r - 2], left[r - 1]
-        e.step(a, 'jump', name[a], w.CARE_ZERO); e.step(b, w.follow(a, b), name[b], w.CARE_ZERO)
+        e.step(a, 'jump', name[a], w.CARE_ZERO); e.step(b, w.follow(e, a, b), name[b], w.CARE_ZERO)
     if kind in ('remove-then-view', 'view-again'): w.give_view(e, left, sig)
     w.ask_position(e, left, name, at=left.index(target) + 1)
     return e, left.index(target) + 1, k
@@ -50,7 +50,7 @@ def across(R, n, counted):
     if not counted:                                   # direction shown on a pair that does not span the gap
         i = R.choice([i for i in range(n - 1) if r not in (i, i + 1)])
         e.step(order[i], 'follow', w.W['this'], w.CARE_ZERO)
-        e.step(order[i + 1], w.follow(order[i], order[i + 1]), w.W['next'], w.CARE_ZERO)
+        e.step(order[i + 1], w.follow(e, order[i], order[i + 1]), w.W['next'], w.CARE_ZERO)
     a, b, word = R.choice([(r - 1, r + 1, 'next'), (r + 1, r - 1, 'previous')])
     e.ask([w.W[word], name[order[a]]], [name[order[b]]], 'neighbour')
     return e, name[order[b]], name[order[r]]

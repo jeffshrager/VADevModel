@@ -6,7 +6,7 @@ import pytest
 import row_world as w
 
 SOLVERS = ['ideal', 'guess', 'neighbours', 'numerals', 'next-only', 'no-direction', 'copy', 'ignore-change']
-TESTS = ['position', 'distance', 'reversal', 'removed', 'removed-closed', 'removed-first', 'removed-before']
+TESTS = ['position', 'distance', 'reversal', 'removed', 'removed-crossed', 'removed-first', 'removed-before', 'spread', 'seen', 'stranger']
 KEY = ['distance', 'reversal', 'removed']
 
 
@@ -38,7 +38,7 @@ def test_gate_shortcuts(test, signal, lengths):
 
 
 def test_ideal_on_events():
-    for t in ('events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first'):
+    for t in ('events-position', 'events-distance', 'loose-position', 'loose-removed', 'loose-removed-first', 'loose-moved', 'loose-seen'):
         for signal in ('stated', 'shown'):
             assert score(t, 'ideal', signal, 300) > .99
 
@@ -63,9 +63,8 @@ def test_conditions():
             for _ in range(400):
                 e = w.training_episode(R, cond, stage)
                 assert len(e.word) <= w.MAXLEN
-                assert w.W['not'] not in e.word
                 nums = any(w.is_num(x) for x in e.word)
-                row = any(w.MOVES[m] in ('left', 'right', 'jump') for m in e.move)
+                row = any(w.MOVES[m] in w.WALK for m in e.move)
                 if stage == 1: assert not nums
                 if cond in ('events', 'events-split'): assert not (nums and row)
                 if cond == 'events-split' and nums:
@@ -75,20 +74,37 @@ def test_conditions():
 
 def test_removals():
     """No learner sees anything taken from a counted row. Only 'rows-still' never sees a counted thing
-    taken away. About half the single rows of the language stage (levels 2 and 3) have a removal."""
+    taken away. A third of the single rows of the language stage (levels 2 and 3) have a removal."""
     R = random.Random(9)
     for cond in w.CONDITIONS:
         both = 0
         for _ in range(3000):
             e = w.training_episode(R, cond, 2)
             nums = any(w.is_num(x) for x in e.word); gone = w.M['remove'] in e.move
-            row = any(w.MOVES[m] in ('left', 'right', 'jump') for m in e.move)
-            assert not (nums and gone and row), cond
+            row = any(w.MOVES[m] in w.WALK for m in e.move)
+            assert not (nums and row and (gone or w.M['moved'] in e.move)), cond
             both += nums and gone
         assert (both == 0) == (cond == 'rows-still'), cond
-    for level, lo, hi in ((1, 0, 0), (2, .45, .55), (3, .33, .47)):        # a fifth of level 3 has two rows
+    for level, lo, hi in ((1, 0, 0), (2, .29, .38), (3, .22, .32)):        # a fifth of level 3 has two rows
         share = sum(w.M['remove'] in w.ep_explore(R, level=level).move for _ in range(3000)) / 3000
         assert lo <= share <= hi, (level, share)
+
+
+def test_spacing():
+    """Spreading or squeezing changes some step and no neighbour or number; a removal leaves a long step."""
+    R = random.Random(12); steps = {'near': 0, 'far': 0}
+    for _ in range(500):
+        e = w.Episode(R); n = R.randrange(5, w.LONGEST + 1); row = [('r', i) for i in range(n)]
+        name = dict(zip(row, w.names_for(R, n))); w.explore_row(e, row, name)
+        before = [w.follow(e, a, b) for a, b in zip(row, row[1:])]
+        for s in before: steps['far' if 'far' in s else 'near'] += 1
+        g = R.randrange(1, n - 1); left = [o for o in row if o != row[g]]
+        assert w.follow(e, left[g - 1], left[g]) == 'far-right'
+        w.respace(e, row); after = [w.follow(e, a, b) for a, b in zip(row, row[1:])]
+        assert after != before and len(set(after)) == 1
+        k = len(e.move); w.walk(e, left, name, over=g)
+        assert name[left[g - 1]] in e.word[k:] and name[left[g]] in e.word[k:]
+    assert .28 < steps['far'] / sum(steps.values()) < .38
 
 
 def test_across_gap():

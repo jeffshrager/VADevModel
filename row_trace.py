@@ -10,7 +10,7 @@ import row_world as w
 
 NAMES = 'dax wug blick fep toma zav lorp mib keet gorp niz sull vash pim rudd tolk'.split()
 NUMS = 'one two three four five six seven eight nine ten eleven twelve'.split()
-MOVE = {'none': '', 'left': 'moves left', 'right': 'moves right', 'jump': 'jumps', 'follow': 'follows caregiver',
+MOVE = {'none': '', 'left': 'moves left', 'right': 'moves right', 'jump': 'jumps', 'far-left': 'long step left', 'far-right': 'long step right', 'moved': '(things are moved)', 'follow': 'follows caregiver',
         'event': '(a sound happens)', 'remove': '(it is removed)', 'other-row': 'goes to other row'}
 
 def word(k):
@@ -49,7 +49,7 @@ def layout(e):
     L, name = labels(e), {}
     for t in range(len(e.word)):
         o = seen(e, e.look[t]); c = e.care[t] - w.CARE_ZERO
-        first = w.MOVES[e.move[t]] in ('left', 'right', 'jump', 'event', 'follow')
+        first = w.MOVES[e.move[t]] in w.WALK + ('event', 'follow')
         if o and first and w.is_name(e.word[t]): name.setdefault((o[0], o[1] + c), word(e.word[t]))
     out = {}
     for o in sorted(e.vec): out.setdefault(o[0], []).append(f'{L[o]} = {name[o]}')
@@ -81,6 +81,7 @@ SCENES = [
  ('Naming', 'Loose objects are named, then named again on request.', lambda R: w.ep_name(R), None),
  ('A row, easy', 'One walk from end to end, each object named while in view.', lambda R: w.ep_explore(R, level=1), None),
  ('A row, medium', 'Two overlapping pieces, each object named while in view.', lambda R: w.ep_explore(R, level=2), None),
+ ('A row, spread or squeezed', 'The spacing changes, and part of the row is seen again. Order stays.', lambda R: w.ep_explore(R, level=2), lambda e: e.happened == 'moved' and sum(w.MOVES[m] == 'jump' for m in e.move) == 3),
  ('A row, full', 'The caregiver sometimes names a neighbour of the object the learner sees. Here one object is also removed.',
   lambda R: w.ep_explore(R, level=3), lambda e: has(e, 'remove') and aside(e)),
  ('Two rows', 'Two rows, with questions about one of them.', lambda R: w.ep_explore(R, level=3), lambda e: has(e, 'other-row')),
@@ -96,6 +97,7 @@ TESTS = [
  ('Position', 'What number is this object?', 'position', 'stated'),
  ('Distance', 'The same row, counted from each end. Both answers must be right.', 'distance', 'stated'),
  ('Reversal', 'The same row, counted from each end. Both answers must be right.', 'reversal', 'shown'),
+ ('Row spread or squeezed', 'The spacing changes after the count is given. No number should change.', 'spread', 'stated'),
  ('Unasked change', 'An object is removed after the count is given. Nobody says that any number has changed.', 'removed', 'stated'),
 ]
 
@@ -143,7 +145,7 @@ def looks_figure(path):
     import matplotlib.pyplot as plt
     from matplotlib.colors import LinearSegmentedColormap
     e = example(); L = labels(e)
-    ts = [t for t in range(len(e.word)) if w.MOVES[e.move[t]] in ('jump', 'left', 'right')]
+    ts = [t for t in range(len(e.word)) if w.MOVES[e.move[t]] in w.WALK]
     X = np.stack([e.look[t] for t in ts]); top = 2.5
     cmap = LinearSegmentedColormap.from_list('d', ['#1757ac', '#84b9f3', '#efefef', '#f2a3a3', '#b92f30'])
     plt.rcParams.update({'font.family': 'sans-serif', 'font.size': 8, 'pdf.fonttype': 42})

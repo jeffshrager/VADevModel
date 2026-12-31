@@ -223,3 +223,28 @@ All learners up to pilot 4 were trained with "not"; the main runs will be the fi
 - **The removal is taken into account when the question comes.** With the moment of removal hidden from the question, all four give the old number 98-99% of the time (100% for loose objects). The architecture cannot revise earlier moments, so any updating has to happen at the removal or later. This does not tell which.
 - **Much the same attention heads serve loose objects and rows.** In each learner two or three heads are crucial to numbering both (301: 2.4, 3.1, 4.2). Some of them also matter for "next" (301: 2.4, 3.1), so part of this is knowledge of order in general, not of counting. It is what VA would predict, but weak evidence for it.
 - **A false lead.** Silencing head 4.2 of learner 300 during the question raised its "renumbering" from 15-17% to 56-60%. But it then also answered one too low 41% of the time when nothing had been removed (1% intact), and its ordinary numbering fell from 99% to 55%. That is damage, not a hidden ability.
+
+### 2026-12-31, midday: the best learner was mostly using a shortcut; spreading added
+
+**Irrelevant changes** (`row_irrelevant.py`, pilot 4 learners, 600 items, practised lengths). How often a number was lowered by one, `rows` learners 300 / 301 / 302 / 303:
+
+| After the count | Lowered by one |
+|---|---|
+| Nothing | 0 / 1 / 0 / 1 |
+| An object never in the row is removed | 12 / 50 / 22 / 22 |
+| An object of the row is looked at again | 5 / 43 / 13 / 24 |
+| A later object of the row is removed | 16 / 42 / 19 / 20 |
+| **An earlier object of the row is removed** (the only case where it should be) | 14 / 62 / 21 / 22 |
+
+So 301, singled out above as closest to VA, was mostly lowering numbers whenever something happened. **This withdraws the reading given for it in the pilot 4 entry.** The first version of this test showed the stranger before the row; scores then fell to about half with nothing happening, so it was discarded.
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 27 | Rows have spacing: neighbours are a short or a long step apart. In the language stage a third of the single rows (levels 2 and 3) lose an object, which leaves a long step, and a third are spread or squeezed | After Piaget's conservation tasks: a change that looks big and alters no number. It also shows that a removal leaves a gap | Jeff |
+| 28 | Distance is felt as a kind of step, not as empty places to look at | Empty places would lengthen every scene and separate neighbours; "next" is already the slowest skill | Jeff's worry that spacing would make learning harder |
+| 29 | Counted loose objects: in three scenes of four one is removed, or things are moved, or one is looked at again, equally often. `rows-still` has only the last two | Contrast between changes that matter and changes that do not. `rows-still` now differs only in never seeing a removal, and not also in never seeing anything happen | `row_irrelevant.py`; Baillargeon (2004) on contrast |
+| 30 | New tests on counted rows: spread or squeezed, an object looked at again, a stranger removed | Lowering every number after any event must not pass for renumbering | `row_irrelevant.py` |
+
+Learners saved before this change need the code of commit 19bc5f5 or earlier.
+
+**Pilot 5, set down beforehand.** Learners 400-403, no negatives. Language first, at most 50,000 steps; counting (`rows`, `rows-still`, 36,000 steps) starts only if at least three of the four reach mastery. In a `rows` learner, renumbering counts as real only if numbers are lowered clearly more often after a removal of an earlier object than after any of the three irrelevant changes.

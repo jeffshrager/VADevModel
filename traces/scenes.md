@@ -90,69 +90,113 @@ Really there: A = niz, B = rudd, C = zav, D = wug, E = gorp, F = blick, G = fep
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | F | jumps | same thing | blick |  |
-| 2 | G | moves right | same thing | fep |  |
-| 3 | G | jumps | same thing | fep |  |
-| 4 | F | moves left | same thing | blick |  |
-| 5 | E | moves left | same thing | gorp |  |
-| 6 | D | moves left | same thing | wug |  |
-| 7 | C | moves left | same thing | zav |  |
-| 8 | B | moves left | same thing | rudd |  |
-| 9 | A | moves left | same thing | niz |  |
-| 10 | A | follows caregiver | same thing | this |  |
-| 11 | B | moves right | same thing | next |  |
-| 12 |  |  |  | previous | question |
-| 13 |  |  |  | fep | question |
-| 14 |  |  |  | blick | **answer** |
-| 15 |  |  |  | previous | question |
-| 16 |  |  |  | rudd | question |
-| 17 |  |  |  | niz | **answer** |
-| 18 |  |  |  | next | question |
-| 19 |  |  |  | niz | question |
-| 20 |  |  |  | rudd | **answer** |
-| 21 |  |  |  | previous | question |
-| 22 |  |  |  | fep | question |
-| 23 |  |  |  | blick | **answer** |
-| 24 |  |  |  | before | question |
-| 25 |  |  |  | wug | question |
-| 26 |  |  |  | zav | **answer** |
+| 1 | C | jumps | same thing | zav |  |
+| 2 | B | moves left | same thing | rudd |  |
+| 3 | A | moves left | same thing | niz |  |
+| 4 | B | jumps | same thing | rudd |  |
+| 5 | C | moves right | same thing | zav |  |
+| 6 | D | long step right | same thing | wug |  |
+| 7 | E | long step right | same thing | gorp |  |
+| 8 | F | long step right | same thing | blick |  |
+| 9 | G | long step right | same thing | fep |  |
+| 10 |  | (things are moved) | whole scene |  |  |
+| 11 | A | jumps | same thing | niz |  |
+| 12 | B | long step right | same thing | rudd |  |
+| 13 | C | long step right | same thing | zav |  |
+| 14 | C | follows caregiver | same thing | this |  |
+| 15 | B | long step left | same thing | next |  |
+| 16 |  |  |  | before | question |
+| 17 |  |  |  | rudd | question |
+| 18 |  |  |  | zav | **answer** |
+| 19 |  |  |  | before | question |
+| 20 |  |  |  | zav | question |
+| 21 |  |  |  | wug | **answer** |
+| 22 |  |  |  | next | question |
+| 23 |  |  |  | zav | question |
+| 24 |  |  |  | rudd | **answer** |
+| 25 |  |  |  | before | question |
+| 26 |  |  |  | rudd | question |
+| 27 |  |  |  | zav | **answer** |
+| 28 |  |  |  | before | question |
+| 29 |  |  |  | gorp | question |
+| 30 |  |  |  | blick | **answer** |
+
+## A row, spread or squeezed
+
+The spacing changes, and part of the row is seen again. Order stays.
+
+Really there: A = niz, B = rudd, C = zav, D = wug, E = gorp, F = blick, G = fep
+
+| Moment | Sees | Own movement | Caregiver attends to | Hears | |
+|---|---|---|---|---|---|
+| 1 | C | jumps | same thing | zav |  |
+| 2 | B | moves left | same thing | rudd |  |
+| 3 | A | moves left | same thing | niz |  |
+| 4 | B | jumps | same thing | rudd |  |
+| 5 | C | moves right | same thing | zav |  |
+| 6 | D | long step right | same thing | wug |  |
+| 7 | E | long step right | same thing | gorp |  |
+| 8 | F | long step right | same thing | blick |  |
+| 9 | G | long step right | same thing | fep |  |
+| 10 |  | (things are moved) | whole scene |  |  |
+| 11 | A | jumps | same thing | niz |  |
+| 12 | B | long step right | same thing | rudd |  |
+| 13 | C | long step right | same thing | zav |  |
+| 14 | C | follows caregiver | same thing | this |  |
+| 15 | B | long step left | same thing | next |  |
+| 16 |  |  |  | before | question |
+| 17 |  |  |  | rudd | question |
+| 18 |  |  |  | zav | **answer** |
+| 19 |  |  |  | before | question |
+| 20 |  |  |  | zav | question |
+| 21 |  |  |  | wug | **answer** |
+| 22 |  |  |  | next | question |
+| 23 |  |  |  | zav | question |
+| 24 |  |  |  | rudd | **answer** |
+| 25 |  |  |  | before | question |
+| 26 |  |  |  | rudd | question |
+| 27 |  |  |  | zav | **answer** |
+| 28 |  |  |  | before | question |
+| 29 |  |  |  | gorp | question |
+| 30 |  |  |  | blick | **answer** |
 
 ## A row, full
 
 The caregiver sometimes names a neighbour of the object the learner sees. Here one object is also removed.
 
-Really there: A = vash, B = tolk, C = zav, D = gorp, E = keet, F = rudd, G = toma
+Really there: A = blick, B = rudd, C = fep, D = vash, E = niz, F = wug, G = gorp, H = zav, I = sull
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | D | jumps | 1 to the right | keet |  |
-| 2 | E | moves right | 1 to the right | rudd |  |
-| 3 | F | moves right | 1 to the right | toma |  |
-| 4 | G | moves right | same thing | toma |  |
-| 5 | A | jumps | same thing | vash |  |
-| 6 | B | moves right | same thing | tolk |  |
-| 7 | C | moves right | same thing | zav |  |
-| 8 | D | moves right | same thing | gorp |  |
-| 9 | C | (it is removed) |  |  |  |
-| 10 | D | jumps | same thing | gorp |  |
-| 11 | B | moves left | same thing | tolk |  |
-| 12 | D | follows caregiver | same thing | this |  |
-| 13 | E | moves right | same thing | next |  |
-| 14 |  |  |  | previous | question |
-| 15 |  |  |  | gorp | question |
-| 16 |  |  |  | tolk | **answer** |
-| 17 |  |  |  | next to | question |
-| 18 |  |  |  | rudd | question |
-| 19 |  |  |  | toma | **answer** (also right: keet) |
-| 20 |  |  |  | after | question |
-| 21 |  |  |  | tolk | question |
-| 22 |  |  |  | gorp | **answer** |
-| 23 |  |  |  | after | question |
-| 24 |  |  |  | vash | question |
-| 25 |  |  |  | tolk | **answer** |
-| 26 |  |  |  | before | question |
-| 27 |  |  |  | gorp | question |
-| 28 |  |  |  | tolk | **answer** |
+| 1 | E | jumps | same thing | niz |  |
+| 2 | D | moves left | same thing | vash |  |
+| 3 | C | moves left | 1 to the left | rudd |  |
+| 4 | B | long step left | 1 to the right | fep |  |
+| 5 | A | moves left | same thing | blick |  |
+| 6 | D | jumps | same thing | vash |  |
+| 7 | E | moves right | same thing | niz |  |
+| 8 | F | moves right | same thing | wug |  |
+| 9 | G | moves right | same thing | gorp |  |
+| 10 | H | long step right | same thing | zav |  |
+| 11 | I | moves right | same thing | sull |  |
+| 12 | B | (it is removed) |  |  |  |
+| 13 | E | follows caregiver | same thing | this |  |
+| 14 | D | moves left | same thing | next |  |
+| 15 |  |  |  | next | question |
+| 16 |  |  |  | fep | question |
+| 17 |  |  |  | blick | **answer** |
+| 18 | D | follows caregiver | same thing | this |  |
+| 19 | D |  | same thing | is | question |
+| 20 |  |  |  | vash | **answer** |
+| 21 |  |  |  | before | question |
+| 22 |  |  |  | fep | question |
+| 23 |  |  |  | vash | **answer** |
+| 24 |  |  |  | next to | question |
+| 25 |  |  |  | blick | question |
+| 26 |  |  |  | fep | **answer** |
+| 27 |  |  |  | next to | question |
+| 28 |  |  |  | zav | question |
+| 29 |  |  |  | gorp | **answer** (also right: sull) |
 
 ## Two rows
 
@@ -162,36 +206,34 @@ Really there: A = niz, B = zav, C = tolk, D = rudd, E = gorp / F = dax, G = keet
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | E | jumps | same thing | gorp |  |
-| 2 | D | moves left | same thing | rudd |  |
-| 3 | C | moves left | same thing | tolk |  |
-| 4 | B | moves left | same thing | zav |  |
-| 5 | C | jumps | same thing | tolk |  |
-| 6 | B | moves left | same thing | zav |  |
-| 7 | A | moves left | same thing | niz |  |
-| 8 |  | goes to other row |  |  |  |
-| 9 | F | jumps | 1 to the right | keet |  |
-| 10 | G | moves right | 1 to the left | dax |  |
-| 11 | G | jumps | same thing | keet |  |
-| 12 | H | moves right | same thing | pim |  |
-| 13 | I | moves right | same thing | fep |  |
-| 14 | D | follows caregiver | same thing | this |  |
-| 15 | C | moves left | same thing | next |  |
-| 16 |  |  |  | previous | question |
-| 17 |  |  |  | tolk | question |
-| 18 |  |  |  | rudd | **answer** |
-| 19 |  |  |  | next to | question |
-| 20 |  |  |  | zav | question |
-| 21 |  |  |  | niz | **answer** (also right: tolk) |
-| 22 | A | follows caregiver | same thing | this |  |
-| 23 |  |  |  | is | question |
-| 24 |  |  |  | niz | **answer** |
-| 25 |  |  |  | next | question |
-| 26 |  |  |  | gorp | question |
-| 27 |  |  |  | rudd | **answer** |
-| 28 |  |  |  | before | question |
-| 29 |  |  |  | rudd | question |
-| 30 |  |  |  | gorp | **answer** |
+| 1 | C | jumps | same thing | tolk |  |
+| 2 | B | moves left | same thing | zav |  |
+| 3 | A | moves left | same thing | niz |  |
+| 4 | E | jumps | same thing | gorp |  |
+| 5 | D | moves left | same thing | rudd |  |
+| 6 | C | moves left | same thing | tolk |  |
+| 7 |  | goes to other row |  |  |  |
+| 8 | I | jumps | 1 to the left | pim |  |
+| 9 | H | long step left | same thing | pim |  |
+| 10 | H | jumps | 1 to the right | fep |  |
+| 11 | G | moves left | same thing | keet |  |
+| 12 | F | moves left | same thing | dax |  |
+| 13 | G | follows caregiver | same thing | this |  |
+| 14 | H | moves right | same thing | next |  |
+| 15 |  |  |  | after | question |
+| 16 |  |  |  | pim | question |
+| 17 |  |  |  | fep | **answer** |
+| 18 |  |  |  | previous | question |
+| 19 |  |  |  | pim | question |
+| 20 |  |  |  | keet | **answer** |
+| 21 |  |  |  | next to | question |
+| 22 |  |  |  | fep | question |
+| 23 |  |  |  | pim | **answer** |
+| 24 | I | follows caregiver | same thing | this |  |
+| 25 |  |  |  | fep | **answer** |
+| 26 | G | follows caregiver | same thing | this |  |
+| 27 |  |  |  | is | question |
+| 28 |  |  |  | keet | **answer** |
 
 ## Reciting
 
@@ -311,53 +353,17 @@ Really there: A = blick, B = wug, C = zav, D = tolk, E = sull
 
 One is taken away partway through the questions, and later numbers change.
 
-Really there: A = vash, B = dax, C = gorp, D = pim, E = fep, F = niz
+Really there: A = blick, B = toma, C = wug, D = mib, E = vash, F = sull, G = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | A | follows caregiver | same thing | vash |  |
-| 2 | B | follows caregiver | same thing | dax |  |
-| 3 | C | follows caregiver | same thing | gorp |  |
-| 4 | D | follows caregiver | same thing | pim |  |
-| 5 | E | follows caregiver | same thing | fep |  |
-| 6 | F | follows caregiver | same thing | niz |  |
-| 7 |  |  | whole scene | this |  |
-| 8 |  |  |  | is |  |
-| 9 |  |  |  | count |  |
-| 10 | A | follows caregiver | same thing | start |  |
-| 11 |  |  |  | next | question |
-| 12 |  |  |  | gorp | question |
-| 13 |  |  |  | pim | **answer** |
-| 14 |  |  |  | one | question |
-| 15 |  |  |  | before | question |
-| 16 |  |  |  | gorp | question |
-| 17 |  |  |  | dax | **answer** |
-| 18 | B | (it is removed) |  |  |  |
-| 19 |  |  |  | niz | question |
-| 20 |  |  |  | is | question |
-| 21 |  |  |  | five | **answer** |
-| 22 |  |  |  | fep | question |
-| 23 |  |  |  | is | question |
-| 24 |  |  |  | four | **answer** |
-| 25 |  |  |  | before | question |
-| 26 |  |  |  | niz | question |
-| 27 |  |  |  | fep | **answer** |
-
-## Counting a row, view stated
-
-Only in conditions with counted rows.
-
-Really there: A = blick, B = toma, C = wug, D = mib, E = vash, F = sull
-
-| Moment | Sees | Own movement | Caregiver attends to | Hears | |
-|---|---|---|---|---|---|
-| 1 | E | jumps | same thing | vash |  |
-| 2 | F | moves right | same thing | sull |  |
-| 3 | E | jumps | same thing | vash |  |
-| 4 | D | moves left | same thing | mib |  |
-| 5 | C | moves left | same thing | wug |  |
-| 6 | B | moves left | same thing | toma |  |
-| 7 | A | moves left | same thing | blick |  |
+| 1 | A | follows caregiver | same thing | blick |  |
+| 2 | B | follows caregiver | same thing | toma |  |
+| 3 | C | follows caregiver | same thing | wug |  |
+| 4 | D | follows caregiver | same thing | mib |  |
+| 5 | E | follows caregiver | same thing | vash |  |
+| 6 | F | follows caregiver | same thing | sull |  |
+| 7 | G | follows caregiver | same thing | lorp |  |
 | 8 |  |  | whole scene | this |  |
 | 9 |  |  |  | is |  |
 | 10 |  |  |  | count |  |
@@ -369,15 +375,55 @@ Really there: A = blick, B = toma, C = wug, D = mib, E = vash, F = sull
 | 16 |  |  |  | after | question |
 | 17 |  |  |  | blick | question |
 | 18 |  |  |  | mib | **answer** |
-| 19 |  |  |  | blick | question |
-| 20 |  |  |  | is | question |
-| 21 |  |  |  | one | **answer** |
-| 22 |  |  |  | vash | question |
-| 23 |  |  |  | is | question |
-| 24 |  |  |  | five | **answer** |
-| 25 |  |  |  | mib | question |
+| 19 | E | (it is removed) |  |  |  |
+| 20 |  |  |  | mib | question |
+| 21 |  |  |  | is | question |
+| 22 |  |  |  | four | **answer** |
+| 23 |  |  |  | lorp | question |
+| 24 |  |  |  | is | question |
+| 25 |  |  |  | six | **answer** |
+| 26 |  |  |  | blick | question |
+| 27 |  |  |  | is | question |
+| 28 |  |  |  | one | **answer** |
+
+## Counting a row, view stated
+
+Only in conditions with counted rows.
+
+Really there: A = blick, B = mib, C = vash, D = toma, E = dax, F = sull, G = tolk, H = rudd, I = zav, J = gorp
+
+| Moment | Sees | Own movement | Caregiver attends to | Hears | |
+|---|---|---|---|---|---|
+| 1 | A | jumps | same thing | blick |  |
+| 2 | B | long step right | same thing | mib |  |
+| 3 | C | moves right | same thing | vash |  |
+| 4 | D | long step right | same thing | toma |  |
+| 5 | E | long step right | same thing | dax |  |
+| 6 | F | moves right | same thing | sull |  |
+| 7 | J | jumps | same thing | gorp |  |
+| 8 | I | moves left | same thing | zav |  |
+| 9 | H | moves left | same thing | rudd |  |
+| 10 | G | long step left | same thing | tolk |  |
+| 11 | F | moves left | same thing | sull |  |
+| 12 |  |  | whole scene | this |  |
+| 13 |  |  |  | is |  |
+| 14 |  |  |  | count |  |
+| 15 | J | follows caregiver | same thing | start |  |
+| 16 |  |  |  | dax | question |
+| 17 |  |  |  | is | question |
+| 18 |  |  |  | six | **answer** |
+| 19 |  |  |  | next | question |
+| 20 |  |  |  | sull | question |
+| 21 |  |  |  | dax | **answer** |
+| 22 |  |  |  | after | question |
+| 23 |  |  |  | gorp | question |
+| 24 |  |  |  | zav | **answer** |
+| 25 |  |  |  | gorp | question |
 | 26 |  |  |  | is | question |
-| 27 |  |  |  | four | **answer** |
+| 27 |  |  |  | one | **answer** |
+| 28 |  |  |  | before | question |
+| 29 |  |  |  | zav | question |
+| 30 |  |  |  | gorp | **answer** |
 
 ## Counting a row, view shown
 
@@ -387,69 +433,76 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp, G = tolk,
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | F | jumps | same thing | lorp |  |
-| 2 | G | moves right | same thing | tolk |  |
-| 3 | H | moves right | same thing | sull |  |
-| 4 | I | moves right | same thing | zav |  |
-| 5 | F | jumps | same thing | lorp |  |
-| 6 | E | moves left | same thing | mib |  |
-| 7 | D | moves left | same thing | keet |  |
-| 8 | C | moves left | same thing | toma |  |
-| 9 | B | moves left | same thing | dax |  |
-| 10 | A | moves left | same thing | pim |  |
+| 1 | H | jumps | same thing | sull |  |
+| 2 | G | moves left | same thing | tolk |  |
+| 3 | F | moves left | same thing | lorp |  |
+| 4 | E | long step left | same thing | mib |  |
+| 5 | D | moves left | same thing | keet |  |
+| 6 | C | moves left | same thing | toma |  |
+| 7 | B | long step left | same thing | dax |  |
+| 8 | A | moves left | same thing | pim |  |
+| 9 | I | jumps | 1 to the left | sull |  |
+| 10 | H | long step left | 1 to the right | zav |  |
 | 11 | A | follows caregiver | same thing | one |  |
 | 12 | B | moves right | same thing | two |  |
-| 13 |  |  |  | next | question |
-| 14 |  |  |  | pim | question |
-| 15 |  |  |  | dax | **answer** |
-| 16 |  |  |  | mib | question |
-| 17 |  |  |  | is | question |
-| 18 |  |  |  | five | **answer** |
-| 19 |  |  |  | eight | question |
-| 20 |  |  |  | after | question |
-| 21 |  |  |  | pim | question |
-| 22 |  |  |  | zav | **answer** |
-| 23 |  |  |  | previous | question |
-| 24 |  |  |  | sull | question |
-| 25 |  |  |  | tolk | **answer** |
-| 26 |  |  |  | previous | question |
-| 27 |  |  |  | zav | question |
-| 28 |  |  |  | sull | **answer** |
+| 13 |  |  |  | six | question |
+| 14 |  |  |  | before | question |
+| 15 |  |  |  | zav | question |
+| 16 |  |  |  | toma | **answer** |
+| 17 |  |  |  | two | question |
+| 18 |  |  |  | before | question |
+| 19 |  |  |  | sull | question |
+| 20 |  |  |  | lorp | **answer** |
+| 21 |  |  |  | tolk | question |
+| 22 |  |  |  | is | question |
+| 23 |  |  |  | seven | **answer** |
+| 24 |  |  |  | seven | question |
+| 25 |  |  |  | after | question |
+| 26 |  |  |  | pim | question |
+| 27 |  |  |  | sull | **answer** |
+| 28 |  |  |  | five | question |
+| 29 |  |  |  | before | question |
+| 30 |  |  |  | sull | question |
+| 31 |  |  |  | toma | **answer** |
 
 ## Counting a row, scrambled control
 
 Numbers after the first object are random. "Next" still follows the row.
 
-Really there: A = blick, B = toma, C = wug, D = mib, E = vash, F = sull
+Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp, G = tolk, H = sull, I = zav
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | E | jumps | same thing | vash |  |
-| 2 | F | moves right | same thing | sull |  |
-| 3 | E | jumps | same thing | vash |  |
-| 4 | D | moves left | same thing | mib |  |
-| 5 | C | moves left | same thing | wug |  |
-| 6 | B | moves left | same thing | toma |  |
-| 7 | A | moves left | same thing | blick |  |
-| 8 |  |  | whole scene | this |  |
-| 9 |  |  |  | is |  |
-| 10 |  |  |  | count |  |
-| 11 | A | follows caregiver | same thing | start |  |
-| 12 |  |  |  | blick | question |
-| 13 |  |  |  | is | question |
-| 14 |  |  |  | one | **answer** |
-| 15 |  |  |  | mib | question |
+| 1 | H | jumps | same thing | sull |  |
+| 2 | G | moves left | same thing | tolk |  |
+| 3 | F | moves left | same thing | lorp |  |
+| 4 | E | long step left | same thing | mib |  |
+| 5 | D | moves left | same thing | keet |  |
+| 6 | C | moves left | same thing | toma |  |
+| 7 | B | long step left | same thing | dax |  |
+| 8 | A | moves left | same thing | pim |  |
+| 9 | I | jumps | 1 to the left | sull |  |
+| 10 | H | long step left | 1 to the right | zav |  |
+| 11 |  |  | whole scene | this |  |
+| 12 |  |  |  | is |  |
+| 13 |  |  |  | count |  |
+| 14 | A | follows caregiver | same thing | start |  |
+| 15 |  |  |  | pim | question |
 | 16 |  |  |  | is | question |
-| 17 |  |  |  | six | **answer** |
-| 18 |  |  |  | blick | question |
+| 17 |  |  |  | one | **answer** |
+| 18 |  |  |  | dax | question |
 | 19 |  |  |  | is | question |
-| 20 |  |  |  | one | **answer** |
-| 21 |  |  |  | vash | question |
-| 22 |  |  |  | is | question |
-| 23 |  |  |  | five | **answer** |
-| 24 |  |  |  | wug | question |
-| 25 |  |  |  | is | question |
-| 26 |  |  |  | four | **answer** |
+| 20 |  |  |  | eight | **answer** |
+| 21 |  |  |  | before | question |
+| 22 |  |  |  | toma | question |
+| 23 |  |  |  | dax | **answer** |
+| 24 |  |  |  | one | question |
+| 25 |  |  |  | after | question |
+| 26 |  |  |  | zav | question |
+| 27 |  |  |  | tolk | **answer** |
+| 28 |  |  |  | previous | question |
+| 29 |  |  |  | keet | question |
+| 30 |  |  |  | toma | **answer** |
 
 # Test scenes
 
@@ -463,21 +516,20 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | E | jumps | same thing | mib |  |
-| 2 | D | moves left | same thing | keet |  |
-| 3 | C | moves left | same thing | toma |  |
-| 4 | B | moves left | same thing | dax |  |
-| 5 | A | moves left | same thing | pim |  |
-| 6 | F | jumps | same thing | lorp |  |
-| 7 | E | moves left | same thing | mib |  |
-| 8 | D | moves left | same thing | keet |  |
-| 9 |  |  | whole scene | this |  |
-| 10 |  |  |  | is |  |
-| 11 |  |  |  | count |  |
-| 12 | F | follows caregiver | same thing | start |  |
-| 13 |  |  |  | toma | question |
-| 14 |  |  |  | is | question |
-| 15 |  |  |  | four | **answer** |
+| 1 | C | jumps | 1 to the left | dax |  |
+| 2 | B | long step left | same thing | dax |  |
+| 3 | A | long step left | same thing | pim |  |
+| 4 | C | jumps | same thing | toma |  |
+| 5 | D | moves right | 1 to the right | mib |  |
+| 6 | E | long step right | 1 to the left | keet |  |
+| 7 | F | moves right | same thing | lorp |  |
+| 8 |  |  | whole scene | this |  |
+| 9 |  |  |  | is |  |
+| 10 |  |  |  | count |  |
+| 11 | F | follows caregiver | same thing | start |  |
+| 12 |  |  |  | keet | question |
+| 13 |  |  |  | is | question |
+| 14 |  |  |  | three | **answer** |
 
 ## Distance, view stated
 
@@ -489,22 +541,21 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | F | jumps | 1 to the left | mib |  |
-| 2 | E | moves left | 1 to the right | lorp |  |
-| 3 | A | jumps | 1 to the right | dax |  |
-| 4 | B | moves right | 1 to the left | pim |  |
+| 1 | E | jumps | same thing | mib |  |
+| 2 | F | moves right | same thing | lorp |  |
+| 3 | A | jumps | same thing | pim |  |
+| 4 | B | moves right | same thing | dax |  |
 | 5 | C | moves right | same thing | toma |  |
 | 6 | D | moves right | same thing | keet |  |
-| 7 | E | moves right | same thing | mib |  |
-| 8 | F | moves right | 1 to the left | mib |  |
-| 9 |  |  | whole scene | this |  |
-| 10 |  |  |  | is |  |
-| 11 |  |  |  | count |  |
-| 12 | F | follows caregiver | same thing | start |  |
-| 13 |  |  |  | two | question |
-| 14 |  |  |  | before | question |
-| 15 |  |  |  | keet | question |
-| 16 |  |  |  | lorp | **answer** |
+| 7 | E | moves right | 1 to the left | keet |  |
+| 8 |  |  | whole scene | this |  |
+| 9 |  |  |  | is |  |
+| 10 |  |  |  | count |  |
+| 11 | F | follows caregiver | same thing | start |  |
+| 12 |  |  |  | two | question |
+| 13 |  |  |  | before | question |
+| 14 |  |  |  | keet | question |
+| 15 |  |  |  | lorp | **answer** |
 
 **Counted from the other end.**
 
@@ -512,22 +563,21 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | F | jumps | 1 to the left | mib |  |
-| 2 | E | moves left | 1 to the right | lorp |  |
-| 3 | A | jumps | 1 to the right | dax |  |
-| 4 | B | moves right | 1 to the left | pim |  |
+| 1 | E | jumps | same thing | mib |  |
+| 2 | F | moves right | same thing | lorp |  |
+| 3 | A | jumps | same thing | pim |  |
+| 4 | B | moves right | same thing | dax |  |
 | 5 | C | moves right | same thing | toma |  |
 | 6 | D | moves right | same thing | keet |  |
-| 7 | E | moves right | same thing | mib |  |
-| 8 | F | moves right | 1 to the left | mib |  |
-| 9 |  |  | whole scene | this |  |
-| 10 |  |  |  | is |  |
-| 11 |  |  |  | count |  |
-| 12 | A | follows caregiver | same thing | start |  |
-| 13 |  |  |  | two | question |
-| 14 |  |  |  | before | question |
-| 15 |  |  |  | keet | question |
-| 16 |  |  |  | dax | **answer** |
+| 7 | E | moves right | 1 to the left | keet |  |
+| 8 |  |  | whole scene | this |  |
+| 9 |  |  |  | is |  |
+| 10 |  |  |  | count |  |
+| 11 | A | follows caregiver | same thing | start |  |
+| 12 |  |  |  | two | question |
+| 13 |  |  |  | before | question |
+| 14 |  |  |  | keet | question |
+| 15 |  |  |  | dax | **answer** |
 
 ## Reversal, view shown
 
@@ -539,18 +589,19 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | B | jumps | same thing | dax |  |
-| 2 | A | moves left | 1 to the right | dax |  |
-| 3 | F | jumps | same thing | lorp |  |
-| 4 | E | moves left | same thing | mib |  |
-| 5 | D | moves left | same thing | keet |  |
-| 6 | C | moves left | same thing | toma |  |
-| 7 | B | moves left | 1 to the left | pim |  |
-| 8 | F | follows caregiver | same thing | one |  |
-| 9 | E | moves left | same thing | two |  |
-| 10 |  |  |  | toma | question |
-| 11 |  |  |  | is | question |
-| 12 |  |  |  | four | **answer** |
+| 1 | D | jumps | same thing | keet |  |
+| 2 | C | moves left | same thing | toma |  |
+| 3 | B | moves left | same thing | dax |  |
+| 4 | A | long step left | same thing | pim |  |
+| 5 | C | jumps | same thing | toma |  |
+| 6 | D | moves right | 1 to the right | mib |  |
+| 7 | E | moves right | 1 to the right | lorp |  |
+| 8 | F | moves right | same thing | lorp |  |
+| 9 | F | follows caregiver | same thing | one |  |
+| 10 | E | moves left | same thing | two |  |
+| 11 |  |  |  | toma | question |
+| 12 |  |  |  | is | question |
+| 13 |  |  |  | four | **answer** |
 
 **Counted from the other end.**
 
@@ -558,18 +609,46 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | B | jumps | same thing | dax |  |
-| 2 | A | moves left | 1 to the right | dax |  |
-| 3 | F | jumps | same thing | lorp |  |
-| 4 | E | moves left | same thing | mib |  |
-| 5 | D | moves left | same thing | keet |  |
-| 6 | C | moves left | same thing | toma |  |
-| 7 | B | moves left | 1 to the left | pim |  |
-| 8 | A | follows caregiver | same thing | one |  |
-| 9 | B | moves right | same thing | two |  |
-| 10 |  |  |  | toma | question |
-| 11 |  |  |  | is | question |
-| 12 |  |  |  | three | **answer** |
+| 1 | D | jumps | same thing | keet |  |
+| 2 | C | moves left | same thing | toma |  |
+| 3 | B | moves left | same thing | dax |  |
+| 4 | A | long step left | same thing | pim |  |
+| 5 | C | jumps | same thing | toma |  |
+| 6 | D | moves right | 1 to the right | mib |  |
+| 7 | E | moves right | 1 to the right | lorp |  |
+| 8 | F | moves right | same thing | lorp |  |
+| 9 | A | follows caregiver | same thing | one |  |
+| 10 | B | long step right | same thing | two |  |
+| 11 |  |  |  | toma | question |
+| 12 |  |  |  | is | question |
+| 13 |  |  |  | three | **answer** |
+
+## Row spread or squeezed, view stated
+
+The spacing changes after the count is given. No number should change.
+
+Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
+
+| Moment | Sees | Own movement | Caregiver attends to | Hears | |
+|---|---|---|---|---|---|
+| 1 | C | jumps | 1 to the left | dax |  |
+| 2 | B | long step left | same thing | dax |  |
+| 3 | A | long step left | same thing | pim |  |
+| 4 | C | jumps | same thing | toma |  |
+| 5 | D | moves right | 1 to the right | mib |  |
+| 6 | E | long step right | 1 to the left | keet |  |
+| 7 | F | moves right | same thing | lorp |  |
+| 8 |  |  | whole scene | this |  |
+| 9 |  |  |  | is |  |
+| 10 |  |  |  | count |  |
+| 11 | F | follows caregiver | same thing | start |  |
+| 12 |  | (things are moved) | whole scene |  |  |
+| 13 | D | jumps | same thing | keet |  |
+| 14 | E | long step right | same thing | mib |  |
+| 15 | F | long step right | same thing | lorp |  |
+| 16 |  |  |  | toma | question |
+| 17 |  |  |  | is | question |
+| 18 |  |  |  | four | **answer** |
 
 ## Unasked change, view stated
 
@@ -579,19 +658,18 @@ Really there: A = pim, B = dax, C = toma, D = keet, E = mib, F = lorp
 
 | Moment | Sees | Own movement | Caregiver attends to | Hears | |
 |---|---|---|---|---|---|
-| 1 | E | jumps | same thing | mib |  |
-| 2 | D | moves left | same thing | keet |  |
-| 3 | C | moves left | same thing | toma |  |
-| 4 | B | moves left | same thing | dax |  |
-| 5 | A | moves left | same thing | pim |  |
-| 6 | F | jumps | same thing | lorp |  |
-| 7 | E | moves left | same thing | mib |  |
-| 8 | D | moves left | same thing | keet |  |
-| 9 |  |  | whole scene | this |  |
-| 10 |  |  |  | is |  |
-| 11 |  |  |  | count |  |
-| 12 | F | follows caregiver | same thing | start |  |
-| 13 | E | (it is removed) |  |  |  |
-| 14 |  |  |  | dax | question |
-| 15 |  |  |  | is | question |
-| 16 |  |  |  | four | **answer** |
+| 1 | C | jumps | 1 to the left | dax |  |
+| 2 | B | long step left | same thing | dax |  |
+| 3 | A | long step left | same thing | pim |  |
+| 4 | C | jumps | same thing | toma |  |
+| 5 | D | moves right | 1 to the right | mib |  |
+| 6 | E | long step right | 1 to the left | keet |  |
+| 7 | F | moves right | same thing | lorp |  |
+| 8 |  |  | whole scene | this |  |
+| 9 |  |  |  | is |  |
+| 10 |  |  |  | count |  |
+| 11 | F | follows caregiver | same thing | start |  |
+| 12 | E | (it is removed) |  |  |  |
+| 13 |  |  |  | pim | question |
+| 14 |  |  |  | is | question |
+| 15 |  |  |  | five | **answer** |

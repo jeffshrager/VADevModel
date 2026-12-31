@@ -1,0 +1,10 @@
+runs/pilot4/rows_r302_s36000.pt
+  what happens after the count      stays  one less  other   (percent)
+  nothing                              99         0      1
+  a silent moment                      98         1      1
+  a sound                              88        10      2
+  a stranger seen                      91         8      2
+  a stranger removed                   76        22      2
+  a row object seen again              86        13      2
+  row object after it removed          80        19      1
+  row object before it removed         78        21      1
