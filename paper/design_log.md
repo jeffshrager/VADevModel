@@ -216,3 +216,10 @@ Percent correct, 1,000 items each, final test, view stated / shown. Distance and
 **Correction to the pilot 4 entry above.** Treating "this is not count" as "this is count" was listed there as a limit of the learners. It is not evidence of one. Likewise, learners never met a question for which not giving a number was right, so expecting numbers for an uncounted second row is reported only as a description.
 
 All learners up to pilot 4 were trained with "not"; the main runs will be the first without it. The word's place in the vocabulary is kept, unused, so that saved learners still load. The traces and the paper's example scene were made again from the current code.
+
+**Inside the pilot 4 `rows` learners** (`row_inside.py`, `row_inside_controls.py`; exploratory, no retraining, 400-500 items per figure).
+
+- **301 (best) renumbers selectively but not cleanly.** On practised lengths, numbers drop by one for 76-77% of objects beyond the removed one, 26% of objects before it, and 1% when nothing is removed. Its errors before the gap are mostly close to it. 300 (worst): 15-17%, 10% and 1%. Every learner is perfect on both sides of the gap for loose objects.
+- **The removal is taken into account when the question comes.** With the moment of removal hidden from the question, all four give the old number 98-99% of the time (100% for loose objects). The architecture cannot revise earlier moments, so any updating has to happen at the removal or later. This does not tell which.
+- **Much the same attention heads serve loose objects and rows.** In each learner two or three heads are crucial to numbering both (301: 2.4, 3.1, 4.2). Some of them also matter for "next" (301: 2.4, 3.1), so part of this is knowledge of order in general, not of counting. It is what VA would predict, but weak evidence for it.
+- **A false lead.** Silencing head 4.2 of learner 300 during the question raised its "renumbering" from 15-17% to 56-60%. But it then also answered one too low 41% of the time when nothing had been removed (1% intact), and its ordinary numbering fell from 99% to 55%. That is damage, not a hidden ability.

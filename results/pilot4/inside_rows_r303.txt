@@ -1,0 +1,21 @@
+runs/pilot4/rows_r303_s36000.pt
+
+1. number drops by one / stays, percent
+  loose     asked about an object beyond  the removed one:  100 /   0   drops, by places apart: 1: 100  2: 100  3: 100  4: 100  5: 100
+  loose     asked about an object before  the removed one:    0 / 100   drops, by places apart: 1: 0  2: 0  3: 0  4: 0
+  row       asked about an object beyond  the removed one:   35 /  17   drops, by places apart: 1: 37  2: 36  3: 36  4: 47  5: 10  6: 22
+  row       asked about an object before  the removed one:   13 /  31   drops, by places apart: 1: 17  2: 11  3: 6  4: 15  5: 15
+  row of 7  asked about an object beyond  the removed one:   62 /  17   drops, by places apart: 1: 65  2: 58  3: 61  4: 54  5: 70
+  row of 7  asked about an object before  the removed one:   23 /  51   drops, by places apart: 1: 27  2: 17  3: 20  4: 21
+
+2. the same, with the removal hidden from the question: drops / stays
+  loose       0 / 100
+  row         1 /  98
+  row of 7   17 /  62
+
+3. percent right with each head silenced (layer.head); "removed" = right new number
+                    whole 1.1  1.2  1.3  1.4  2.1  2.2  2.3  2.4  3.1  3.2  3.3  3.4  4.1  4.2  4.3  4.4 
+  loose               100  100  100  100  100  100  100    0  100   54   27  100   44    8  100  100  100
+  loose, removed      100  100  100  100  100  100  100    1  100   75   15   99   82   14  100   97   94
+  row                  97   60   98   97   84   62   94   20   92   62   22   83   52   12   98   64   84
+  row, removed         35   24   33   34   34   26   33   14   30   25   14   29   26   16   31   25   32
