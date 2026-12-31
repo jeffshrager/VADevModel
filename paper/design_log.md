@@ -266,3 +266,9 @@ Means over the last few tests (45,000-49,750 steps), percent; mastery is 85 on e
 - **Spreading is not a direct obstacle for those three.** After the row is spread or squeezed they give the right neighbour 94-97% of the time.
 - **400 is stuck elsewhere**: it knows which two objects are the neighbours but not which is next, as with learner 202 in pilot 3. Learner 403 sat at the same 50% until about 35,000 steps and then got past it.
 - Pilot 4 learners mastered the same list in 21,250-49,000 steps, two of the four only just inside the limit. Pilot 5 changed several things at once (spacing, spreading, no "not"), with four learners each, so it cannot say what made this slower, or whether it was more than chance.
+
+| # | Change | Why | Prompted by |
+|---|---|---|---|
+| 31 | Learners 400-403 go on from step 50,000, to at most 80,000. The pass mark (85 on every skill, twice running) and the rule that at least three must pass are unchanged | The limit was a guess, and three of the four lacked one skill that was still improving. **Decided after seeing the results above**, so step limits for the main runs must be fixed beforehand | Results of the language stage |
+
+Continued learners meet new scenes, not a repeat of the first 50,000 steps. The learners as they stood at 50,000 are kept.

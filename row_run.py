@@ -1,6 +1,7 @@
 """Train one learner in one condition and test it at regular snapshots.
 
   python row_run.py language REPLICATE MOST_STEPS      the language stage, until its skills are learned
+  python row_run.py language REPLICATE MOST --more     go on with a learner that ran out of steps
   python row_run.py CONDITION REPLICATE STEPS          everything after, branching from that learner
 
 Conditions of one replicate share a language stage, so they start as the same learner. 'no-motor' and
@@ -9,7 +10,7 @@ Conditions of one replicate share a language stage, so they start as the same le
 A replicate has its own experience and its own starting network, both set by REPLICATE.
 Test items are fixed per replicate and shared by all conditions, so conditions are compared
 on identical items."""
-import argparse, json, os, platform, random, subprocess, time
+import argparse, json, os, platform, random, shutil, subprocess, time
 import torch, torch.nn as nn
 import row_world as w
 from row_model import RowLearner, loss_fn
@@ -139,13 +140,15 @@ def fresh(rep):
     return m, torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=0.01)
 
 
-def language(rep, most, cond='rows', level=MASTERY, fixed=False, n_test=300, every=250, log=print, gap=60):
+def language(rep, most, cond='rows', level=MASTERY, fixed=False, n_test=300, every=250, log=print, gap=60, start=None):
     """The language stage. Ends when every skill in LANGUAGE reaches `level` on two tests running, or
-    at `most` steps. With fixed=True it always runs `most` steps (for learners matched to another)."""
-    m, opt = fresh(rep); R = random.Random(f'{rep}-experience'); ping = Ping(f'language {rep}', gap)
+    at `most` steps. With fixed=True it always runs `most` steps (for learners matched to another).
+    start: a saved language stage and its tests so far, to go on from; new scenes, not a repeat of the old."""
+    m, opt = fresh(rep); s0 = start['lang'] if start else 0; R = random.Random(f'{rep}-experience' + (f'-from-{s0}' if start else '')); ping = Ping(f'language {rep}', gap)
     tests = {k: v for k, v in make_tests(rep, False, n_test, LANGUAGE + ('neighbour',)).items()}
     hist, good, t0 = [], 0, time.time()
-    for s in range(most + 1):
+    if start: m.load_state_dict(start['model']); opt.load_state_dict(start['opt']); hist = start['hist'][:-1]; t0 -= start['hist'][-1]['secs']
+    for s in range(s0, most + 1):
         if s % every == 0 or s == most:
             h = dict(step=s, secs=time.time() - t0, rate=rate(s, most, 0), **evaluate(m, tests, ping)); hist.append(h)
             log('language', cond, rep, s, f"{h['secs']:.0f}s", f"rate={h['rate']:.5f}", *(f'{k}={h[k]:.2f}' for k in tests), flush=True)
@@ -187,13 +190,17 @@ if __name__ == '__main__':
     a.add_argument('--cond', default='rows', choices=['rows', 'no-motor', 'no-joint'],
                    help='language only: these two conditions need their own language stage')
     a.add_argument('--match', action='store_true', help='language only: run as long as the ordinary learner of this replicate')
+    a.add_argument('--more', action='store_true', help='language only: go on from the saved learner, up to `steps` in all; the old files are kept')
     a.add_argument('--ping', type=float, default=60, help='seconds between keep-alive lines')
     a = a.parse_args(); code = version(); torch.set_num_threads(1); os.makedirs(a.out, exist_ok=True)
     stage = lambda c: f'{a.out}/language{"_" + c if c in OWN_LANGUAGE else ""}_r{a.rep}'
     load = lambda c: torch.load(stage(c) + '.pt')
     if a.what == 'language':
-        res, m, opt = language(a.rep, load('rows')['lang'] if a.match else a.steps, a.cond, a.level, a.match, a.n, gap=a.ping)
-        f = stage(a.cond)
+        f = stage(a.cond); start = None
+        if a.more:
+            start = dict(load(a.cond), hist=json.load(open(f + '.json'))['hist'])
+            for x in ('.pt', '.json'): shutil.copy2(f + x, f"{f}_at{start['lang']}{x}")
+        res, m, opt = language(a.rep, load('rows')['lang'] if a.match else a.steps, a.cond, a.level, a.match, a.n, gap=a.ping, start=start)
     else:
         mixed = a.what == 'mixed-language'
         res, m, opt = run(a.what, a.rep, a.steps, None if mixed else load(a.what), load('rows')['lang'] if mixed else None, a.n, final=a.final, gap=a.ping)
