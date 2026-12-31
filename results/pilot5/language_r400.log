@@ -1,0 +1,438 @@
+language rows 400 0 0s rate=0.00001 neighbour=0.01 neighbour-inside=0.01 neighbour-across=0.01 beside=0.02 naming=0.00 naming-delayed=0.00
+  ping 09:06:34 language 400 60s step 170 loss 2.457
+language rows 400 250 77s rate=0.00100 neighbour=0.10 neighbour-inside=0.14 neighbour-across=0.14 beside=0.20 naming=0.12 naming-delayed=0.14
+  ping 09:07:34 language 400 120s step 369 loss 1.990
+language rows 400 500 155s rate=0.00100 neighbour=0.15 neighbour-inside=0.11 neighbour-across=0.18 beside=0.25 naming=0.12 naming-delayed=0.14
+  ping 09:08:35 language 400 181s step 545 loss 2.033
+  ping 09:09:35 language 400 241s step 717 loss 2.055
+language rows 400 750 244s rate=0.00100 neighbour=0.17 neighbour-inside=0.13 neighbour-across=0.18 beside=0.28 naming=0.68 naming-delayed=0.16
+  ping 09:10:35 language 400 301s step 907 loss 1.855
+language rows 400 1000 326s rate=0.00100 neighbour=0.17 neighbour-inside=0.17 neighbour-across=0.19 beside=0.23 naming=0.82 naming-delayed=0.59
+  ping 09:11:35 language 400 361s step 1085 loss 1.890
+language rows 400 1250 406s rate=0.00100 neighbour=0.15 neighbour-inside=0.14 neighbour-across=0.16 beside=0.24 naming=0.83 naming-delayed=0.73
+  ping 09:12:35 language 400 421s step 1272 loss 1.801
+  ping 09:13:35 language 400 482s step 1467 loss 1.881
+language rows 400 1500 485s rate=0.00100 neighbour=0.21 neighbour-inside=0.16 neighbour-across=0.20 beside=0.29 naming=0.81 naming-delayed=0.78
+  ping 09:14:35 language 400 542s step 1675 loss 1.783
+language rows 400 1750 555s rate=0.00100 neighbour=0.17 neighbour-inside=0.16 neighbour-across=0.14 beside=0.27 naming=0.84 naming-delayed=0.84
+  ping 09:15:36 language 400 602s step 1894 loss 1.865
+language rows 400 2000 624s rate=0.00100 neighbour=0.20 neighbour-inside=0.13 neighbour-across=0.15 beside=0.30 naming=0.85 naming-delayed=0.81
+  ping 09:16:36 language 400 662s step 2109 loss 1.770
+language rows 400 2250 694s rate=0.00100 neighbour=0.20 neighbour-inside=0.16 neighbour-across=0.15 beside=0.31 naming=0.89 naming-delayed=0.84
+  ping 09:17:36 language 400 722s step 2320 loss 1.553
+language rows 400 2500 765s rate=0.00100 neighbour=0.22 neighbour-inside=0.17 neighbour-across=0.17 beside=0.28 naming=0.89 naming-delayed=0.89
+  ping 09:18:36 language 400 782s step 2532 loss 1.705
+  ping 09:19:36 language 400 843s step 2736 loss 1.832
+language rows 400 2750 840s rate=0.00100 neighbour=0.21 neighbour-inside=0.14 neighbour-across=0.15 beside=0.34 naming=0.87 naming-delayed=0.87
+  ping 09:20:36 language 400 903s step 2927 loss 1.919
+language rows 400 3000 918s rate=0.00100 neighbour=0.20 neighbour-inside=0.17 neighbour-across=0.19 beside=0.34 naming=0.87 naming-delayed=0.89
+  ping 09:21:37 language 400 963s step 3118 loss 1.903
+language rows 400 3250 996s rate=0.00100 neighbour=0.19 neighbour-inside=0.17 neighbour-across=0.20 beside=0.30 naming=0.88 naming-delayed=0.83
+  ping 09:22:37 language 400 1023s step 3309 loss 1.852
+language rows 400 3500 1074s rate=0.00100 neighbour=0.21 neighbour-inside=0.16 neighbour-across=0.19 beside=0.29 naming=0.88 naming-delayed=0.90
+  ping 09:23:37 language 400 1083s step 3501 loss 1.859
+  ping 09:24:37 language 400 1143s step 3714 loss 1.715
+language rows 400 3750 1147s rate=0.00100 neighbour=0.15 neighbour-inside=0.17 neighbour-across=0.17 beside=0.32 naming=0.89 naming-delayed=0.88
+  ping 09:25:37 language 400 1203s step 3917 loss 1.724
+language rows 400 4000 1221s rate=0.00100 neighbour=0.19 neighbour-inside=0.18 neighbour-across=0.18 beside=0.32 naming=0.89 naming-delayed=0.89
+  ping 09:26:37 language 400 1263s step 4122 loss 1.782
+language rows 400 4250 1292s rate=0.00100 neighbour=0.21 neighbour-inside=0.13 neighbour-across=0.14 beside=0.32 naming=0.88 naming-delayed=0.89
+  ping 09:27:37 language 400 1324s step 4337 loss 1.783
+language rows 400 4500 1360s rate=0.00100 neighbour=0.22 neighbour-inside=0.18 neighbour-across=0.17 beside=0.30 naming=0.89 naming-delayed=0.90
+  ping 09:28:37 language 400 1384s step 4556 loss 1.857
+language rows 400 4750 1429s rate=0.00100 neighbour=0.20 neighbour-inside=0.17 neighbour-across=0.18 beside=0.32 naming=0.88 naming-delayed=0.87
+  ping 09:29:37 language 400 1444s step 4774 loss 1.802
+  ping 09:30:38 language 400 1504s step 4999 loss 1.794
+language rows 400 5000 1497s rate=0.00100 neighbour=0.18 neighbour-inside=0.18 neighbour-across=0.16 beside=0.33 naming=0.90 naming-delayed=0.87
+  ping 09:31:38 language 400 1564s step 5222 loss 1.821
+language rows 400 5250 1564s rate=0.00100 neighbour=0.22 neighbour-inside=0.14 neighbour-across=0.17 beside=0.27 naming=0.88 naming-delayed=0.90
+  ping 09:32:38 language 400 1624s step 5443 loss 1.760
+language rows 400 5500 1633s rate=0.00100 neighbour=0.22 neighbour-inside=0.14 neighbour-across=0.18 beside=0.30 naming=0.89 naming-delayed=0.90
+  ping 09:33:38 language 400 1684s step 5656 loss 1.822
+language rows 400 5750 1704s rate=0.00100 neighbour=0.21 neighbour-inside=0.16 neighbour-across=0.15 beside=0.30 naming=0.90 naming-delayed=0.89
+  ping 09:34:38 language 400 1744s step 5861 loss 1.732
+language rows 400 6000 1774s rate=0.00100 neighbour=0.20 neighbour-inside=0.17 neighbour-across=0.19 beside=0.36 naming=0.90 naming-delayed=0.89
+  ping 09:35:38 language 400 1805s step 6082 loss 1.783
+language rows 400 6250 1844s rate=0.00100 neighbour=0.20 neighbour-inside=0.18 neighbour-across=0.12 beside=0.30 naming=0.89 naming-delayed=0.88
+  ping 09:36:39 language 400 1865s step 6294 loss 1.673
+  ping 09:37:39 language 400 1925s step 6497 loss 1.803
+language rows 400 6500 1919s rate=0.00100 neighbour=0.22 neighbour-inside=0.20 neighbour-across=0.16 beside=0.31 naming=0.89 naming-delayed=0.89
+  ping 09:38:39 language 400 1985s step 6705 loss 1.708
+language rows 400 6750 1991s rate=0.00100 neighbour=0.31 neighbour-inside=0.26 neighbour-across=0.12 beside=0.49 naming=0.84 naming-delayed=0.83
+  ping 09:39:39 language 400 2045s step 6901 loss 1.723
+language rows 400 7000 2067s rate=0.00100 neighbour=0.45 neighbour-inside=0.35 neighbour-across=0.09 beside=0.77 naming=0.88 naming-delayed=0.86
+  ping 09:40:39 language 400 2105s step 7109 loss 1.643
+language rows 400 7250 2136s rate=0.00100 neighbour=0.49 neighbour-inside=0.45 neighbour-across=0.06 beside=0.78 naming=0.88 naming-delayed=0.88
+  ping 09:41:39 language 400 2165s step 7328 loss 1.505
+language rows 400 7500 2205s rate=0.00100 neighbour=0.54 neighbour-inside=0.41 neighbour-across=0.08 beside=0.81 naming=0.88 naming-delayed=0.88
+  ping 09:42:39 language 400 2226s step 7545 loss 1.543
+language rows 400 7750 2275s rate=0.00100 neighbour=0.56 neighbour-inside=0.46 neighbour-across=0.05 beside=0.84 naming=0.91 naming-delayed=0.89
+  ping 09:43:39 language 400 2286s step 7758 loss 1.421
+  ping 09:44:40 language 400 2346s step 7977 loss 1.455
+language rows 400 8000 2345s rate=0.00100 neighbour=0.54 neighbour-inside=0.41 neighbour-across=0.05 beside=0.85 naming=0.90 naming-delayed=0.91
+  ping 09:45:40 language 400 2406s step 8179 loss 1.477
+language rows 400 8250 2420s rate=0.00100 neighbour=0.50 neighbour-inside=0.44 neighbour-across=0.04 beside=0.88 naming=0.89 naming-delayed=0.88
+  ping 09:46:40 language 400 2466s step 8375 loss 1.617
+language rows 400 8500 2494s rate=0.00100 neighbour=0.53 neighbour-inside=0.46 neighbour-across=0.05 beside=0.85 naming=0.91 naming-delayed=0.88
+  ping 09:47:40 language 400 2526s step 8583 loss 1.599
+language rows 400 8750 2565s rate=0.00100 neighbour=0.52 neighbour-inside=0.46 neighbour-across=0.05 beside=0.85 naming=0.89 naming-delayed=0.87
+  ping 09:48:40 language 400 2586s step 8795 loss 1.603
+language rows 400 9000 2637s rate=0.00100 neighbour=0.56 neighbour-inside=0.45 neighbour-across=0.05 beside=0.87 naming=0.89 naming-delayed=0.87
+  ping 09:49:40 language 400 2646s step 9005 loss 1.683
+  ping 09:50:40 language 400 2706s step 9221 loss 1.636
+language rows 400 9250 2708s rate=0.00100 neighbour=0.53 neighbour-inside=0.41 neighbour-across=0.05 beside=0.88 naming=0.91 naming-delayed=0.86
+  ping 09:51:40 language 400 2766s step 9429 loss 1.660
+language rows 400 9500 2779s rate=0.00100 neighbour=0.51 neighbour-inside=0.44 neighbour-across=0.06 beside=0.87 naming=0.91 naming-delayed=0.87
+  ping 09:52:40 language 400 2827s step 9639 loss 1.611
+language rows 400 9750 2850s rate=0.00100 neighbour=0.51 neighbour-inside=0.47 neighbour-across=0.06 beside=0.87 naming=0.90 naming-delayed=0.88
+  ping 09:53:41 language 400 2887s step 9851 loss 1.622
+language rows 400 10000 2924s rate=0.00100 neighbour=0.54 neighbour-inside=0.44 neighbour-across=0.04 beside=0.90 naming=0.90 naming-delayed=0.87
+  ping 09:54:41 language 400 2947s step 10052 loss 1.578
+language rows 400 10250 2995s rate=0.00100 neighbour=0.58 neighbour-inside=0.50 neighbour-across=0.04 beside=0.89 naming=0.93 naming-delayed=0.91
+  ping 09:55:41 language 400 3007s step 10262 loss 1.512
+  ping 09:56:41 language 400 3067s step 10415 loss 1.594
+language rows 400 10500 3086s rate=0.00100 neighbour=0.52 neighbour-inside=0.41 neighbour-across=0.06 beside=0.89 naming=0.91 naming-delayed=0.88
+  ping 09:57:41 language 400 3127s step 10599 loss 1.560
+language rows 400 10750 3165s rate=0.00100 neighbour=0.59 neighbour-inside=0.48 neighbour-across=0.05 beside=0.88 naming=0.92 naming-delayed=0.86
+  ping 09:58:41 language 400 3187s step 10795 loss 1.467
+  ping 09:59:41 language 400 3247s step 10998 loss 1.460
+language rows 400 11000 3241s rate=0.00100 neighbour=0.56 neighbour-inside=0.45 neighbour-across=0.04 beside=0.89 naming=0.92 naming-delayed=0.90
+  ping 10:00:41 language 400 3308s step 11199 loss 1.539
+language rows 400 11250 3315s rate=0.00100 neighbour=0.57 neighbour-inside=0.47 neighbour-across=0.05 beside=0.90 naming=0.92 naming-delayed=0.90
+  ping 10:01:41 language 400 3368s step 11398 loss 1.570
+language rows 400 11500 3392s rate=0.00100 neighbour=0.59 neighbour-inside=0.48 neighbour-across=0.06 beside=0.90 naming=0.92 naming-delayed=0.88
+  ping 10:02:42 language 400 3428s step 11585 loss 1.679
+  ping 10:03:42 language 400 3488s testing naming-delayed
+language rows 400 11750 3480s rate=0.00100 neighbour=0.54 neighbour-inside=0.42 neighbour-across=0.12 beside=0.92 naming=0.91 naming-delayed=0.90
+  ping 10:04:42 language 400 3548s step 11931 loss 1.565
+language rows 400 12000 3562s rate=0.00100 neighbour=0.54 neighbour-inside=0.45 neighbour-across=0.03 beside=0.92 naming=0.93 naming-delayed=0.91
+  ping 10:05:42 language 400 3608s step 12137 loss 1.552
+language rows 400 12250 3632s rate=0.00100 neighbour=0.55 neighbour-inside=0.43 neighbour-across=0.05 beside=0.91 naming=0.91 naming-delayed=0.88
+  ping 10:06:42 language 400 3668s step 12343 loss 1.517
+language rows 400 12500 3705s rate=0.00100 neighbour=0.54 neighbour-inside=0.43 neighbour-across=0.05 beside=0.91 naming=0.93 naming-delayed=0.91
+  ping 10:07:42 language 400 3728s step 12553 loss 1.633
+language rows 400 12750 3775s rate=0.00100 neighbour=0.54 neighbour-inside=0.48 neighbour-across=0.07 beside=0.89 naming=0.93 naming-delayed=0.90
+  ping 10:08:42 language 400 3788s step 12770 loss 1.473
+  ping 10:09:42 language 400 3848s step 12998 loss 1.698
+language rows 400 13000 3842s rate=0.00100 neighbour=0.55 neighbour-inside=0.41 neighbour-across=0.11 beside=0.87 naming=0.91 naming-delayed=0.88
+  ping 10:10:42 language 400 3908s step 13212 loss 1.640
+language rows 400 13250 3912s rate=0.00100 neighbour=0.56 neighbour-inside=0.53 neighbour-across=0.08 beside=0.91 naming=0.92 naming-delayed=0.91
+  ping 10:11:42 language 400 3968s step 13427 loss 1.537
+language rows 400 13500 3982s rate=0.00100 neighbour=0.54 neighbour-inside=0.45 neighbour-across=0.10 beside=0.92 naming=0.92 naming-delayed=0.90
+  ping 10:12:42 language 400 4029s step 13642 loss 1.551
+language rows 400 13750 4051s rate=0.00100 neighbour=0.55 neighbour-inside=0.47 neighbour-across=0.09 beside=0.93 naming=0.93 naming-delayed=0.92
+  ping 10:13:43 language 400 4089s step 13856 loss 1.575
+language rows 400 14000 4121s rate=0.00100 neighbour=0.54 neighbour-inside=0.46 neighbour-across=0.12 beside=0.91 naming=0.90 naming-delayed=0.91
+  ping 10:14:43 language 400 4149s step 14067 loss 1.553
+language rows 400 14250 4192s rate=0.00100 neighbour=0.55 neighbour-inside=0.45 neighbour-across=0.16 beside=0.90 naming=0.91 naming-delayed=0.89
+  ping 10:15:43 language 400 4209s step 14282 loss 1.556
+  ping 10:16:43 language 400 4269s step 14500 loss 1.493
+language rows 400 14500 4262s rate=0.00100 neighbour=0.57 neighbour-inside=0.45 neighbour-across=0.20 beside=0.92 naming=0.93 naming-delayed=0.90
+  ping 10:17:43 language 400 4329s step 14715 loss 1.552
+language rows 400 14750 4332s rate=0.00100 neighbour=0.57 neighbour-inside=0.51 neighbour-across=0.17 beside=0.91 naming=0.93 naming-delayed=0.91
+  ping 10:18:43 language 400 4390s step 14928 loss 1.547
+language rows 400 15000 4403s rate=0.00100 neighbour=0.59 neighbour-inside=0.51 neighbour-across=0.19 beside=0.94 naming=0.94 naming-delayed=0.93
+  ping 10:19:43 language 400 4450s step 15140 loss 1.576
+language rows 400 15250 4473s rate=0.00100 neighbour=0.56 neighbour-inside=0.43 neighbour-across=0.17 beside=0.93 naming=0.92 naming-delayed=0.90
+  ping 10:20:43 language 400 4510s step 15354 loss 1.585
+language rows 400 15500 4543s rate=0.00100 neighbour=0.52 neighbour-inside=0.44 neighbour-across=0.27 beside=0.92 naming=0.93 naming-delayed=0.92
+  ping 10:21:44 language 400 4570s step 15568 loss 1.482
+language rows 400 15750 4613s rate=0.00100 neighbour=0.54 neighbour-inside=0.43 neighbour-across=0.30 beside=0.93 naming=0.92 naming-delayed=0.92
+  ping 10:22:44 language 400 4630s step 15782 loss 1.492
+  ping 10:23:44 language 400 4690s step 16000 loss 1.535
+language rows 400 16000 4683s rate=0.00100 neighbour=0.56 neighbour-inside=0.41 neighbour-across=0.32 beside=0.94 naming=0.93 naming-delayed=0.92
+  ping 10:24:44 language 400 4750s step 16214 loss 1.547
+language rows 400 16250 4753s rate=0.00100 neighbour=0.60 neighbour-inside=0.49 neighbour-across=0.39 beside=0.94 naming=0.95 naming-delayed=0.93
+  ping 10:25:44 language 400 4810s step 16428 loss 1.427
+language rows 400 16500 4823s rate=0.00100 neighbour=0.57 neighbour-inside=0.46 neighbour-across=0.52 beside=0.93 naming=0.95 naming-delayed=0.94
+  ping 10:26:44 language 400 4870s step 16642 loss 1.598
+language rows 400 16750 4893s rate=0.00100 neighbour=0.58 neighbour-inside=0.49 neighbour-across=0.45 beside=0.95 naming=0.94 naming-delayed=0.93
+  ping 10:27:44 language 400 4931s step 16856 loss 1.566
+language rows 400 17000 4963s rate=0.00100 neighbour=0.54 neighbour-inside=0.47 neighbour-across=0.54 beside=0.93 naming=0.94 naming-delayed=0.92
+  ping 10:28:44 language 400 4991s step 17068 loss 1.579
+language rows 400 17250 5033s rate=0.00100 neighbour=0.54 neighbour-inside=0.52 neighbour-across=0.49 beside=0.94 naming=0.94 naming-delayed=0.96
+  ping 10:29:45 language 400 5051s step 17285 loss 1.497
+  ping 10:30:45 language 400 5111s testing beside
+language rows 400 17500 5103s rate=0.00100 neighbour=0.57 neighbour-inside=0.44 neighbour-across=0.54 beside=0.94 naming=0.94 naming-delayed=0.95
+  ping 10:31:45 language 400 5171s step 17718 loss 1.461
+language rows 400 17750 5173s rate=0.00100 neighbour=0.56 neighbour-inside=0.49 neighbour-across=0.56 beside=0.94 naming=0.95 naming-delayed=0.97
+  ping 10:32:45 language 400 5231s step 17932 loss 1.588
+language rows 400 18000 5243s rate=0.00100 neighbour=0.59 neighbour-inside=0.46 neighbour-across=0.59 beside=0.95 naming=0.96 naming-delayed=0.96
+  ping 10:33:45 language 400 5291s step 18146 loss 1.452
+language rows 400 18250 5313s rate=0.00100 neighbour=0.57 neighbour-inside=0.46 neighbour-across=0.56 beside=0.95 naming=0.96 naming-delayed=0.96
+  ping 10:34:45 language 400 5352s step 18360 loss 1.585
+language rows 400 18500 5383s rate=0.00100 neighbour=0.63 neighbour-inside=0.49 neighbour-across=0.48 beside=0.93 naming=0.96 naming-delayed=0.96
+  ping 10:35:46 language 400 5412s step 18574 loss 1.504
+language rows 400 18750 5453s rate=0.00100 neighbour=0.58 neighbour-inside=0.45 neighbour-across=0.58 beside=0.94 naming=0.98 naming-delayed=0.96
+  ping 10:36:46 language 400 5472s step 18786 loss 1.574
+  ping 10:37:46 language 400 5532s testing beside
+language rows 400 19000 5524s rate=0.00100 neighbour=0.57 neighbour-inside=0.49 neighbour-across=0.62 beside=0.95 naming=0.97 naming-delayed=0.97
+  ping 10:38:46 language 400 5592s step 19216 loss 1.489
+language rows 400 19250 5594s rate=0.00100 neighbour=0.56 neighbour-inside=0.46 neighbour-across=0.57 beside=0.96 naming=0.96 naming-delayed=0.95
+  ping 10:39:46 language 400 5652s step 19429 loss 1.483
+language rows 400 19500 5665s rate=0.00100 neighbour=0.60 neighbour-inside=0.47 neighbour-across=0.61 beside=0.95 naming=0.98 naming-delayed=0.98
+  ping 10:40:46 language 400 5712s step 19642 loss 1.573
+language rows 400 19750 5735s rate=0.00100 neighbour=0.61 neighbour-inside=0.46 neighbour-across=0.60 beside=0.95 naming=0.96 naming-delayed=0.97
+  ping 10:41:46 language 400 5772s step 19857 loss 1.515
+language rows 400 20000 5805s rate=0.00100 neighbour=0.65 neighbour-inside=0.44 neighbour-across=0.59 beside=0.97 naming=0.96 naming-delayed=0.97
+  ping 10:42:46 language 400 5833s step 20070 loss 1.637
+language rows 400 20250 5875s rate=0.00100 neighbour=0.62 neighbour-inside=0.56 neighbour-across=0.55 beside=0.97 naming=0.97 naming-delayed=0.98
+  ping 10:43:47 language 400 5893s step 20284 loss 1.457
+  ping 10:44:47 language 400 5953s testing naming
+language rows 400 20500 5945s rate=0.00100 neighbour=0.64 neighbour-inside=0.45 neighbour-across=0.61 beside=0.94 naming=0.98 naming-delayed=0.98
+  ping 10:45:47 language 400 6013s step 20718 loss 1.477
+language rows 400 20750 6015s rate=0.00100 neighbour=0.60 neighbour-inside=0.45 neighbour-across=0.65 beside=0.92 naming=0.97 naming-delayed=0.98
+  ping 10:46:47 language 400 6073s step 20930 loss 1.493
+language rows 400 21000 6085s rate=0.00100 neighbour=0.63 neighbour-inside=0.45 neighbour-across=0.63 beside=0.95 naming=0.96 naming-delayed=0.98
+  ping 10:47:47 language 400 6133s step 21145 loss 1.472
+language rows 400 21250 6155s rate=0.00100 neighbour=0.59 neighbour-inside=0.47 neighbour-across=0.60 beside=0.96 naming=0.98 naming-delayed=0.98
+  ping 10:48:47 language 400 6193s step 21359 loss 1.639
+language rows 400 21500 6225s rate=0.00100 neighbour=0.57 neighbour-inside=0.49 neighbour-across=0.68 beside=0.96 naming=0.98 naming-delayed=0.98
+  ping 10:49:47 language 400 6253s step 21573 loss 1.563
+language rows 400 21750 6295s rate=0.00100 neighbour=0.63 neighbour-inside=0.50 neighbour-across=0.65 beside=0.94 naming=0.97 naming-delayed=0.97
+  ping 10:50:47 language 400 6314s step 21787 loss 1.485
+language rows 400 22000 6366s rate=0.00100 neighbour=0.64 neighbour-inside=0.54 neighbour-across=0.70 beside=0.96 naming=0.97 naming-delayed=0.99
+  ping 10:51:48 language 400 6374s step 22001 loss 1.488
+  ping 10:52:48 language 400 6434s step 22220 loss 1.467
+language rows 400 22250 6436s rate=0.00100 neighbour=0.61 neighbour-inside=0.53 neighbour-across=0.69 beside=0.97 naming=0.98 naming-delayed=0.99
+  ping 10:53:48 language 400 6494s step 22433 loss 1.480
+language rows 400 22500 6506s rate=0.00100 neighbour=0.63 neighbour-inside=0.55 neighbour-across=0.68 beside=0.96 naming=0.97 naming-delayed=0.97
+  ping 10:54:48 language 400 6555s step 22648 loss 1.432
+language rows 400 22750 6576s rate=0.00100 neighbour=0.59 neighbour-inside=0.50 neighbour-across=0.68 beside=0.96 naming=0.98 naming-delayed=0.98
+  ping 10:55:49 language 400 6615s step 22861 loss 1.555
+language rows 400 23000 6646s rate=0.00100 neighbour=0.68 neighbour-inside=0.51 neighbour-across=0.73 beside=0.95 naming=0.96 naming-delayed=0.98
+  ping 10:56:49 language 400 6675s step 23075 loss 1.493
+language rows 400 23250 6716s rate=0.00100 neighbour=0.60 neighbour-inside=0.48 neighbour-across=0.59 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 10:57:49 language 400 6735s step 23286 loss 1.463
+  ping 10:58:49 language 400 6795s step 23492 loss 1.546
+language rows 400 23500 6791s rate=0.00100 neighbour=0.64 neighbour-inside=0.52 neighbour-across=0.65 beside=0.95 naming=0.97 naming-delayed=0.97
+  ping 10:59:49 language 400 6855s step 23705 loss 1.524
+language rows 400 23750 6861s rate=0.00100 neighbour=0.63 neighbour-inside=0.49 neighbour-across=0.66 beside=0.97 naming=0.98 naming-delayed=0.98
+  ping 11:00:49 language 400 6915s step 23916 loss 1.473
+language rows 400 24000 6931s rate=0.00100 neighbour=0.63 neighbour-inside=0.50 neighbour-across=0.70 beside=0.95 naming=0.97 naming-delayed=0.98
+  ping 11:01:49 language 400 6976s step 24131 loss 1.516
+language rows 400 24250 7001s rate=0.00100 neighbour=0.62 neighbour-inside=0.53 neighbour-across=0.67 beside=0.97 naming=0.98 naming-delayed=0.97
+  ping 11:02:50 language 400 7036s step 24345 loss 1.420
+language rows 400 24500 7071s rate=0.00100 neighbour=0.59 neighbour-inside=0.54 neighbour-across=0.68 beside=0.96 naming=0.98 naming-delayed=0.97
+  ping 11:03:50 language 400 7096s step 24559 loss 1.479
+language rows 400 24750 7142s rate=0.00100 neighbour=0.62 neighbour-inside=0.49 neighbour-across=0.59 beside=0.96 naming=0.98 naming-delayed=0.97
+  ping 11:04:50 language 400 7156s step 24771 loss 1.542
+  ping 11:05:50 language 400 7216s step 24990 loss 1.556
+language rows 400 25000 7212s rate=0.00100 neighbour=0.58 neighbour-inside=0.48 neighbour-across=0.68 beside=0.97 naming=0.96 naming-delayed=0.99
+  ping 11:06:50 language 400 7276s step 25203 loss 1.506
+language rows 400 25250 7283s rate=0.00100 neighbour=0.60 neighbour-inside=0.49 neighbour-across=0.72 beside=0.97 naming=0.98 naming-delayed=0.99
+  ping 11:07:51 language 400 7337s step 25414 loss 1.453
+language rows 400 25500 7354s rate=0.00100 neighbour=0.63 neighbour-inside=0.49 neighbour-across=0.65 beside=0.98 naming=0.97 naming-delayed=0.98
+  ping 11:08:51 language 400 7397s step 25625 loss 1.531
+language rows 400 25750 7424s rate=0.00100 neighbour=0.57 neighbour-inside=0.47 neighbour-across=0.77 beside=0.97 naming=0.97 naming-delayed=0.97
+  ping 11:09:51 language 400 7457s step 25838 loss 1.495
+language rows 400 26000 7495s rate=0.00100 neighbour=0.62 neighbour-inside=0.48 neighbour-across=0.68 beside=0.98 naming=0.97 naming-delayed=0.97
+  ping 11:10:51 language 400 7517s step 26052 loss 1.459
+language rows 400 26250 7563s rate=0.00100 neighbour=0.62 neighbour-inside=0.48 neighbour-across=0.74 beside=0.96 naming=0.98 naming-delayed=0.99
+  ping 11:11:51 language 400 7577s step 26273 loss 1.552
+  ping 11:12:51 language 400 7637s step 26495 loss 1.489
+language rows 400 26500 7632s rate=0.00100 neighbour=0.63 neighbour-inside=0.44 neighbour-across=0.71 beside=0.97 naming=0.98 naming-delayed=0.99
+  ping 11:13:51 language 400 7698s step 26707 loss 1.488
+language rows 400 26750 7703s rate=0.00100 neighbour=0.63 neighbour-inside=0.51 neighbour-across=0.73 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:14:52 language 400 7758s step 26917 loss 1.527
+language rows 400 27000 7774s rate=0.00100 neighbour=0.61 neighbour-inside=0.51 neighbour-across=0.78 beside=0.97 naming=0.97 naming-delayed=0.98
+  ping 11:15:52 language 400 7818s step 27131 loss 1.574
+language rows 400 27250 7843s rate=0.00100 neighbour=0.61 neighbour-inside=0.48 neighbour-across=0.70 beside=0.97 naming=0.97 naming-delayed=0.98
+  ping 11:16:52 language 400 7878s step 27345 loss 1.456
+language rows 400 27500 7914s rate=0.00100 neighbour=0.62 neighbour-inside=0.50 neighbour-across=0.73 beside=0.97 naming=0.99 naming-delayed=0.98
+  ping 11:17:52 language 400 7938s step 27557 loss 1.503
+language rows 400 27750 7984s rate=0.00100 neighbour=0.63 neighbour-inside=0.48 neighbour-across=0.69 beside=0.97 naming=0.99 naming-delayed=0.99
+  ping 11:18:52 language 400 7998s step 27771 loss 1.597
+  ping 11:19:52 language 400 8058s step 27991 loss 1.621
+language rows 400 28000 8054s rate=0.00100 neighbour=0.62 neighbour-inside=0.51 neighbour-across=0.74 beside=0.97 naming=0.97 naming-delayed=0.97
+  ping 11:20:52 language 400 8118s step 28204 loss 1.561
+language rows 400 28250 8124s rate=0.00100 neighbour=0.59 neighbour-inside=0.53 neighbour-across=0.67 beside=0.97 naming=0.98 naming-delayed=0.98
+  ping 11:21:52 language 400 8178s step 28417 loss 1.506
+language rows 400 28500 8194s rate=0.00100 neighbour=0.64 neighbour-inside=0.49 neighbour-across=0.69 beside=0.97 naming=0.97 naming-delayed=0.97
+  ping 11:22:53 language 400 8239s step 28631 loss 1.444
+language rows 400 28750 8264s rate=0.00100 neighbour=0.60 neighbour-inside=0.51 neighbour-across=0.60 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:23:53 language 400 8299s step 28845 loss 1.517
+language rows 400 29000 8334s rate=0.00100 neighbour=0.58 neighbour-inside=0.45 neighbour-across=0.71 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 11:24:53 language 400 8359s step 29059 loss 1.518
+language rows 400 29250 8404s rate=0.00100 neighbour=0.60 neighbour-inside=0.45 neighbour-across=0.69 beside=0.97 naming=0.98 naming-delayed=0.98
+  ping 11:25:53 language 400 8419s step 29274 loss 1.458
+  ping 11:26:53 language 400 8480s step 29493 loss 1.546
+language rows 400 29500 8474s rate=0.00100 neighbour=0.59 neighbour-inside=0.50 neighbour-across=0.71 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 11:27:53 language 400 8540s step 29705 loss 1.485
+language rows 400 29750 8545s rate=0.00100 neighbour=0.62 neighbour-inside=0.50 neighbour-across=0.65 beside=0.97 naming=0.98 naming-delayed=0.98
+  ping 11:28:54 language 400 8600s step 29919 loss 1.532
+language rows 400 30000 8615s rate=0.00100 neighbour=0.61 neighbour-inside=0.47 neighbour-across=0.71 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 11:29:54 language 400 8660s step 30133 loss 1.550
+language rows 400 30250 8686s rate=0.00100 neighbour=0.65 neighbour-inside=0.49 neighbour-across=0.67 beside=0.97 naming=0.99 naming-delayed=0.99
+  ping 11:30:54 language 400 8720s step 30343 loss 1.494
+language rows 400 30500 8756s rate=0.00100 neighbour=0.62 neighbour-inside=0.52 neighbour-across=0.70 beside=0.98 naming=0.99 naming-delayed=0.98
+  ping 11:31:54 language 400 8780s step 30554 loss 1.569
+language rows 400 30750 8828s rate=0.00100 neighbour=0.60 neighbour-inside=0.50 neighbour-across=0.74 beside=0.97 naming=0.98 naming-delayed=0.97
+  ping 11:32:54 language 400 8840s step 30763 loss 1.462
+  ping 11:33:54 language 400 8900s step 30978 loss 1.491
+language rows 400 31000 8899s rate=0.00100 neighbour=0.60 neighbour-inside=0.48 neighbour-across=0.76 beside=0.98 naming=0.99 naming-delayed=0.98
+  ping 11:34:54 language 400 8960s step 31188 loss 1.603
+language rows 400 31250 8971s rate=0.00100 neighbour=0.59 neighbour-inside=0.48 neighbour-across=0.65 beside=0.97 naming=0.98 naming-delayed=0.99
+  ping 11:35:54 language 400 9020s step 31398 loss 1.429
+language rows 400 31500 9042s rate=0.00100 neighbour=0.64 neighbour-inside=0.47 neighbour-across=0.81 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:36:54 language 400 9080s step 31606 loss 1.538
+language rows 400 31750 9114s rate=0.00100 neighbour=0.61 neighbour-inside=0.52 neighbour-across=0.74 beside=0.96 naming=0.99 naming-delayed=0.99
+  ping 11:37:54 language 400 9140s step 31813 loss 1.446
+language rows 400 32000 9186s rate=0.00100 neighbour=0.62 neighbour-inside=0.44 neighbour-across=0.77 beside=0.98 naming=0.98 naming-delayed=0.99
+  ping 11:38:54 language 400 9200s step 32021 loss 1.482
+  ping 11:39:55 language 400 9261s step 32236 loss 1.457
+language rows 400 32250 9258s rate=0.00100 neighbour=0.60 neighbour-inside=0.43 neighbour-across=0.68 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:40:55 language 400 9321s step 32445 loss 1.508
+language rows 400 32500 9329s rate=0.00100 neighbour=0.64 neighbour-inside=0.51 neighbour-across=0.66 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:41:55 language 400 9381s step 32652 loss 1.531
+language rows 400 32750 9402s rate=0.00100 neighbour=0.58 neighbour-inside=0.52 neighbour-across=0.76 beside=0.99 naming=0.98 naming-delayed=1.00
+  ping 11:42:55 language 400 9441s step 32860 loss 1.480
+language rows 400 33000 9473s rate=0.00100 neighbour=0.60 neighbour-inside=0.48 neighbour-across=0.75 beside=0.97 naming=0.97 naming-delayed=0.98
+  ping 11:43:55 language 400 9501s step 33072 loss 1.560
+language rows 400 33250 9543s rate=0.00100 neighbour=0.58 neighbour-inside=0.51 neighbour-across=0.71 beside=0.98 naming=0.98 naming-delayed=0.99
+  ping 11:44:55 language 400 9561s step 33287 loss 1.617
+language rows 400 33500 9612s rate=0.00100 neighbour=0.63 neighbour-inside=0.51 neighbour-across=0.71 beside=0.98 naming=0.97 naming-delayed=0.97
+  ping 11:45:55 language 400 9621s step 33503 loss 1.498
+  ping 11:46:55 language 400 9682s step 33724 loss 1.458
+language rows 400 33750 9682s rate=0.00100 neighbour=0.63 neighbour-inside=0.50 neighbour-across=0.76 beside=0.97 naming=0.97 naming-delayed=0.98
+  ping 11:47:55 language 400 9742s step 33937 loss 1.559
+language rows 400 34000 9752s rate=0.00100 neighbour=0.63 neighbour-inside=0.54 neighbour-across=0.79 beside=0.97 naming=0.97 naming-delayed=0.97
+  ping 11:48:56 language 400 9802s step 34148 loss 1.422
+language rows 400 34250 9823s rate=0.00100 neighbour=0.63 neighbour-inside=0.46 neighbour-across=0.68 beside=0.97 naming=0.98 naming-delayed=0.97
+  ping 11:49:56 language 400 9862s step 34364 loss 1.502
+language rows 400 34500 9892s rate=0.00100 neighbour=0.66 neighbour-inside=0.55 neighbour-across=0.75 beside=0.98 naming=0.97 naming-delayed=0.99
+  ping 11:50:56 language 400 9922s step 34579 loss 1.516
+language rows 400 34750 9962s rate=0.00100 neighbour=0.59 neighbour-inside=0.47 neighbour-across=0.68 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 11:51:56 language 400 9982s step 34794 loss 1.538
+language rows 400 35000 10032s rate=0.00100 neighbour=0.64 neighbour-inside=0.53 neighbour-across=0.73 beside=0.97 naming=0.98 naming-delayed=0.98
+  ping 11:52:56 language 400 10042s step 35008 loss 1.500
+  ping 11:53:56 language 400 10102s step 35226 loss 1.424
+language rows 400 35250 10102s rate=0.00100 neighbour=0.62 neighbour-inside=0.53 neighbour-across=0.79 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 11:54:56 language 400 10163s step 35441 loss 1.395
+language rows 400 35500 10172s rate=0.00100 neighbour=0.63 neighbour-inside=0.51 neighbour-across=0.72 beside=0.97 naming=0.99 naming-delayed=0.99
+  ping 11:55:57 language 400 10223s step 35656 loss 1.579
+language rows 400 35750 10242s rate=0.00100 neighbour=0.66 neighbour-inside=0.48 neighbour-across=0.71 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 11:56:57 language 400 10283s step 35868 loss 1.619
+language rows 400 36000 10313s rate=0.00100 neighbour=0.67 neighbour-inside=0.45 neighbour-across=0.78 beside=0.98 naming=0.98 naming-delayed=0.97
+  ping 11:57:57 language 400 10343s step 36080 loss 1.539
+language rows 400 36250 10383s rate=0.00100 neighbour=0.64 neighbour-inside=0.50 neighbour-across=0.76 beside=0.99 naming=0.99 naming-delayed=0.98
+  ping 11:58:57 language 400 10403s step 36293 loss 1.533
+language rows 400 36500 10453s rate=0.00100 neighbour=0.67 neighbour-inside=0.49 neighbour-across=0.74 beside=0.98 naming=0.98 naming-delayed=0.97
+  ping 11:59:57 language 400 10463s step 36506 loss 1.524
+  ping 12:00:57 language 400 10524s step 36721 loss 1.541
+language rows 400 36750 10525s rate=0.00100 neighbour=0.65 neighbour-inside=0.52 neighbour-across=0.81 beside=0.98 naming=1.00 naming-delayed=0.98
+  ping 12:01:57 language 400 10584s step 36933 loss 1.470
+language rows 400 37000 10595s rate=0.00100 neighbour=0.66 neighbour-inside=0.47 neighbour-across=0.80 beside=0.99 naming=0.98 naming-delayed=0.98
+  ping 12:02:58 language 400 10644s step 37146 loss 1.502
+language rows 400 37250 10666s rate=0.00100 neighbour=0.59 neighbour-inside=0.52 neighbour-across=0.78 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 12:03:58 language 400 10704s step 37359 loss 1.470
+language rows 400 37500 10736s rate=0.00100 neighbour=0.61 neighbour-inside=0.53 neighbour-across=0.75 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:04:58 language 400 10764s step 37571 loss 1.525
+language rows 400 37750 10807s rate=0.00100 neighbour=0.67 neighbour-inside=0.50 neighbour-across=0.83 beside=0.97 naming=0.98 naming-delayed=0.99
+  ping 12:05:58 language 400 10824s step 37784 loss 1.491
+  ping 12:06:58 language 400 10884s testing beside
+language rows 400 38000 10877s rate=0.00100 neighbour=0.63 neighbour-inside=0.55 neighbour-across=0.79 beside=0.98 naming=0.98 naming-delayed=1.00
+  ping 12:07:59 language 400 10945s step 38215 loss 1.406
+language rows 400 38250 10948s rate=0.00100 neighbour=0.64 neighbour-inside=0.50 neighbour-across=0.75 beside=0.98 naming=0.99 naming-delayed=1.00
+  ping 12:08:59 language 400 11005s step 38427 loss 1.433
+language rows 400 38500 11018s rate=0.00100 neighbour=0.59 neighbour-inside=0.51 neighbour-across=0.77 beside=0.99 naming=0.97 naming-delayed=0.99
+  ping 12:09:59 language 400 11065s step 38640 loss 1.533
+language rows 400 38750 11088s rate=0.00100 neighbour=0.64 neighbour-inside=0.49 neighbour-across=0.86 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 12:10:59 language 400 11125s step 38854 loss 1.498
+language rows 400 39000 11158s rate=0.00100 neighbour=0.66 neighbour-inside=0.50 neighbour-across=0.78 beside=0.98 naming=0.98 naming-delayed=0.99
+  ping 12:11:59 language 400 11185s step 39069 loss 1.522
+language rows 400 39250 11228s rate=0.00100 neighbour=0.60 neighbour-inside=0.54 neighbour-across=0.62 beside=0.98 naming=0.99 naming-delayed=0.98
+  ping 12:12:59 language 400 11245s step 39283 loss 1.494
+  ping 12:13:59 language 400 11305s testing neighbour-across
+language rows 400 39500 11298s rate=0.00100 neighbour=0.64 neighbour-inside=0.50 neighbour-across=0.80 beside=0.98 naming=0.98 naming-delayed=0.99
+  ping 12:14:59 language 400 11365s step 39713 loss 1.541
+language rows 400 39750 11369s rate=0.00100 neighbour=0.58 neighbour-inside=0.47 neighbour-across=0.72 beside=0.98 naming=0.98 naming-delayed=0.99
+  ping 12:15:59 language 400 11426s step 39925 loss 1.469
+language rows 400 40000 11439s rate=0.00100 neighbour=0.62 neighbour-inside=0.45 neighbour-across=0.80 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:16:59 language 400 11486s step 40139 loss 1.457
+language rows 400 40250 11509s rate=0.00100 neighbour=0.63 neighbour-inside=0.45 neighbour-across=0.75 beside=0.99 naming=0.99 naming-delayed=1.00
+  ping 12:18:00 language 400 11546s step 40353 loss 1.527
+language rows 400 40500 11579s rate=0.00100 neighbour=0.62 neighbour-inside=0.51 neighbour-across=0.79 beside=0.99 naming=0.98 naming-delayed=0.99
+  ping 12:19:00 language 400 11606s step 40567 loss 1.515
+language rows 400 40750 11649s rate=0.00100 neighbour=0.62 neighbour-inside=0.49 neighbour-across=0.79 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 12:20:00 language 400 11666s step 40781 loss 1.508
+  ping 12:21:00 language 400 11726s testing neighbour-inside
+language rows 400 41000 11719s rate=0.00100 neighbour=0.61 neighbour-inside=0.46 neighbour-across=0.72 beside=0.99 naming=0.98 naming-delayed=0.99
+  ping 12:22:00 language 400 11786s step 41215 loss 1.540
+language rows 400 41250 11789s rate=0.00100 neighbour=0.63 neighbour-inside=0.48 neighbour-across=0.74 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:23:00 language 400 11847s step 41429 loss 1.479
+language rows 400 41500 11859s rate=0.00100 neighbour=0.61 neighbour-inside=0.52 neighbour-across=0.77 beside=0.98 naming=0.99 naming-delayed=1.00
+  ping 12:24:01 language 400 11907s step 41642 loss 1.576
+language rows 400 41750 11929s rate=0.00100 neighbour=0.59 neighbour-inside=0.52 neighbour-across=0.77 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:25:01 language 400 11967s step 41857 loss 1.486
+language rows 400 42000 11999s rate=0.00100 neighbour=0.63 neighbour-inside=0.49 neighbour-across=0.77 beside=0.99 naming=0.98 naming-delayed=0.99
+  ping 12:26:01 language 400 12027s step 42071 loss 1.507
+language rows 400 42250 12069s rate=0.00100 neighbour=0.58 neighbour-inside=0.53 neighbour-across=0.80 beside=0.97 naming=0.99 naming-delayed=0.98
+  ping 12:27:01 language 400 12087s step 42284 loss 1.448
+  ping 12:28:01 language 400 12147s testing naming
+language rows 400 42500 12139s rate=0.00100 neighbour=0.64 neighbour-inside=0.49 neighbour-across=0.66 beside=0.99 naming=0.99 naming-delayed=0.98
+  ping 12:29:01 language 400 12208s step 42717 loss 1.451
+language rows 400 42750 12210s rate=0.00100 neighbour=0.66 neighbour-inside=0.48 neighbour-across=0.78 beside=0.99 naming=0.98 naming-delayed=0.99
+  ping 12:30:02 language 400 12268s step 42930 loss 1.577
+language rows 400 43000 12281s rate=0.00100 neighbour=0.66 neighbour-inside=0.47 neighbour-across=0.77 beside=0.99 naming=0.99 naming-delayed=0.97
+  ping 12:31:02 language 400 12328s step 43142 loss 1.536
+language rows 400 43250 12351s rate=0.00100 neighbour=0.64 neighbour-inside=0.50 neighbour-across=0.81 beside=1.00 naming=0.99 naming-delayed=0.98
+  ping 12:32:02 language 400 12388s step 43355 loss 1.477
+language rows 400 43500 12421s rate=0.00100 neighbour=0.62 neighbour-inside=0.50 neighbour-across=0.82 beside=0.99 naming=0.99 naming-delayed=0.98
+  ping 12:33:02 language 400 12448s step 43567 loss 1.464
+language rows 400 43750 12492s rate=0.00100 neighbour=0.62 neighbour-inside=0.50 neighbour-across=0.79 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:34:02 language 400 12508s step 43779 loss 1.502
+  ping 12:35:02 language 400 12568s step 43995 loss 1.526
+language rows 400 44000 12563s rate=0.00100 neighbour=0.62 neighbour-inside=0.52 neighbour-across=0.74 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:36:02 language 400 12628s step 44207 loss 1.468
+language rows 400 44250 12634s rate=0.00100 neighbour=0.61 neighbour-inside=0.47 neighbour-across=0.80 beside=0.99 naming=0.99 naming-delayed=0.98
+  ping 12:37:02 language 400 12689s step 44418 loss 1.466
+language rows 400 44500 12705s rate=0.00100 neighbour=0.63 neighbour-inside=0.49 neighbour-across=0.74 beside=0.98 naming=0.99 naming-delayed=0.98
+  ping 12:38:03 language 400 12749s step 44628 loss 1.521
+language rows 400 44750 12776s rate=0.00100 neighbour=0.61 neighbour-inside=0.51 neighbour-across=0.80 beside=1.00 naming=1.00 naming-delayed=0.98
+  ping 12:39:03 language 400 12809s step 44840 loss 1.432
+language rows 400 45000 12846s rate=0.00100 neighbour=0.61 neighbour-inside=0.46 neighbour-across=0.71 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:40:03 language 400 12869s step 45052 loss 1.436
+language rows 400 45250 12917s rate=0.00100 neighbour=0.66 neighbour-inside=0.50 neighbour-across=0.79 beside=0.99 naming=0.98 naming-delayed=0.99
+  ping 12:41:03 language 400 12929s step 45264 loss 1.408
+  ping 12:42:03 language 400 12989s step 45481 loss 1.411
+language rows 400 45500 12988s rate=0.00100 neighbour=0.63 neighbour-inside=0.53 neighbour-across=0.74 beside=1.00 naming=1.00 naming-delayed=0.98
+  ping 12:43:03 language 400 13050s step 45693 loss 1.490
+language rows 400 45750 13058s rate=0.00100 neighbour=0.65 neighbour-inside=0.51 neighbour-across=0.78 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:44:03 language 400 13110s step 45906 loss 1.444
+language rows 400 46000 13129s rate=0.00100 neighbour=0.64 neighbour-inside=0.52 neighbour-across=0.77 beside=0.99 naming=0.99 naming-delayed=1.00
+  ping 12:45:03 language 400 13170s step 46118 loss 1.482
+language rows 400 46250 13199s rate=0.00100 neighbour=0.64 neighbour-inside=0.46 neighbour-across=0.78 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:46:04 language 400 13230s step 46331 loss 1.429
+language rows 400 46500 13269s rate=0.00100 neighbour=0.64 neighbour-inside=0.48 neighbour-across=0.78 beside=0.99 naming=0.99 naming-delayed=1.00
+  ping 12:47:04 language 400 13290s step 46544 loss 1.520
+language rows 400 46750 13340s rate=0.00100 neighbour=0.66 neighbour-inside=0.50 neighbour-across=0.81 beside=0.98 naming=0.98 naming-delayed=0.98
+  ping 12:48:04 language 400 13350s step 46757 loss 1.441
+  ping 12:49:04 language 400 13410s step 46975 loss 1.532
+language rows 400 47000 13410s rate=0.00100 neighbour=0.63 neighbour-inside=0.48 neighbour-across=0.80 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:50:04 language 400 13470s step 47188 loss 1.401
+language rows 400 47250 13480s rate=0.00100 neighbour=0.61 neighbour-inside=0.52 neighbour-across=0.80 beside=1.00 naming=0.99 naming-delayed=0.99
+  ping 12:51:04 language 400 13530s step 47401 loss 1.424
+language rows 400 47500 13550s rate=0.00100 neighbour=0.61 neighbour-inside=0.55 neighbour-across=0.78 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:52:04 language 400 13590s step 47614 loss 1.543
+language rows 400 47750 13621s rate=0.00100 neighbour=0.60 neighbour-inside=0.46 neighbour-across=0.82 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:53:04 language 400 13651s step 47826 loss 1.590
+language rows 400 48000 13692s rate=0.00100 neighbour=0.65 neighbour-inside=0.44 neighbour-across=0.79 beside=0.98 naming=0.99 naming-delayed=0.99
+  ping 12:54:04 language 400 13711s step 48038 loss 1.480
+language rows 400 48250 13762s rate=0.00100 neighbour=0.62 neighbour-inside=0.52 neighbour-across=0.80 beside=0.99 naming=0.99 naming-delayed=1.00
+  ping 12:55:05 language 400 13771s step 48251 loss 1.463
+  ping 12:56:05 language 400 13831s step 48470 loss 1.450
+language rows 400 48500 13832s rate=0.00100 neighbour=0.62 neighbour-inside=0.51 neighbour-across=0.86 beside=0.99 naming=0.99 naming-delayed=1.00
+  ping 12:57:05 language 400 13891s step 48683 loss 1.563
+language rows 400 48750 13903s rate=0.00100 neighbour=0.61 neighbour-inside=0.47 neighbour-across=0.80 beside=0.98 naming=0.98 naming-delayed=1.00
+  ping 12:58:05 language 400 13951s step 48896 loss 1.373
+language rows 400 49000 13973s rate=0.00100 neighbour=0.61 neighbour-inside=0.55 neighbour-across=0.81 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 12:59:05 language 400 14011s step 49109 loss 1.495
+language rows 400 49250 14043s rate=0.00100 neighbour=0.63 neighbour-inside=0.52 neighbour-across=0.85 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 13:00:05 language 400 14072s step 49320 loss 1.478
+language rows 400 49500 14114s rate=0.00100 neighbour=0.66 neighbour-inside=0.49 neighbour-across=0.80 beside=1.00 naming=0.99 naming-delayed=1.00
+  ping 13:01:06 language 400 14132s step 49532 loss 1.449
+  ping 13:02:06 language 400 14192s step 49749 loss 1.534
+language rows 400 49750 14185s rate=0.00100 neighbour=0.65 neighbour-inside=0.49 neighbour-across=0.84 beside=0.99 naming=0.99 naming-delayed=0.99
+  ping 13:03:06 language 400 14252s step 49962 loss 1.515
+language rows 400 50000 14256s rate=0.00100 neighbour=0.61 neighbour-inside=0.44 neighbour-across=0.83 beside=0.99 naming=1.00 naming-delayed=0.99

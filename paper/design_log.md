@@ -248,3 +248,21 @@ So 301, singled out above as closest to VA, was mostly lowering numbers whenever
 Learners saved before this change need the code of commit 19bc5f5 or earlier.
 
 **Pilot 5, set down beforehand.** Learners 400-403, no negatives. Language first, at most 50,000 steps; counting (`rows`, `rows-still`, 36,000 steps) starts only if at least three of the four reach mastery. In a `rows` learner, renumbering counts as real only if numbers are lowered clearly more often after a removal of an earlier object than after any of the three irrelevant changes.
+
+### 2026-12-31, 1 pm: pilot 5 stopped after the language stage
+
+None of learners 400-403 reached mastery within 50,000 steps (about 4 hours), so by the rule set beforehand no counting was trained. Nothing crashed. **Pilot 5 therefore says nothing yet about VA.** Naming and "next to" are at 96-100% in all four.
+
+Means over the last few tests (45,000-49,750 steps), percent; mastery is 85 on every skill, twice running:
+
+| Learner | "Next" inside a row | "Next" across a gap left by a removal, not seen crossed |
+|---|---|---|
+| 400 | 50 | 80 |
+| 401 | 93 | 78 |
+| 402 | 93 | 70 |
+| 403 | 91 | 80 |
+
+- **401, 402 and 403 lack one skill only**, and it was still rising slowly. When the gap has been seen crossed, they are right 94-96% of the time (900 items). When it has not, 71-84%, and the errors are mostly the neighbour on the wrong side, the removed object, or the object one too far.
+- **Spreading is not a direct obstacle for those three.** After the row is spread or squeezed they give the right neighbour 94-97% of the time.
+- **400 is stuck elsewhere**: it knows which two objects are the neighbours but not which is next, as with learner 202 in pilot 3. Learner 403 sat at the same 50% until about 35,000 steps and then got past it.
+- Pilot 4 learners mastered the same list in 21,250-49,000 steps, two of the four only just inside the limit. Pilot 5 changed several things at once (spacing, spreading, no "not"), with four learners each, so it cannot say what made this slower, or whether it was more than chance.
