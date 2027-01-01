@@ -301,3 +301,28 @@ Before any counting, 403 ignores the number in "three after dax" and answers wit
 - **What makes VA more than that (Jeff):** queen already exists. What VA yields is not a point already in the conceptual space. It is new and exists only dynamically.
 - **The more interesting question (Jeff):** such models can be reified, but how does a model become a *view*, something other things can be seen through?
 - **Ideas to test later.** (1) Take the average difference in internal state between rows with and without a view, add it to an unannounced row, and see whether numbers *and* renumbering follow. `rows-still` should give numbers only. (2) Look early, in the first few uses of a view, since with practice the result may simply be stored. (3) Same amount of practice on varied or on repeated cases: varied should give a view, repeated a stored fact. (4) Once rows have been counted, does row-as-count carry something spatial to things that have no space, such as sounds? Compare learners that never counted a row.
+
+### 2026-12-31, 5 pm: coherence (Jeff's strong claim), first look with pilot 4 learners
+
+**The claim.** VA never creates an incoherent new model. The model can be wrong, but not incoherent, because the views are themselves coherent (Shrager 1987 says so of IE, given properly written views). Jeff's example of incoherence: counting up but ending on the same number. Two qualifications, also Jeff's: incoherence is to be expected while the *views* are still being learned; and a view that always ends on the same number twice would be odd, perhaps useless, but coherent.
+
+**Why it matters.** If VA is everywhere, success shows little. But learning piece by piece and applying a view differ in their *mistakes*: unrelated errors in the one case, errors that form one wrong model in the other.
+
+**Measures.** `row_coherence.py` asks the number of every object in the same row, each as if it were the only question, and sees whether the answers form one count. `row_together.py` does not assume our kind of count: it asks only whether the answers for one row hang together. Both compare with answers exchanged between like rows.
+
+**Pilot 4 `rows` learners** (200 rows per figure; learners 300 / 301 / 302 / 303):
+
+| Percent of rows whose numbers do not form one count | Observed | If errors were unrelated |
+|---|---|---|
+| Loose objects, every length, with or without a removal | 0 / 0 / 0 / 0 | 0 |
+| Rows, practised lengths | 12 / 9 / 10 / 11 | 13 / 11 / 11 / 12 |
+| Rows of 7, never counted in training | 78 / 88 / 8 / 88 | 82 / 89 / 8 / 88 |
+| Rows, practised lengths, after a removal | 50 / 82 / 56 / 100 | 63 / 88 / 73 / 98 |
+
+- Counting is fully coherent where it was learned, including lengths of 7 and removals. So these learners do have the count, and the failure is in bringing it to rows.
+- On rows of 7, three of four give things like 1 2 3 4 5 6 6, or 1 2 3 4 5 6 8. It is not an odd but steady view either: the pattern varies from row to row, and the answers hardly hang together (identical whole pattern 21 / 33 / 78 / 26%, against 21 / 32 / 76 / 26% if unrelated).
+- After a removal, old and new numbers are mixed within a row (1 2 3 4 6 7 7 8). Here the answers do hang together somewhat (20 / 6 / 20 / 1%, against 9 / 3 / 11 / 0%).
+- **Reading:** by this criterion the pilot 4 learners did not see rows through the count they already had. They learned numbers for rows piece by piece. Learner 302 may be an exception on rows of 7, but not after a removal.
+- Limit: loose objects are seen one by one in order, rows in fragments, so rows are harder to take in. That does not explain why 7 fails while 6 and 8 succeed.
+
+**For pilot 5, set down before its counting results are seen.** The same two measures, unchanged. If a view is being applied, rows that are wrong should be wrong as a whole (the old count kept throughout, or one shifted count), clearly more often than if errors were unrelated. **For later runs:** save learners at intervals, since the developmental prediction is that numbers for a new kind of thing are coherent from early on if they come from a view already learned, and become so only late if learned piece by piece.

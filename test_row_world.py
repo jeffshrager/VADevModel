@@ -165,3 +165,12 @@ if __name__ == '__main__':
         print(f'\n{signal:16s}' + ''.join(f'{s:>14s}' for s in SOLVERS))
         for t in TESTS:
             print(f'{t:16s}' + ''.join(f'{score(t, s, signal):14.2f}' for s in SOLVERS))
+
+
+def test_coherence_kinds():
+    """row_coherence.py: what counts as one count, and what does not."""
+    from row_coherence import kind
+    assert kind([1, 2, 3, 4], 5, 3) == 'right' and kind([1, 2, 4, 5], 5, 3) == 'old count'
+    assert kind([2, 3, 4, 5, 6], 5, None) == 'shifted' and kind([5, 4, 3, 2, 1], 5, None) == 'shifted'
+    assert kind([1, 2, 3, 4, 5, 6, 6], 7, None) == 'mixed'                    # counts up but ends on the same number
+    assert kind([1, 2, 4, 4], 5, 3) == 'mixed' and kind([1, 2, None], 3, None) == 'mixed'

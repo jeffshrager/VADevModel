@@ -1,0 +1,10 @@
+runs/pilot4/rows-still_r301_s36000.pt
+                                            right  old count    shifted      mixed   repeats  objects right |  mixed if errors unrelated   (percent of rows)
+  loose, nothing, practised lengths           100          0          0          0         0            100 |                          0
+  loose, nothing, length 7                    100          0          0          0         0            100 |                          0
+  loose, removal, practised lengths             6         74          0         20        20             53 |                         21
+  loose, removal, length 7                      0         94          0          6         6             49 |                          6
+  row, nothing, practised lengths              40          0          0         60        58             73 |                         92
+  row, nothing, length 7                       10          0          0         90        72             66 |                         99
+  row, removal, practised lengths               0          6          0         94        90             47 |                         98
+  row, removal, length 7                        4          0          0         96        92             54 |                         97
