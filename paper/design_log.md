@@ -294,3 +294,10 @@ Learner 403 passed at 56,250 steps and 400 at 74,000. 400 sat at 50% on "next" i
 | 33 | `row_unannounced.py`: the test without a view that was set down this afternoon, with and without a view on otherwise equal scenes | Implicit VA is the target | Jeff |
 
 Before any counting, 403 ignores the number in "three after dax" and answers with some object of the row, usually a neighbour when asked for two (0-1% right).
+
+### 2026-12-31, late afternoon: what VA builds, and how a model becomes a view (discussion with Jeff; nothing tested)
+
+- **Starting picture (Jeff):** the vector from male to female, added to king, gives something near queen: almost a VA. VA would then be vector addition with a complex abstraction. Refinement: the added vector may only bring the abstraction to bear; giving each object its own place needs more than one fixed vector.
+- **What makes VA more than that (Jeff):** queen already exists. What VA yields is not a point already in the conceptual space. It is new and exists only dynamically.
+- **The more interesting question (Jeff):** such models can be reified, but how does a model become a *view*, something other things can be seen through?
+- **Ideas to test later.** (1) Take the average difference in internal state between rows with and without a view, add it to an unannounced row, and see whether numbers *and* renumbering follow. `rows-still` should give numbers only. (2) Look early, in the first few uses of a view, since with practice the result may simply be stored. (3) Same amount of practice on varied or on repeated cases: varied should give a view, repeated a stored fact. (4) Once rows have been counted, does row-as-count carry something spatial to things that have no space, such as sounds? Compare learners that never counted a row.
