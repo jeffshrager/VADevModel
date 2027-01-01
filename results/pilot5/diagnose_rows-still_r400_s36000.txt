@@ -1,0 +1,37 @@
+runs/pilot5/rows-still_r400_s36000.pt
+position answers, 5 in row: {'right': 399, 'one off': 1}
+distance answers, 5 in row: {'right': 390, 'right way, wrong number of steps': 9, 'wrong way, right steps': 1}
+position answers, 6 in row: {'right': 395, 'one off': 4, 'counted from other end': 1}
+distance answers, 6 in row: {'right': 395, 'right way, wrong number of steps': 4, 'wrong way, right steps': 1}
+position answers, 7 in row: {'right': 356, 'one off': 44}
+distance answers, 7 in row: {'right': 393, 'right way, wrong number of steps': 7}
+position answers, 8 in row: {'right': 397, 'one off': 3}
+distance answers, 8 in row: {'right': 389, 'right way, wrong number of steps': 11}
+position answers, 9 in row: {'right': 394, 'one off': 6}
+distance answers, 9 in row: {'right': 382, 'right way, wrong number of steps': 17, 'wrong way, right steps': 1}
+position answers, 10 in row: {'right': 398, 'one off': 2}
+distance answers, 10 in row: {'right': 381, 'right way, wrong number of steps': 18, 'wrong way, right steps': 1}
+position answers, 11 in row: {'right': 327, 'one off': 71, 'past end of row': 1, 'counted from other end': 1}
+distance answers, 11 in row: {'right': 332, 'right way, wrong number of steps': 65, 'wrong way': 2, 'wrong way, right steps': 1}
+position answers, 12 in row: {'right': 193, 'one off': 130, 'other number': 57, 'counted from other end': 18, 'not a number': 2}
+distance answers, 12 in row: {'right': 263, 'right way, wrong number of steps': 125, 'wrong way': 7, 'wrong way, right steps': 4, 'same object': 1}
+practised, last question           distance: 0.97 (831)  neighbour: 0.99 (309)  position: 0.99 (860)
+practised, first question          distance: 0.97 (789)  neighbour: 0.99 (318)  position: 1.00 (893)
+position, by length                5: 1.00 (400)  6: 0.99 (400)  7: 0.89 (400)  8: 0.99 (400)  9: 0.98 (400)  10: 0.99 (400)  11: 0.82 (400)  12: 0.48 (400)
+position, 5 in row, by place       3: 0.99 (130)  4: 1.00 (126)  5: 1.00 (144)
+distance, by length                5: 0.97 (400)  6: 0.99 (400)  7: 0.98 (400)  8: 0.97 (400)  9: 0.95 (400)  10: 0.95 (400)  11: 0.83 (400)  12: 0.66 (400)
+distance, 5 in row, by steps       1: 0.99 (119)  2: 0.92 (88)  3: 0.98 (96)  4: 1.00 (97)
+position, 6 in row, by place       3: 0.98 (108)  4: 1.00 (106)  5: 0.99 (88)  6: 0.98 (98)
+distance, 6 in row, by steps       1: 0.98 (84)  2: 0.99 (74)  3: 1.00 (71)  4: 0.98 (89)  5: 1.00 (82)
+position, 7 in row, by place       3: 0.99 (88)  4: 1.00 (67)  5: 1.00 (96)  6: 0.97 (78)  7: 0.42 (71)
+distance, 7 in row, by steps       1: 1.00 (60)  2: 0.99 (69)  3: 0.97 (59)  4: 0.99 (67)  5: 0.97 (68)  6: 0.99 (77)
+position, 8 in row, by place       3: 1.00 (68)  4: 1.00 (73)  5: 1.00 (57)  6: 1.00 (66)  7: 0.97 (71)  8: 0.98 (65)
+distance, 8 in row, by steps       1: 0.98 (65)  2: 0.96 (49)  3: 0.88 (51)  4: 0.98 (53)  5: 0.99 (72)  6: 1.00 (53)  7: 1.00 (57)
+position, 9 in row, by place       3: 1.00 (49)  4: 0.98 (52)  5: 0.98 (61)  6: 1.00 (62)  7: 0.97 (58)  8: 0.98 (61)  9: 0.98 (57)
+distance, 9 in row, by steps       1: 1.00 (45)  2: 0.90 (59)  3: 0.91 (53)  4: 0.93 (45)  5: 0.98 (53)  6: 1.00 (47)  7: 0.94 (49)  8: 1.00 (49)
+position, 10 in row, by place      3: 1.00 (53)  4: 1.00 (52)  5: 0.98 (46)  6: 1.00 (51)  7: 1.00 (44)  8: 0.98 (52)  9: 1.00 (50)  10: 1.00 (52)
+distance, 10 in row, by steps      1: 0.98 (44)  2: 0.98 (46)  3: 0.97 (36)  4: 0.89 (54)  5: 0.92 (51)  6: 0.92 (36)  7: 0.95 (41)  8: 0.98 (42)  9: 1.00 (50)
+position, 11 in row, by place      3: 0.90 (51)  4: 0.97 (33)  5: 0.98 (45)  6: 0.93 (44)  7: 0.86 (51)  8: 0.79 (42)  9: 0.82 (38)  10: 0.92 (53)  11: 0.16 (43)
+distance, 11 in row, by steps      1: 1.00 (28)  2: 0.91 (56)  3: 0.91 (45)  4: 0.84 (31)  5: 0.83 (46)  6: 0.86 (42)  7: 0.75 (44)  8: 0.85 (27)  9: 0.57 (44)  10: 0.84 (37)
+position, 12 in row, by place      3: 0.82 (28)  4: 0.75 (40)  5: 0.64 (39)  6: 0.72 (40)  7: 0.51 (41)  8: 0.51 (43)  9: 0.34 (47)  10: 0.47 (40)  11: 0.08 (39)  12: 0.12 (43)
+distance, 12 in row, by steps      1: 0.93 (42)  2: 0.80 (44)  3: 0.68 (37)  4: 0.73 (41)  5: 0.77 (35)  6: 0.76 (37)  7: 0.69 (36)  8: 0.52 (25)  9: 0.58 (24)  10: 0.40 (45)  11: 0.26 (34)

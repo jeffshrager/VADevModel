@@ -326,3 +326,25 @@ Before any counting, 403 ignores the number in "three after dax" and answers wit
 - Limit: loose objects are seen one by one in order, rows in fragments, so rows are harder to take in. That does not explain why 7 fails while 6 and 8 succeed.
 
 **For pilot 5, set down before its counting results are seen.** The same two measures, unchanged. If a view is being applied, rows that are wrong should be wrong as a whole (the old count kept throughout, or one shifted count), clearly more often than if errors were unrelated. **For later runs:** save learners at intervals, since the developmental prediction is that numbers for a new kind of thing are coherent from early on if they come from a view already learned, and become so only late if learned piece by piece.
+
+### 2026-12-31, 7 pm: pilot 5 counting results (learners 400 and 403 only)
+
+Percent, final test (1,000 items), view stated, practised lengths unless noted:
+
+| | `rows` 400 | `rows` 403 | `rows-still` 400 | `rows-still` 403 |
+|---|---|---|---|---|
+| Position / distance / reversal | 100 / 89 / 99 | 99 / 88 / 99 | 100 / 91 / 99 | 99 / 89 / 98 |
+| Position, rows of 7 / longer | 88 / 67 | 94 / 81 | 91 / 76 | 97 / 82 |
+| Loose objects renumbered after a removal | 100 | 100 | 9 | 3 |
+| **Rows renumbered after a removal** | **16** | **29** | 2 | 11 |
+| One less after: spread / seen again / stranger removed | 0 / 1 / 7 | 2 / 2 / 14 | 1 / 0 / 5 | 1 / 2 / 7 |
+| Whole row right / old count / mixed after a removal (mixed if errors unrelated) | 4 / 47 / 48 (59) | 8 / 42 / 50 (60) | 0 / 74 / 26 (37) | 0 / 30 / 69 (77) |
+| Rows of 7, nothing happening: mixed (if unrelated) | 66 (66) | 24 (24) | 41 (42) | 14 (15) |
+
+- **The pass mark is not met.** Distance and reversal pass, and numbers mostly hold after irrelevant changes. Renumbering is far below 75%.
+- **The general "something happened" shortcut is gone** for spreading and looking again. What remains is a weaker tendency to subtract one after any removal. Renumbering is above all three irrelevant changes, but in `row_irrelevant.py` only slightly above the removal of a *later* object (13 against 8; 23 against 19), while `row_inside.py` shows a wider gap (25 against 5; 30 against 8). The tests differ in which objects they ask about; not resolved.
+- **Something carries over from loose objects, but little:** `rows` exceeds `rows-still` by 14 and 18 points.
+- **Coherence, as set down beforehand:** not clearly met. Counting loose objects is fully coherent. On rows of 7 errors are as scattered as if unrelated. After a removal there is some tendency to keep the whole old count, 10-11 points fewer mixed rows than if unrelated.
+- **Number without a view** (`row_unannounced.py`): the planned comparison is not usable, because showing "next" first lowered the scores even when a view followed (from 93-98% to 37-79%). With neither direction nor view, learners still go the asked number of steps, though they cannot know which way: for "two after" they are right 57-58% and exactly the wrong way 27-31% of the time (`rows`). So the announcement is not what makes them use number on a row. Having practised number on rows is enough to explain it; it is not evidence of VA.
+
+Nothing further is to be trained until discussed with Jeff.

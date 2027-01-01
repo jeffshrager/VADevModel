@@ -1,0 +1,14 @@
+runs/pilot5/rows-still_r403_s36000.pt
+  before the question     asked     right  one off  wrong way  other in row  not in row   (percent)
+  view only               2            97        2          0             0           0
+  view only               3            92        8          0             0           0
+  view only               4            94        6          0             0           0
+  direction, then view    2            63       37          0             0           0
+  direction, then view    3            60       38          0             1           0
+  direction, then view    4            54       44          0             1           0
+  direction only          2            36       64          0             0           0
+  direction only          3            39       54          0             6           0
+  direction only          4            44       49          0             7           0
+  neither                 2            54        8         26            11           0
+  neither                 3            53       24         14            10           0
+  neither                 4            65       26          2             7           0
