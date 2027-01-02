@@ -6,6 +6,10 @@ right or jumps, at random, with nothing said or ordinary names out of step. Nine
 HOW = first   the parent always begins the count at the first thing
       late    in four counted scenes of ten the parent is silent at first and comes in at the second, fourth or sixth thing
               with the word that belongs there; never at the third, fifth or seventh
+      sound   the mirror of late: in four of ten the parent is already singing, with nothing attended to, and takes up the
+              child's attention at the second, fourth or sixth word
+      turns   late and sound by turns: one batch of 64 scenes the one, the next batch the other
+      random  late or sound at random, scene by scene. In both, as in late and sound, six counted scenes of ten start together
 Test: the parent leads along seven things and never speaks. At each thing, had the learner heard nothing until now, what
 word does it expect? Also with the learner speaking and hearing itself. 'steady' or 'random' is how attention goes."""
 import argparse, collections, json, os, random, time
@@ -16,14 +20,25 @@ from row_model import RowLearner, loss_fn
 y.KNOWN = 90
 def wander(R):
     z = ['jump'] + [R.choice(('left', 'right', 'jump')) for _ in range(6)]; return lambda j: z[j]
-def led(R, late):
-    e = w.Episode(R); n = R.randint(2, 7); rest = q.gaps(R, n); q.looks(e, R, n, h.vec(R)); b = R.choice([k for k in (1, 3, 5) if k < n]) if late and R.random() < .4 else 0
+def joined(R, n, b, said=None, look=None):
+    """The song runs from its start; attention is taken up at thing b (0 is the first). said: how many words are heard."""
+    e = w.Episode(R); rest = q.gaps(R, n); q.looks(e, R, n, look or h.vec(R)); way = q.along(R); t = 0
+    for j in range(n):
+        for k in range(rest[j]):
+            new = j >= b and k == 0
+            e.step(j if j >= b else None, way(j - b) if new else 'none', j + 1 if k == 1 and j < (n if said is None else said) else w.SIL, w.CARE_ZERO if new else w.CARE_NONE)
+    return e, [sum(rest[:j]) for j in range(n + 1)]
+def led(R, how):
+    n = R.randint(2, 7); b = R.choice([k for k in (1, 3, 5) if k < n]) if how != 'first' and R.random() < .4 else 0
+    if how == 'random': how = R.choice(('late', 'sound'))
+    if b and how == 'sound': return joined(R, n, b)[0]
+    e = w.Episode(R); rest = q.gaps(R, n); q.looks(e, R, n, h.vec(R))
     return q.play(e, n, rest, q.along(R), {sum(rest[:j]) + 1: j + 1 for j in range(b, n)})
 def other(R):
     e = w.Episode(R); n = R.randint(2, 7); rest = q.gaps(R, n); q.looks(e, R, n, h.vec(R)); names = w.names_for(R, n)
     return q.play(e, n, rest, wander(R), {} if R.random() < .5 else dict(zip(sorted(R.sample(range(1, sum(rest) + 1), n)), names)))
-def scene(R, late):
-    u = R.random(); return y.sung(R, list(range(1, 8)) if R.random() < .2 else R.choice(y.SONGS[:90])) if u < .35 else led(R, late) if u < .7 else other(R)
+def scene(R, how):
+    u = R.random(); return y.sung(R, list(range(1, 8)) if R.random() < .2 else R.choice(y.SONGS[:90])) if u < .35 else led(R, how) if u < .7 else other(R)
 
 @torch.no_grad()
 def exam(m, N=200):
@@ -48,7 +63,7 @@ def main(a):
     m = RowLearner(d=64, layers=2, heads=4); opt = torch.optim.AdamW(m.parameters(), lr=1e-3, weight_decay=.01)
     for s in range(1, a.steps + 1):
         for g in opt.param_groups: g['lr'] = 1e-3 * min(1, s / 200) * min(1, max(.05, (a.steps - s) / 1500))
-        x = {k: torch.from_numpy(v) for k, v in w.collate([scene(R, a.how == 'late') for _ in range(64)]).items()}
+        x = {k: torch.from_numpy(v) for k, v in w.collate([scene(R, ('late', 'sound')[s % 2] if a.how == 'turns' else a.how) for _ in range(64)]).items()}
         loss = loss_fn(m(x), x); opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(m.parameters(), 1.); opt.step()
         if time.time() - last > 60: last = time.time(); print(f'  ping {time.strftime("%H:%M:%S")} {a.how} {a.rep} step {s} loss {loss.item():.3f}', flush=True)
         if s % 1500 == 0 or s == a.steps: hist.append(dict(step=s, **exam(m))); print(a.how, a.rep, s, f'{time.time() - t0:.0f}s', show({k: v for k, v in hist[-1].items() if k != 'step'}), flush=True)
@@ -56,5 +71,5 @@ def main(a):
     for way in ('steady', 'random'): print(a.how, a.rep, 'ALOUD', way, hist[-1][way]['aloud'], flush=True)
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('how', choices=('first', 'late')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--out', default='runs/silent1')
+    p = argparse.ArgumentParser(); p.add_argument('how', choices=('first', 'late', 'sound', 'turns', 'random')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--out', default='runs/silent1')
     a = p.parse_args(); os.makedirs(a.out, exist_ok=True); main(a)
