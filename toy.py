@@ -15,7 +15,7 @@ import argparse, json, os, random, time
 import torch, torch.nn as nn
 import row_world as w, hand_world as h, numseq as q, numseq_many as y, two_views as v
 
-GRID = [0, 10, 20, 30, 40, 60, 80, 100, 130, 160, 200, 250, 300, 400, 500, 650, 800, 1000, 1250, 1500, 2000, 2500, 3000]
+GRID = [0, 10, 20, 30, 40, 60, 80, 100, 130, 160, 200, 250, 300, 400, 500, 650, 800, 1000, 1250, 1500, 2000, 2500, 3000]; NS = 25
 def toy(R, k, laps, song=None, mixed=False):
     e = w.Episode(R); e.act = []; q.looks(e, R, k, h.vec(R)); does = R.sample(range(1, v.NA), k); way = q.along(R); at, ends = [], []
     def s(a=0, **z): e.step(**z); e.act.append(a)
@@ -29,7 +29,7 @@ def toy(R, k, laps, song=None, mixed=False):
         s(); ends.append(len(e.act) - 1); s(word=song[l] if song else w.SIL); s()
     return e, at, ends
 def scene(R):
-    k = R.randint(2, 4); return toy(R, k, R.randint(2, 4 if k < 4 else 3), R.choice(y.SONGS[:25]) if R.random() < .5 else None)[0]
+    k = R.randint(2, 4); return toy(R, k, R.randint(2, 4 if k < 4 else 3), R.choice(y.SONGS[:NS]) if R.random() < .5 else None)[0]
 
 @torch.no_grad()
 def exam(m, N=150):
@@ -58,5 +58,5 @@ def main(a):
     json.dump(dict(group=a.group, rep=a.rep, hist=hist), open(f'{a.out}/{a.group}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.group}_r{a.rep}.pt')
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('group', choices=('both', 'enum', 'over', 'neither', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=3000); p.add_argument('--out', default='runs/toy1'); p.add_argument('--source', default='runs/two1')
-    a = p.parse_args(); os.makedirs(a.out, exist_ok=True); main(a)
+    p = argparse.ArgumentParser(); p.add_argument('group', choices=('both', 'enum', 'over', 'neither', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=3000); p.add_argument('--out', default='runs/toy1'); p.add_argument('--source', default='runs/two1'); p.add_argument('--songs', type=int, default=25); p.add_argument('--fine', action='store_true')
+    a = p.parse_args(); NS = a.songs; GRID = list(range(0, 201, 10)) + [250, 300, 400] if a.fine else GRID; os.makedirs(a.out, exist_ok=True); main(a)

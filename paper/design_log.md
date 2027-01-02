@@ -735,3 +735,17 @@ Songs never led, last two words a new pair, three to five blocks, same number of
 - **Starting over** is learned fully and is not hurt: with three or four happenings 98-100 percent, with five, never met, 80-96; the same with and without the enumerable view. Without it, 0-8.
 - **The enumerable view** keeps led songs (94-100) but reaches songs never led less well when raised with starting over: first silent thing 22 28 48 34 against 45 40 72 76 alone. So there is interference, in what the view reaches and not in what it was taught. The network may be too small for both, or starting over, which copies what was met before, may draw learners to known songs. Not settled.
 - Not broken, and it weighs against the hypothesis, so on to the toy (`toy1`). A bigger network is the thing to try if the toy is unclear.
+
+### 2027-01-01, 10:52 pm: the looping toy (`toy1`; four learners each, 3,000 steps)
+
+Steps until the whole second time through is right for half of new toys with three cards:
+
+| Both views | Starting over only | Enumerable only | Neither | No past |
+|---|---|---|---|---|
+| 60 60 80 60 | 130 130 80 80 | 400 400 650 500 | 500 800 1250 650 | 1000 800 1000 800 |
+
+- **Two views narrow the search more than either.** Each seems to cut it by its own factor (enumerable about 0.6, starting over about 0.13, both about 0.08, near their product). So no sign that together they give more than their shares.
+- Before any toy, the likeliest happening the second time through is right in 35 percent for those with both, 16 for starting over, 6-8 for the rest. But with three cards, any happening just seen would give 33.
+- The form (a happening when attention arrives) is learned by all within 20-60 steps, so it does not tell groups apart.
+- In the end all learn it. Cards in another order the second time: no group settles on the card's own happening or the one due by order.
+- **Times through are not counted** by anyone: third word right 3-6 percent at the end, at its best 13 (enumerable, neither). Four learners, and the difference between both and starting over alone is small in number of steps, so both points are followed up (`toy2`, `toy3`).
