@@ -851,3 +851,20 @@ Right word said in step at the fourth to seventh thing, things never seen, after
 
 I had treated starting by looks as a failing, holding to "similar must be a temporal property". Jeff: a view can be activated by anything that is encoded in it, and activation and operation are separate. This replaces the earlier reading. It fits what we had: starting is graded by looks, and then the count runs whole; "one" brings on the look of a finger; silent leading and song bring each other on. The temporal part is the operation. Paper: "Starting unasked" and "Which sequence comes first" brought into line.
 Hypotheses now have a page of their own, `HYPOTHESES.md`.
+
+### 2027-01-02, 9:20 am: one song after another, finer (`piggies2`; 16 new learners per group, both orders together)
+
+Steps of being led until half right, medians (own things / new things):
+
+| Earlier songs | First | Second | Third | Fourth |
+|---|---|---|---|---|
+| Led | 32 / 126 | 16 / 20 | 8 / 12 | 8 / 8 |
+| Out of step | 32 / 126 | 24 / 24 | 16 / 24 | 16 / 20 |
+| Never together | 32 / 126 | 30 / 34 | 30 / 600 | 28 / 300 |
+
+- Led, own things: second sooner than first in 16 of 16, third sooner than second in 16 of 16, fourth sooner than third in 7 and later in 3.
+- Led against out of step, same replicate: sooner in 14, 16, 15 of 16 for the second to fourth song, never later. Against never together: 16, 16, 16.
+- Before being led at all: third song 19 percent (0-68), fourth 23 (2-61). Out of step 0 and 0.3; never together 0.
+- New things: the mean of the two orders hides that the piggies, led on toes only, reach new things slowly when first (200-300 steps or never half), the count in 32-52.
+- "How many": 36 (24-48), 40 (28-52), 56 (52-80).
+- Limits: four songs only, all of seven words; the controls are copies trained through the song in step, so each song is their first in step.

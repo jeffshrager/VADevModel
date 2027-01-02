@@ -2,6 +2,42 @@
 
 Newest last. "Idea" is what we thought, or wanted to know, when it was started. Numbers and corrections: `paper/design_log.md`. Summary: `FINDINGS.md`. Results are in `results/` under the same names, where kept.
 
+## How the experiments hang together
+
+By question, not by date. Dashed boxes were withdrawn or came to nothing.
+
+```mermaid
+flowchart TD
+  A["One song led on fingers<br>numseq, order"] --> B["Goes onto new things,<br>but stuck to its song"]
+  B --> C["Many songs loosen it<br>many1-7, lstm1"]
+  B --> P["A few songs, one after another:<br>each goes on sooner<br>piggies1, 2"]
+  C --> S(["SEQUENCING<br>each thing gets the next piece"])
+  P --> S
+  S --> H["How many: the last word again<br>how1-3"]
+  H --> E(["ENUMERATING<br>not yet reached in full"])
+  S --> ACT["What brings it on?"]
+  ACT --> K["Looks, by degrees<br>start1, 2"]
+  ACT --> N["Sound or attention<br>silent1"]
+  ACT --> L["Lines and piles<br>start3"]
+  S --> OP["What does it do?"]
+  OP --> F["Form survives odd moves<br>view1"]
+  OP --> CO["Coloring: thin<br>view1"]
+  OP --> U["Counting under the breath: no<br>how_many_under"]
+  S --> T["Two views, side by side<br>two1"]
+  T --> T1["Looping toy: both are soonest<br>toy1, 2"]
+  T1 --> T4["Counting the toy's runs: views hinder<br>toy3, 4"]
+  T4 --> W["Widening: no help<br>wide1"]
+  T1 --> R["Three views, a toy that stops<br>rich1, 2"]
+  R --> X["Starting over: surprised by stopping<br>rich_why, stops_surprise"]
+  X -.-> BT["BigTrak: one new machine<br>not yet"]
+  E -.-> BT
+  D["Damage: says nothing about coherence"]
+  F -.- D
+  L -.- DL["'Form decides': withdrawn"]
+  classDef dead stroke-dasharray: 5 5
+  class D,DL,W,U dead
+```
+
 | Run | Script | Idea | What came of it |
 |---|---|---|---|
 | numseq2 | `numseq.py` | Sound and attention led in step etch a view | They do; the song and the leading apart do not |
@@ -27,6 +63,6 @@ Newest last. "Idea" is what we thought, or wanted to know, when it was started. 
 | rich_why | `rich_why.py` | Starting over delays learning when to stop because attention is always expected back at the first card | Partly right. In the first 300 steps or so, yes; later, errors go both ways and the two cases are told apart more slowly, which is open |
 | (test only) | `stops_surprise.py` | Jeff: starting over getting in the way of stopping is a *correct* result, as children are surprised when something that is repeating stops | Yes: all 36 learners with starting over are more surprised when a repeating thing stops than when a thing that was new each round does; those without it are not |
 | piggies1 | `piggies.py` | Jeff: what the many songs loosen is **sequencing**, a view of its own, and **enumerating** is built on it. A child gets few songs, each the same every time: piggies on toes, the count on anything, alphabet, days. If sequencing is a view, each further song should go onto things *sooner* than the one before, and then "how many" sooner too. Two orders: piggies first or count first. Controls: the same songs and the same leading, out of step, or never together | Looks so: after 20 steps of leading, the right word on new things in 8, 64, 87 and 95 percent for the first to fourth song. Out of step 8, 38, 46, 55; never together 8, 8, 1, 2. Steps were too coarse to time it |
-| piggies2 | `piggies.py --fine` | The same with eight new learners of each sort, looked at every 4 steps. Measure: steps to half right | Running |
+| piggies2 | `piggies.py --fine` | The same with eight new learners of each sort, looked at every 4 steps. Measure: steps to half right | Yes. Led: 32, 16, 8, 8 steps for the first to fourth song. Out of step: 32, 24, 16, 16. Never together: 32, 30, 30, 28. Third and fourth songs are partly there before being led (19 and 23 percent, 0 in the controls). "How many": 36, 40, 56 |
 
 **Ideas on hold:** songs are kept alive by being heard here, but in people by being *used* (adults still run the count and the alphabet under their breath); a program, a row of things seen as steps to carry out, as the next view built on this one (Jeff: something computational, built on top of the enumerable view; proposed, not decided); inner speech (a big jump); things taking on a role from being counted (first, next, already counted); growing the network.

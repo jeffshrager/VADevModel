@@ -12,6 +12,7 @@ One line per finding. The idea behind each run: `RUNS.md`. The hypotheses: `HYPO
 | Does it reach songs never led? | Yes after fifty songs, not after ten | Good |
 | Does the form survive when the parent makes an odd move? | Yes, even when the song is lost | Good |
 | Does "how many" reach songs never led? | Somewhat, after fifty songs; variety and amount both help | Fair |
+| With a few quite different songs, led one after another, does each go onto things sooner? | **Yes**: 32, 16, 8, 8 steps. Not if earlier songs and things never met (32, 30, 30, 28); out of step, about half the gain | Good: sixteen learners each, and a first run before |
 | Does having numseq help with "how many"? | **Yes: much quicker.** Half right after about 400 steps, against 600-800 with the songs alone and 1,000-1,250 with nothing. Being quicker is what a view is for | Fair: four learners each |
 | Are piles counted? | Depends on having grown up with piles nobody counted | Shaky: learners differ a lot |
 | Does counting start unasked? | Yes. Looks bring it on, by degrees, as they were etched with it; once on, it runs whole. Sequences bring it on too: see the next three lines | Good |
