@@ -1,10 +1,10 @@
 # What we know so far
 
-One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
+One line per finding. The idea behind each run: `RUNS.md`. The hypotheses: `HYPOTHESES.md`. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
 
 **What this is for.** Counting is a lens on View Application. This is not a model of how children learn number, and does not compete with those that are. Enumerability is taken to be an early, deep view that many others are built from. In the end views are for building models of new things, as people did with BigTrak. Such a model is made by applying several views, and is not itself a view.
 
-**The theory.** A sound sequence and an attentional sequence, led by the parent, happen together and are bound into one thing: the view. Later, something similar brings it on. Similar means a similar *sequence*, in sound or in attention.
+**The theory.** A sound sequence and an attentional sequence, led by the parent, happen together and are bound into one thing: the view. Two things are separate (Jeff): what **brings a view on** (activation) and what it **does** once on (operation). Anything etched in the view can bring it on: a look, a word, a movement of attention. What it does is temporal: as attention comes to each thing, the next word is due. Beneath counting lies **sequencing**, a view of its own; **enumerating** is built on it.
 
 | Question | Answer so far | How sure |
 |---|---|---|
@@ -14,7 +14,7 @@ One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: 
 | Does "how many" reach songs never led? | Somewhat, after fifty songs; variety and amount both help | Fair |
 | Does having numseq help with "how many"? | **Yes: much quicker.** Half right after about 400 steps, against 600-800 with the songs alone and 1,000-1,250 with nothing. Being quicker is what a view is for | Fair: four learners each |
 | Are piles counted? | Depends on having grown up with piles nobody counted | Shaky: learners differ a lot |
-| Does counting start unasked? | Yes, but that was because of how things look, which is not the similarity we mean. For sequences, see the next three lines | Superseded |
+| Does counting start unasked? | Yes. Looks bring it on, by degrees, as they were etched with it; once on, it runs whole. Sequences bring it on too: see the next three lines | Good |
 | Can the sound come first and attention join? | Yes, at any point, also where that was never met | Good |
 | Can attention come first, in silence, and bring on the count? | Yes, but only at the places where the parent had come in | Good |
 | Does the learner work out by itself that entry order does not matter? | Partly for sound first; not at all for attention first | Fair |

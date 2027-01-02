@@ -846,3 +846,8 @@ Right word said in step at the fourth to seventh thing, things never seen, after
 - Piggy, led on toes only, reaches new things poorly when first (42 52 43 29 at the end), and better after the count, which is led on anything (79 94 85 82).
 - "How many" half right after 40-60 steps with led or out-of-step pasts, 60-100 when never together.
 - Chosen after seeing it: looking at step 20. Steps to half are mostly 20 or 40 on this grid, too coarse. `piggy2` repeats it, finer.
+
+### 2027-01-02, 8:40 am: activation and operation (Jeff)
+
+I had treated starting by looks as a failing, holding to "similar must be a temporal property". Jeff: a view can be activated by anything that is encoded in it, and activation and operation are separate. This replaces the earlier reading. It fits what we had: starting is graded by looks, and then the count runs whole; "one" brings on the look of a finger; silent leading and song bring each other on. The temporal part is the operation. Paper: "Starting unasked" and "Which sequence comes first" brought into line.
+Hypotheses now have a page of their own, `HYPOTHESES.md`.
