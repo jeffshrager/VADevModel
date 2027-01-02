@@ -1,0 +1,20 @@
+# What we know so far
+
+One line per finding. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
+
+**The theory.** A sound sequence and an attentional sequence, led by the parent, happen together and are bound into one thing: the view. Later, something similar brings it on. Similar means a similar *sequence*, in sound or in attention.
+
+| Question | Answer so far | How sure |
+|---|---|---|
+| Does being led along give a view that goes on by itself with new things? | Yes: one word to a thing, on things never met | Good |
+| Does it reach songs never led? | Yes after fifty songs, not after ten | Good |
+| Does the form survive when the parent makes an odd move? | Yes, even when the song is lost | Good |
+| Does "how many" reach songs never led? | Somewhat, after fifty songs; variety and amount both help | Fair |
+| Does having numseq help with "how many"? | Quicker, but no better in the end | Fair |
+| Are piles counted? | Depends on having grown up with piles nobody counted | Shaky: learners differ a lot |
+| Does counting start unasked? | Yes, but so far because of how things look, which is not the similarity we mean | Being redone |
+| Can attention alone bring on the count? Can sound alone, with attention joining? | | **Running** |
+| Is there a silent count? | No: in silence the same next word is expected at every thing | Good; inner speech on hold |
+| Does a thing take on something from being counted? | Not found, but not well tested | Open |
+
+**Main finding, if one sentence:** a view spreads to new cases when the guidance has been varied.
