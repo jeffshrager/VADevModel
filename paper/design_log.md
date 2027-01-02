@@ -783,7 +783,7 @@ Steps until the whole second time through is right for half of new toys with thr
 
 ### 2027-01-02, 2:10 am: a toy told how far to go (`rich1`; four learners each, 2,000 steps with toys)
 
-All views were learned by those meant to have them (*until* 74-96 percent against 0-5 without; starting over 92-100 against 0-10 for three to five; led songs 92-100).
+All views were learned by those meant to have them (*until* 74-96 percent against 0-5 without; starting over, all right the second time, 90-100 against 0-10, for three to five happenings; led songs 89-100).
 
 | Lacking | Second run right, steps to half | When to stop (used songs), steps to half | New songs, right at the end |
 |---|---|---|---|
