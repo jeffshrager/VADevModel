@@ -904,3 +904,19 @@ After "one, two, three": four (sequencing, learned on fingers) or one (starting 
 - Songs never led: 1-8 percent for silent things, 91-97 for spoken ones. A label comes free with any song; a place does not.
 - Ordinary names: nothing to expect at a silent thing. They say some other word.
 - Still climbing at the end of the second stage.
+
+### 2027-01-02, 10:30 am: place, repeated (`place3`; eight new learners, steps and tests as before)
+
+Led songs, new things, learners 11-18:
+
+| | |
+|---|---|
+| First stage, own word said | 100 98 99 99 23 86 98 99 |
+| First stage, passed in silence | 0 0 0 0 0 0 0 0 |
+| Second stage, passed in silence | 83 81 86 78 45 65 82 80 |
+| Two silent things apart, right / the other | 60 54 68 65 33 45 65 63 / 11 14 9 8 22 7 6 6 |
+| Two side by side, right / the other | 50 42 56 49 26 36 52 56 / 29 31 24 26 25 27 23 21 |
+
+- Here nothing was changed after seeing results. It holds in seven of eight.
+- Learner 15 had not learned to know a thing again by the end of the first stage (23 percent) and does worst. Learner 16, next slowest (86), is next worst. Knowing a thing again seems to come before giving it a place; with two such learners this is only a hint.
+- Songs never led: 3-8 percent.
