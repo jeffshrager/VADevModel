@@ -47,12 +47,14 @@ def exam(m): m.eval(); r = {f'{k}, {g}': ask(m, k, g) for g in ('fingers led', '
 show = lambda r: ' | '.join(f"{k}: {100 * v['right']:.0f}" + (f" (before {100 * v['before']:.0f} after {100 * v['after']:.0f} silent {100 * v['silent']:.0f})" if 'place' in k else '') for k, v in r.items())
 
 def main(a):
-    torch.set_num_threads(1); torch.manual_seed(a.rep); R = random.Random(f'{a.rep}-{a.group}-place'); t0 = last = time.time(); hist = []; m = RowLearner(d=64, layers=2, heads=4); opt = torch.optim.AdamW(m.parameters(), lr=1e-3, weight_decay=.01); os.makedirs(a.out, exist_ok=True)
+    torch.set_num_threads(1); torch.manual_seed(a.rep); R = random.Random(f'{a.rep}-{a.group}-place'); t0 = last = time.time(); hist = []; m = RowLearner(d=64, layers=2, heads=4)
+    if a.source: m.load_state_dict(torch.load(f'{a.source}_r{a.rep}.pt')['model']); R = random.Random(f'{a.rep}-{a.group}-more'); hist.append(dict(step=0, tests=exam(m)))
+    opt = torch.optim.AdamW(m.parameters(), lr=1e-3, weight_decay=.01); os.makedirs(a.out, exist_ok=True)
     for s in range(1, a.steps + 1):
         for g in opt.param_groups: g['lr'] = 1e-3 * min(1, s / 200) * min(1, max(.05, (a.steps - s) / 1500))
         x = {k: torch.from_numpy(v) for k, v in w.collate([scene(R, a.group == 'both') for _ in range(64)]).items()}; l = loss_fn(m(x), x); opt.zero_grad(); l.backward(); nn.utils.clip_grad_norm_(m.parameters(), 1.); opt.step()
         if time.time() - last > 60: last = time.time(); print(f'  ping {time.strftime("%H:%M:%S")} {a.group} {a.rep} step {s} loss {l.item():.3f}', flush=True)
-        if s % 1500 == 0 or s == a.steps: hist.append(dict(step=s, tests=exam(m))); print(a.group, a.rep, s, f'{time.time() - t0:.0f}s', show(hist[-1]['tests']), flush=True)
-    json.dump(dict(group=a.group, rep=a.rep, hist=hist), open(f'{a.out}/{a.group}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.group}_r{a.rep}.pt')
+        if s % (500 if a.source else 1500) == 0 or s == a.steps: hist.append(dict(step=s, tests=exam(m))); print(a.group, a.rep, s, f'{time.time() - t0:.0f}s', show(hist[-1]['tests']), flush=True)
+    json.dump(dict(group=a.group, rep=a.rep, hist=hist), open(f'{a.out}/{a.name or a.group}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.name or a.group}_r{a.rep}.pt')
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('group', choices=('spoken', 'both')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--out', default='runs/place1'); main(p.parse_args())
+    p = argparse.ArgumentParser(); p.add_argument('group', choices=('spoken', 'both')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--source', default='', help='go on from these learners'); p.add_argument('--name', default=''); p.add_argument('--out', default='runs/place1'); main(p.parse_args())
