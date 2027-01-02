@@ -694,3 +694,7 @@ Parent says three words, leads on in silence, then sweeps. Learners from `how2_s
 - **Hearing what it says itself:** led songs are counted rightly to seven (100). After the sweep `how2_s50` learners then give the last word, their own, 62 63 44 54 percent; songs never led 33 24 14 19. Before "how many" was lived through: 0-3.
 - So the count is kept in the heard words. The earlier "kept" test (0-3) had the learner hear nothing, and so stopped its count; "does not keep the count itself" is true only of silent counting.
 - A silent count would need the learner's own expected words to come back to it: inner speech. Not in the model. Candidate next step.
+
+### 2027-01-01, 9:03 pm: how many, with the amount held equal (`results/how3_s25`, `how3_s50`)
+
+Songs never led, last two words a new pair, three to five blocks, same number of sweeps in all: 10 songs 9 10 8 12; 25 songs 24 18 14 19; 50 songs **35 39 26 40**. With about five times as many sweeps, 50 songs gave 49 55 27 51. So variety matters with amount held equal, and amount adds to it. Still modest: any word heard would give about 26. Not yet in the paper. Jeff wants to take stock before anything further; inner speech is on hold.
