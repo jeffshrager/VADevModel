@@ -3,7 +3,8 @@
 Twelve songs of seven words, sung alone throughout. LED of them (1, 4 or 11) are also led along the five fingers, in
 step, their first five words only. The twelfth is never met with things. Words belong to several songs, so a song is
 known by its order. Other lines and heaps are as in numseq.py; their names come from other words. With --upto N each led scene has
-from two to N things instead of always five. With --songs N there are N songs, LED of
+from two to N things instead of always five. With --full the parent never
+falls silent partway along; otherwise this happens in three led scenes of ten. With --songs N there are N songs, LED of
 them led, and the tests average over up to eight of each sort. Test: the parent
 leads along seven blocks, says the first three words of a song in step, and then only leads; the learner speaks."""
 import argparse, json, os, random, time
@@ -12,12 +13,12 @@ import row_world as w, hand_world as h, numseq as q
 from row_model import RowLearner, loss_fn
 from numseq_aloud import aloud
 
-POOL = [i for i in range(1, w.NW) if not w.is_name(i)]; S = random.Random('songs'); SONGS = [S.sample(POOL, 7) for _ in range(200)]; KNOWN = 12; UPTO = 0
+POOL = [i for i in range(1, w.NW) if not w.is_name(i)]; S = random.Random('songs'); SONGS = [S.sample(POOL, 7) for _ in range(200)]; KNOWN = 12; UPTO = 0; STOPS = .3
 
 def sung(R, s):
     e = w.Episode(R); rest = q.gaps(R, 7); return q.play(e, 7, rest, None, {sum(rest[:j]) + 1: s[j] for j in range(7)}, lead=False)
 def led(R, s):
-    e = w.Episode(R); n = R.randint(2, UPTO) if UPTO else 5; rest = q.gaps(R, n); q.looks(e, R, n, h.SKIN); said = R.randrange(1, n) if R.random() < .3 else n
+    e = w.Episode(R); n = R.randint(2, UPTO) if UPTO else 5; rest = q.gaps(R, n); q.looks(e, R, n, h.SKIN); said = R.randrange(1, n) if R.random() < STOPS else n
     return q.play(e, n, rest, q.along(R), {sum(rest[:j]) + 1: s[j] for j in range(said)})
 def scene(R, k):
     u = R.random(); return sung(R, R.choice(SONGS[:KNOWN])) if u < .35 else led(R, R.choice(SONGS[:k])) if u < .7 else q.other(R)
@@ -43,5 +44,5 @@ def main(k, rep, out, steps=6000):
     f = f'{out}/many_{k}of{KNOWN}_r{rep}'; json.dump(dict(led=k, rep=rep, hist=hist), open(f + '.json', 'w'), indent=1); torch.save(dict(model=m.state_dict(), kind=f'many{k}', rep=rep), f + '.pt')
 
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('led', type=int); a.add_argument('rep', type=int); a.add_argument('--out', default='runs/many1'); a.add_argument('--steps', type=int, default=6000); a.add_argument('--songs', type=int, default=12); a.add_argument('--upto', type=int, default=0)
-    a = a.parse_args(); KNOWN = a.songs; UPTO = a.upto; os.makedirs(a.out, exist_ok=True); main(a.led, a.rep, a.out, a.steps)
+    a = argparse.ArgumentParser(); a.add_argument('led', type=int); a.add_argument('rep', type=int); a.add_argument('--out', default='runs/many1'); a.add_argument('--steps', type=int, default=6000); a.add_argument('--songs', type=int, default=12); a.add_argument('--upto', type=int, default=0); a.add_argument('--full', action='store_true')
+    a = a.parse_args(); KNOWN = a.songs; UPTO = a.upto; STOPS = 0 if a.full else .3; os.makedirs(a.out, exist_ok=True); main(a.led, a.rep, a.out, a.steps)

@@ -523,3 +523,18 @@ Same training, 9,000 steps, with as many led scenes whether ten or fifty songs a
 - **The difference holds**, with every fifty-led learner above every ten-led one, but it is smaller than with sixty songs (mean 34 against 56, the latter on four songs). Mean for ten led: 9.
 - It is a coloring and not yet an ability: almost nothing is said aloud, and led songs hardly go on past the fifth thing.
 - Four held-back songs in the ten-led runs have a fourth word never met on any finger: 0 0 4 0. Too few to say much, but there is no sign of carrying over to words that have never been met with things.
+
+### 2027-01-01, evening: how many things varies too (`results/many4`)
+
+Fifty of ninety songs led, as before, but along two to five or two to seven things instead of always five. Same replicate numbers as the always-five learners of `many3`. Songs with a pair of words met elsewhere left out.
+
+| | Always five | Two to five | Two to seven |
+|---|---|---|---|
+| Never-led song: strongest word under the silence is right, 4th thing (23 songs) | 36 39 42 20 | **42 58 63 46** | **59 77 75 56** |
+| Never-led song: said aloud in step, 4th thing (mean of last six tests, overlap not removed) | 2 7 10 10 | 2 4 16 2 | 10 11 34 2 |
+| Led song: said aloud at the 6th thing (35 songs) | 3 8 7 0 | 3 19 23 3 | 63 36 88 4 (practised) |
+
+- Varying the number deepens the coloring of unmet songs: mean 34, 52, 67. Those led along two to five things heard *fewer* words on fingers than the always-five learners, so this is not more practice. Two to seven is also longer, so there variety and length are mixed.
+- The wall at five: two of four learners get past it somewhat better, two do not. Not settled.
+- Aloud there is still little. Where learners fail they are mostly silent, and the two-to-seven learners who say the fourth word go on to the seventh (64 64 64 59). The question is whether they speak at all, more than what they would say.
+- Possible reason, from the training and not from the view: in three led scenes of ten the parent falls silent partway and stays silent. That teaches silence. Running next: the same without it (`--full`).
