@@ -9,7 +9,7 @@ Still exploring. Later a few of these will be tested again with hypotheses regis
 4. Repetition across different things etches a view; working a thing out once leaves a model. *Untested.*
 
 ## How a view is applied
-5. Activation and operation are separate (Jeff). *Supported: starting is by degrees, but once started the count runs whole, one word to a thing.*
+5. Activation and operation are separate (Jeff). *Supported: starting is by degrees, but once started the count runs whole, one word to a thing.* This is also what sets VA apart from analogy: any overlap can activate either, but they operate differently. Analogy leaves two things side by side; in VA the one thing is seen as the other, and colored by it (7).
 6. Any part of what was etched brings the view on, unbidden: looks, a word, a movement of attention. *Fair: looks and words yes; silent leading only at the places where that was met.*
 7. It colors what it is applied to. *Weak: after "one" a more finger-like thing is expected, but also by learners raised out of step. Nothing yet shows that a thing takes on something from being counted. The thinnest part, and the heart of VA.*
 8. It is coherent, also when wrong. *Fair: errors keep the form and lose the song. Damage is no evidence either way.*
