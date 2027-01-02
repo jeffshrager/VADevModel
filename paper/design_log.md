@@ -556,3 +556,19 @@ As `many4`, except that the parent always says a word for every finger. Never-le
 - The wall at five is lower: led songs' sixth word, pair not met elsewhere, 12 25 38 29 for learners led along two to five.
 - The strongest word is right *less* often than when the parent sometimes stops (26 28 40 22 against 42 58 63 46; 49 54 70 28 against 59 77 75 56). Not understood.
 - Limits: all of this is on blocks; in heaps never-led songs do much worse. Songs fade after the fourth thing. Controls running (`many6`): ten songs led, and always five things, parent never stopping.
+
+### 2027-01-01, evening: controls, parent never falling silent (`results/many6`)
+
+Never-led songs, fourth block, right word said in step, on the same 23 songs for everyone (learners 5-8):
+
+| Led | Right, in step | Mean |
+|---|---|---|
+| Fifty songs, two to seven things | 46 55 67 29 | 49 |
+| Fifty songs, two to five things | 25 26 39 20 | 28 |
+| Fifty songs, always five things | 23 24 29 15 | 23 |
+| **Ten songs, two to seven things** | **7 8 2 2** | **5** |
+
+- **Variety of songs is what matters**: every learner led through fifty is above every one led through ten, now in words said aloud. The ten-song learners had as much leading, and say their led songs perfectly.
+- **Variety in the number of things matters little in itself**: two to five is above always five in all four pairs of learners, but by 2 to 10 points. The larger gain with two to seven may be length, or more of each song being led. The earlier explanation of the wall at five (that five never varied) is not supported.
+- **The form does not need variety.** Exactly one word, on arrival, in 88-100 percent of cases in all groups, also with ten songs, and at the sixth and seventh blocks with always five. So being led gives the form, and variety decides whether a new song can fill it.
+- Not checked: how far the form comes from led scenes with ordinary names, where things are also named in turn.
