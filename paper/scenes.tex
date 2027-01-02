@@ -1,0 +1,16 @@
+% Three scenes, moment by moment. Columns are moments; a filled square is attention arriving, a line is attention resting.
+\begin{tikzpicture}[x=0.62cm,y=0.5cm,font=\footnotesize]
+\newcommand{\arrive}[3]{\fill (#1,#3-0.16) rectangle +(0.32,0.32); \draw[line width=1.1pt] (#1+0.16,#3) -- (#2+0.75,#3);}
+\node[anchor=east] at (-0.3,9) {\textbf{Song}}; \node[anchor=east] at (-0.3,8) {attention}; \node[anchor=east] at (-0.3,7) {words};
+\node[anchor=west,gray] at (-0.1,8) {nothing};
+\foreach \x/\w in {1/one,4/two,6/three,10/four,12/five,15/six,18/seven} \node[anchor=west] at (\x-0.2,7) {\w};
+\node[anchor=east] at (-0.3,5.4) {\textbf{Led along}}; \node[anchor=east] at (-0.3,4.4) {attention}; \node[anchor=east] at (-0.3,3.4) {words};
+\arrive{0}{2}{4.4}\arrive{3}{4}{4.4}\arrive{5}{8}{4.4}\arrive{9}{10}{4.4}\arrive{11}{13}{4.4}
+\foreach \x/\w in {1/one,4/two,6/three,10/four,12/five} \node[anchor=west] at (\x-0.2,3.4) {\w};
+\node[anchor=west,gray] at (14.3,4.4) {fingers};
+\node[anchor=east] at (-0.3,1.8) {\textbf{Test}}; \node[anchor=east] at (-0.3,0.8) {attention}; \node[anchor=east] at (-0.3,-0.2) {words};
+\arrive{0}{1}{0.8}\arrive{2}{4}{0.8}\arrive{5}{11}{0.8}\arrive{12}{14}{0.8}\arrive{15}{16}{0.8}\arrive{17}{19}{0.8}
+\foreach \x/\w in {1/one,3/two,6/three} \node[anchor=west] at (\x-0.2,-0.2) {\w};
+\foreach \x in {13,16,18} \node[anchor=west,blue] at (\x-0.1,-0.2) {\textbf{?}};
+\node[anchor=west,gray] at (20,0.8) {blocks \ldots};
+\end{tikzpicture}

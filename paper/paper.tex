@@ -14,15 +14,14 @@
 % Tentative. Earlier title: Seeing a Row as a Count: Can View Application Develop in a Small Perceptual-Motor Learner?
 \title{A Model of the Development of the Enumerable View:\\ Guided Singing and Counting to Learn and Apply Deep Abstractions}
 \author{Jeff Shrager}
-\date{Draft, stage 3 --- January 1, 2027}
+\date{Draft, stage 4 --- January 1, 2027}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
 \noindent
-People understand new things through what they already know well. In View Application (VA), an abstract body of knowledge, a \emph{view}, colors whatever is at hand, and the thing takes on the view's structure. This is not an occasional feat. It goes on all the time, unnoticed, wherever there is thought. This paper asks how the ability develops. We follow one view from its beginnings: the \emph{enumerable} view, in which things are seen as something that can be counted. We propose that it is built in layers. First comes the sound of the count, learned as a song. Then a caregiver sings or says the count while leading the child's attention along a set of things, such as the fingers of a hand, and the synchrony of the two makes attending to things take on the order of the song. Once etched by practice, this colored way of attending is itself a view, which colors whatever else can be attended to one thing after another. We model this in a small network that learns only to predict what it will see, feel and hear next.
-\todo{Results. The body of the paper still describes an earlier design, in which the view was announced (``this is count''). To be rewritten.}
+People understand new things through what they already know well. In View Application (VA), an abstract body of knowledge, a \emph{view}, colors whatever is at hand, and the thing takes on the view's structure. This is not an occasional feat. It goes on all the time, unnoticed, wherever there is thought. This paper asks how the ability develops. We follow one view from its beginnings: the \emph{enumerable} view, in which things are seen as something that can be counted. We propose that it is built in layers. First comes the sound of the count, learned as a song. Then a caregiver sings or says the count while leading the child's attention along a set of things, such as the fingers of a hand, and the synchrony of the two makes attending to things take on the order of the song. Once etched by practice, this way of attending is itself a view, which colors whatever else can be attended to one thing after another. We model this in a small network that learns only to predict what it will see, feel and hear next. Words that come in step with the movement of attention give the learner a \emph{form}: one word for each thing, as attention reaches it. Learners carry this form from fingers to blocks, and past the largest number of things they were ever led along. Whether a \emph{new} song can fill the form depends on how many songs they were led through. Learners led along their fingers through fifty songs go on, aloud and in step along blocks, with a song they have only ever sung; those led as often through ten do no better than guess. When learners go wrong they mostly keep the form and slip into another song. The errors, in other words, are coherent in the terms of the view. The experiments are exploratory.
 \end{abstract}
 
 \section{Introduction}
@@ -35,7 +34,9 @@ The original account was explicit that it did not say where views come from \cit
 
 We take up one view, which we call the \emph{enumerable} view. To have it is to see things as something one could count. A child hears the count as a song long before it means anything. Later a parent takes the child's hand and says the same words while touching the fingers one after another. The words and the movement of attention arrive together, again and again. We suggest that this synchrony is what matters. It gives attending to one thing after another the color of the song, and with enough practice that coloring becomes a fixed part of how the child attends to anything of the kind: blocks, stairs, beads. Nobody need say that the blocks \emph{are} a count.
 
-We model this in a small network with these streams of experience and no mechanism for VA, trained only to predict what comes next. We ask what it must live through for the view to form, and how far the view then reaches. This is not a study of how number is learned. Number is our example because it lies near the border between what is almost perceptual and what can be talked about, so that a view can be followed from the one to the other.
+We model this in a small network with these streams of experience and no mechanism for VA, trained only to predict what comes next. We ask what it must live through for the view to form, and how far the view then reaches. Three things emerge. Synchrony between words and attention is what gives the view its order and timing. The form of the view, one word for each thing, spreads easily. And how far the view comes loose from the particular songs it was learned with depends on how many of them there were: what varies drops out, and what stays the same becomes the view.
+
+This is not a study of how number is learned. Number is our example because it lies near the border between what is almost perceptual and what can be talked about, so that a view can be followed from the one to the other. Nothing here bears on whether the learner knows how many things there are.
 
 \section{Background}
 
@@ -75,17 +76,15 @@ Several other accounts of thinking describe one body of knowledge being used to 
 
 \subsection{What we borrow from number}
 
-This is not a paper about learning number. By the time it is tested, our learner knows the count list, can start it from any point, knows what comes next and what came before, and can count a series of sounds. We ask whether it can take that knowledge somewhere it has not been. Counting is a good first view for this purpose because it is simple, has clear consequences that can be tested, and shares a little of its vocabulary, but only a little, with the way a row is known. Still, the long study of how children come by number bears on our design, and it is as well to say what we take from it and what we do not claim.
+This is not a paper about learning number. We ask how a way of attending, learned in one place, comes to color others. Counting is a good first view for this purpose because it is simple, begins early, and is taught by someone who leads the child through it. Still, the long study of how children come by number bears on our design, and it is as well to say what we take from it and what we do not claim.
 
 It is agreed that the count list and the understanding of number are different achievements, and that the list tends to come first. The list itself develops through several levels \cite{fuson1988}. At first it can only be recited from ``one.'' Later it can be entered at any word, then used to count a given number of steps from any word, and finally run as easily backwards as forwards. This takes years, and practice as well as maturation: Fuson points out that many adults cannot start ``do, re, mi'' from an arbitrary note. Children can recite, and even point and count, well before they grasp that counting tells how many. They work out the meaning of ``one,'' then ``two,'' then ``three,'' over many months, and then seem to grasp the rest together \cite{wynn1990,wynn1992,piantadosi2012}. What lies behind this last step is disputed. Gelman and Gallistel held that principles of counting are present from the start and guide the learning of the words \cite{gelmangallistel1978}. Carey holds that they are constructed \cite{carey2009}: the child first learns the list as a placeholder, whose words mean nothing beyond their order, and works out separately what the first three or four of them say about small sets. The child must then ``notice an analogy between next in the numeral list and next in the series of models'' of sets, each made from the last by adding one thing \cite[p.~327]{carey2009}. Rips and his colleagues have objected that such a step cannot get the child to the natural numbers without assuming what it sets out to explain \cite{rips2008}, and Piantadosi and his colleagues have replied with a working model in which it does, given the right elementary operations \cite{piantadosi2012}. \check{There is also evidence that children who pass the usual test of counting still lack a general grasp of how each number relates to the next} \cite{davidson2012}.
 
 Closer to our question is work on how children put counting to use once they have it. Faced with a simple sum, a preschooler may count on fingers, count from the larger number, or just remember the answer, and chooses among these in ways that suit the difficulty of the problem \cite{sieglershrager1984}. Children also discover new ways of using counting, often without having failed with the old ones, and at first apply them only narrowly \cite{shragersiegler1998}. How far such discoveries depend on deliberate reflection and how far on learned association has been debated, and one proposal is that the two compete \cite{crowley1997}. These studies concern what to do with a known skill in a setting where it plainly belongs. Ours concerns taking it to one where that has yet to be seen.
 
-A second line of work ties number to space and movement. The proposal closest to ours is that of Case and Okamoto \cite{caseokamoto1996}. Four-year-olds can count, and can say which of two groups has more, but are at chance when asked whether 4 or 5 is bigger. By about six, on this account, the two abilities have merged into a mental number line, which then becomes ``a sort of lens through which children view the world'' \cite[p.~8]{caseokamoto1996}, one that they use to build models of time, space, and musical tonality. That is very much what we mean by a view. The monograph describes the structures and tests how widely they apply; our question is what experience enables a learner to look through such a lens at something new. \check{Children's placing of numbers on a line becomes more even with age} \cite{siegleropfer2003}, and \check{playing board games with numbered squares in a row improves young children's knowledge of number} \cite{sieglerramani2008}. Lakoff and N\'u\~nez argue that arithmetic is understood through metaphors drawn from bodily experience, among them collecting objects and moving along a path \cite{lakoffnunez2000}. In our terms, each of these describes number being joined to a row. The last three run in the other direction from our experiment, however: in them, space helps the child understand number, whereas here, as for Case and Okamoto's older children, number is what is known, and it is the row that is to be understood anew.
+A second line of work ties number to space and movement. The proposal closest to ours is that of Case and Okamoto \cite{caseokamoto1996}. Four-year-olds can count, and can say which of two groups has more, but are at chance when asked whether 4 or 5 is bigger. By about six, on this account, the two abilities have merged into a mental number line, which then becomes ``a sort of lens through which children view the world'' \cite[p.~8]{caseokamoto1996}, one that they use to build models of time, space, and musical tonality. That is very much what we mean by a view. The monograph describes the structures and tests how widely they apply; our question is what experience enables a learner to look through such a lens at something new. \check{Children's placing of numbers on a line becomes more even with age} \cite{siegleropfer2003}, and \check{playing board games with numbered squares in a row improves young children's knowledge of number} \cite{sieglerramani2008}. Lakoff and N\'u\~nez argue that arithmetic is understood through metaphors drawn from bodily experience, among them collecting objects and moving along a path \cite{lakoffnunez2000}. In our terms, each of these describes number being joined to a row of things. We look at an earlier joining, of the sound of the list to the movement of attention.
 
-Seen from the side of VA, several of these accounts have a familiar shape. Two bodies of knowledge, each already in place, are brought into line, and one is reorganized. Carey's step in particular turns on an alignment between two kinds of ``next,'' as ours does. She speaks of the child noticing an analogy, but noticing one is not yet making one, and what she says follows is closer to VA: the child concludes something new about every word in the list, and the list comes to represent number. It is possible that children's discovery of number is itself a case of VA. We do not test that here. Nor do we claim that our learner understands number as an adult does. It is never asked how many things there are, and its numbers have no meaning beyond their order and distance in the list. In Carey's terms they are still placeholders. In Fuson's terms its list is well developed, since it is taught from the outset to start anywhere, to go both ways, and to answer questions such as ``two after three.'' What it knows is a sequence, and what we test is whether a row can become one.
-
-Networks have been taught to count before, by pointing to each item while saying the next number \cite{fang2018} and by learning several counting tasks from demonstration \cite{sabathiel2020}. These models are trained on counting objects. Our central condition differs in that no row is ever counted before the test.
+Seen from the side of VA, several of these accounts have a familiar shape. Two bodies of knowledge, each already in place, are brought into line, and one is reorganized. Carey's step in particular turns on an alignment between two kinds of ``next.'' She speaks of the child noticing an analogy, but noticing one is not yet making one, and what she says follows is closer to VA: the child concludes something new about every word in the list, and the list comes to represent number. It is possible that children's discovery of number is itself a case of VA. We do not test that here. Our learner is never asked how many things there are, and its numbers have no meaning beyond their order. In Carey's terms they are still placeholders, and in Fuson's its list is at the first level, a song sung from the beginning. What we ask is how such a song comes to be something that things can be seen through.
 
 \subsection{When does a model become a view?}
 \label{sec:modelview}
@@ -94,9 +93,9 @@ Applying a view to a thing produces a model of that thing: this dictionary as a 
 
 Infants offer a case in which the two can be told apart. At four and a half months they respond with surprise when a tall object disappears behind something too short to hide it, but not when it disappears inside something too short, although the principle is the same; that takes until about seven and a half months \cite{hesposbaillargeon2001}. For a cover lowered over the object it takes until about twelve \cite{baillargeon2004}. In our terms, height is at first part of the infants' model of one thing hiding another. It is not yet a view that they can bring to other events. Baillargeon's own account does not speak of views. Infants build a representation of each event as it happens, sort events into categories, and learn for each category separately which variables to include \cite{baillargeon2004}.
 
-What is known of how infants get past this is suggestive in two ways. The first is that it can happen at once. Eight-month-olds who saw a short cover stand in front of an object, where they do attend to height, then noticed that something was wrong when the same cover was lowered over a tall object and hid it completely, some four months before they otherwise would \cite{wangbaillargeon2005}. One showing was enough, and only an event in which they already took account of height would do. It is as though they had been reminded: this is that thing we just saw. Nothing general needs to have been abstracted beforehand for this to work, since using the earlier model in the new case may itself be what separates its structure from its particulars. There is a plainer reading. The cover was the same in both events, so the infants may only have kept in mind what they had just noted about it. Telling these apart would need a second event with new objects. The second is that infants can be taught. At about nine months they learned to attend to height in covering events from a few pairs of examples, but only if the examples showed contrasting outcomes, and the conditions and the reason for them could be seen \cite{wangbaillargeon2008}. The effect was still there a day later \cite{baillargeon2004}. Our learners, likewise, meet changes that alter a count beside changes that do not.
+What is known of how infants get past this is suggestive in two ways. The first is that it can happen at once. Eight-month-olds who saw a short cover stand in front of an object, where they do attend to height, then noticed that something was wrong when the same cover was lowered over a tall object and hid it completely, some four months before they otherwise would \cite{wangbaillargeon2005}. One showing was enough, and only an event in which they already took account of height would do. It is as though they had been reminded: this is that thing we just saw. Nothing general needs to have been abstracted beforehand for this to work, since using the earlier model in the new case may itself be what separates its structure from its particulars. There is a plainer reading. The cover was the same in both events, so the infants may only have kept in mind what they had just noted about it. Telling these apart would need a second event with new objects. The second is that infants can be taught. At about nine months they learned to attend to height in covering events from a few pairs of examples, but only if the examples showed contrasting outcomes, and the conditions and the reason for them could be seen \cite{wangbaillargeon2008}. The effect was still there a day later \cite{baillargeon2004}.
 
-These infants have as yet little or no language. Nobody could have told them that the one thing \emph{is} the other, and when they do get across, they do so without being told. That bears on VA in two ways. Their failures are no evidence against the idea that language helps, though they do not test it. And their successes are a reminder that applying a view does not in general wait for an announcement. VA is implicit, and as common as the use of concepts itself. The announced views of the present study are a simplification of it.
+These infants have as yet little or no language. Nobody could have told them that the one thing \emph{is} the other, and when they do get across, they do so without being told. That bears on VA in two ways. Their failures are no evidence against the idea that language helps, though they do not test it. And their successes are a reminder that applying a view does not in general wait for an announcement. VA is implicit, and as common as the use of concepts itself.
 
 Something everyone has experienced shows the same thing on a small scale. ``I was on vacation and found a bug in my hotel room'' and ``I was giving a talk at the CIA and found a bug in my hotel room'' end in the same words, yet the two bugs have nothing in common. No one decides how to take the word. This is ordinarily described as the priming of one meaning of the word, the microphone or the insect. We would put it the other way around. What is active is an abstraction, of spying in the one case and of vermin in the other, and it colors the understanding of the whole setting: the room, the visit, the people, and what is likely to happen next. The word is only the place where this is easily measured. \check{Experiments suggest that both senses of such a word are at first active, whatever the setting, and that only one remains a moment later} \cite{swinney1979}, as one would expect if several views can color a thing at once and the setting strengthens one of them.
 
@@ -104,225 +103,120 @@ Much more than a word is settled, then. At the CIA the bug was planted by someon
 
 If some views are acquired so early, they may also differ in kind from later ones. A developing cortex does not stay equally plastic everywhere. In one simulation, a wave of plasticity passing over a simple cortical array led the regions that developed later to take on more complex functions \cite{shragerjohnson1996}. A view etched in early would be there whenever anything else is going on. It need not be something that all else must pass through. We think of it instead as coloring whatever is being processed, strongly or faintly, according to how well the present situation fits the situation in which the view was formed. Nothing would have to reach for it, and several views could color the same thing at once. The first of these, such as the detection of vertical and horizontal edges, are easy to describe. Later ones, which combine what several regions supply, need not correspond to anything we have a word for. Number is unusual in lying near the border: low enough to be shared with infants, yet something we can talk about. That is a reason for studying VA with it, although this is not a study of how number is learned. The learner described here is equally plastic throughout, and we leave the role of a developmental wave to later work.
 
-\subsection{Reorganization in networks}
+\subsection{What has been modelled}
+\label{sec:models}
 
-What VA requires of a network is thus a reorganization of what it already knows, prompted by very little. There is some reason to think this is possible. \check{A single new fact can lead both people and networks to join two known orderings into one} \cite{nelli2023}. There is also reason for caution, since transformers given neighbouring pairs in context tend to match and copy instead of inferring the whole order, unless they were pretrained on structured tasks \cite{geerts2025}. Our learner is trained only to predict what comes next, a starting point it shares with joint-embedding predictive architectures (JEPA), which learn without labels by predicting the missing parts of an image or video \cite{assran2023}. Garrido et al.\ ask of such models a question close to ours: whether an ability that was not built in can emerge from prediction. They report that some intuitive physics, such as object permanence, does emerge when a model predicts its own learned representation of a video, but much less when it predicts the pixels \cite{garrido2025}. Our learner is of the second kind, in that it predicts the input itself. Whether that matters in a world as simple as ours is open.
+Learning to count has been modelled several times, and most of the ingredients used here have appeared before. Robots have been taught to count with the help of pointing \cite{rucinski2012,pecyna2022}. One of them first learned to point and to recite from one to ten, and was then trained to count what it saw \cite{pecyna2022}. Another learned number words together with the positions of its fingers, which built a first representation of number quickly when the words came in order \cite{delacruz2014}. A recurrent network with attention learned to point to each item in turn and say the next number \cite{fang2018}. In the model perhaps closest to ours, a single network watched a teacher demonstrate several counting tasks, predicting what the teacher would do, and found counting objects easier if it had first learned to recite or to touch each object once \cite{sabathiel2020}. These models are trained to count, with the one list that there is, and ask how well and by what stages they come to do it. Ours is not primarily a model of counting. We ask what remains of being led through a count when the list is changed, or the things are.
 
-\subsection{What this means for the present design}
+Such transfer should not be taken for granted. Transformers that are taught the whole number list, and also taught to count small sets, recite the list perfectly and still count poorly beyond the sizes they have met \cite{changbisk2025}. Transformers given neighbouring pairs in context tend to match and copy instead of inferring the whole order, unless they were pretrained on structured tasks \cite{geerts2025}. \check{There are cases in which a single new fact leads both people and networks to join two known orderings into one} \cite{nelli2023}.
 
-The two problems of 1989 give a way to read our experiment. The paradox of recognition is set aside in this first study, because the caregiver chooses the view and announces it. The learner need not discover that a row can be counted; it is told so, or shown. The problem returns in full if we ask the learner to count unprompted. Setting it aside costs us little that is particular to VA, if noticing is a step that VA shares with analogy. What our tests examine is what comes after. The framework alignment problem, by contrast, is exactly what is tested. The learner knows the row as looks, names, and movements to left and right. It knows the count as an order of number words. To see the one as the other it must find what they have in common, and we can say in advance what there is to find. One candidate is language: ``next'' and ``previous'' are used of both. The other is experience: both are gone through one step at a time, in order, though only the row involves movement through space. The conditions are designed to tell these apart. If shared words do the work, then giving the count list its own words for ``next'' and ``previous'' should prevent transfer. If the learner still succeeds, it must have found the correspondence in something other than words, which is what the perceptual account would lead us to expect. The learner is also a fair setting for that account in another respect. Its only task is to predict what comes next in every stream from all of them together, and what it must acquire in order to do so, procedures by which looks, movements, words and the attention of another person inform one another, is much what the 1990 paper meant by coordination.
+One thing that is known to help is variety. G\'omez found that 18-month-olds, and adults, picked up a relation between the first and last parts of a string of three only when the part in between was drawn from the largest pool \cite{gomez2002}. What stayed the same stood out when what lay around it kept changing. In transformers, the ability to solve a new task from a few examples appears only when the tasks met in training are diverse enough; below a threshold, the network falls back on the tasks it already knows \cite{raventos2023}. Our results belong with these. We have not found a model in which the list itself is varied, or which follows a way of attending to sequences that were never met with things, though our search has been short.
 
-\todo{Views as a family: next-to, named sequence, numbered sequence, number line, grid. Include structural forms \cite{kemp2008} and number-line development \cite{siegleropfer2003,sieglerramani2008}.}
+Our learner is trained only to predict what comes next, a starting point it shares with joint-embedding predictive architectures (JEPA), which learn without labels by predicting the missing parts of an image or video \cite{assran2023}. Garrido et al.\ ask of such models whether an ability that was not built in can emerge from prediction, and report that some intuitive physics does when a model predicts its own learned representation of a video, but much less when it predicts the pixels \cite{garrido2025}. Our learner predicts the input itself.
 
-\section{When has the view developed?}
-\label{sec:criteria}
+\section{The model}
 
-\todo{This section and the next belong to the earlier design, with its announced view and all-or-nothing tests. In the new one the question is how strongly things are colored, by what, and after what experience.}
+\subsection{The world}
 
-We say the learner has applied the count view to a row only if it passes three tests together. The first is \emph{distance}: ``three after dax'' must be answered correctly for the same row and the same object, whichever end the row is counted from. The second is \emph{reversal}: when the same row is counted from the other end, an object's number must change accordingly. The third is \emph{unasked change}: when an object is removed from a counted row, the numbers beyond it must shift, although no one has said so and this never happens to a counted row in training.
-
-The third test is fair only if the learner already knows two other things. It must know what a removal does to a row, namely that the neighbours of the missing object become neighbours of each other. It must also know that counts change when something is taken away. A view can carry over to the row only what the learner knows of the schema, so a learner that had never met a changing count would have no reason to renumber the row, however well it had applied the view. The first pilot learners lacked both kinds of knowledge (Section~\ref{sec:countpilot}). In the main experiment, learners will therefore meet rows with and without removals while learning language, and one group will also learn, from things that are not in a row, that taking one away changes the numbers of those after it.
-
-Old facts must also survive: what is next to what should not change when the row is counted. Other tests cover rows longer than any counted in training, a view given before the row is seen, a second row that is not counted, and the word ``count'' alone in place of ``this is count.''
-
-\section{The course of the experiment}
-
-Figure~\ref{fig:phases} shows the proposed phases. The learner first has rows and counting as separate things. It is then given a new row and told, or shown, that this is a count. The question is what it does with that. Eventually we want to know whether it comes to apply the view with no one suggesting it.
+Time runs in moments. At each moment the learner receives what it sees, how its attention has just moved, one word or silence, and where the caregiver is attending. We call the caregiver the parent. The parent \emph{leads}: the child's attention is brought to one thing, rests there for two to four moments, and is then led on to the next. A thing is seen only while it is attended to. There are three kinds of scene (Figure~\ref{fig:scenes}).
 
 \begin{figure}[ht]
 \centering
-\input{phases}
-\caption{The phases, with the question each one answers on the right. A learner follows either 2a or 2b, according to its condition. The controls are variants of 2b (Table~\ref{tab:conditions}); the learner that gets no separate language stage skips phase 1 and meets the same experience mixed together. This paper covers phases 1 to 3.}
-\label{fig:phases}
+\input{scenes}
+\caption{Parts of three scenes, one column to a moment. A square is attention arriving at a thing, and the line after it is attention resting there. In a \emph{song} nothing is attended to. When the child is \emph{led along} its fingers, each word comes in the moment after attention arrives. In the \emph{test} the parent says three words in step along blocks, waits, and then leads on in silence, while the learner says whatever it expects to hear. Number words are shown for ease of reading. In the main experiments a song is an arbitrary order of words.}
+\label{fig:scenes}
 \end{figure}
 
-Phases 3 and 4 differ in who chooses the view. In phase 3 the caregiver does, and the learner must work out what follows. In phase 4 the learner must also find the view, which is closer to what people do when they meet an unfamiliar device. Phase 4 is also closest to VA as we believe it ordinarily occurs, with nothing to announce it (Section~\ref{sec:modelview}), and it is where this work is headed. The announced views of phase 3 are a first step: if a learner cannot work out what follows from a view it has been given, there is no point in asking whether it can find one. There are at least two ways a learner could get to phase 4. It could learn to prompt itself, asking ``is this a count?'' as a deliberate, metacognitive skill. Or applying the view could become automatic with practice, as the caregiver's prompts are gradually withdrawn. We favour the second, which is also truer to the original account, in which applying a view takes no deliberation \cite{shrager1987}. The two need not exclude each other: in children's discovery of arithmetic strategies, metacognitive and associative processes have been modelled as competing for control \cite{crowley1997}. \todo{Design phase 4. The test must look at what the learner does unasked, since a question about number itself suggests counting. It must also include things that should not be counted, so that a habit of always counting does not pass.}
+\paragraph{Songs.} Words are heard in a fixed order, with nothing seen and attention led nowhere. This is the sound of the sequence alone.
 
-\section{The world}
+\paragraph{Being led along.} The parent leads attention along the fingers of a hand, always in one direction, and says the words of a song. When the two are \emph{in step}, each word comes in the moment after attention arrives at a finger.
 
-A scene is a row of five to twelve objects, each with a new random appearance and a new name, so every row must be learned within its scene. Each moment carries four streams (Table~\ref{tab:streams}). The row is seen as two overlapping fragments, each walked in its own direction, and must be assembled.
+\paragraph{Other things.} Attention is also led along other lines of things, and from place to place in loose heaps, in the same way. Half the time nothing is said. Otherwise each thing is given an ordinary name, one that has nothing to do with any song and is chosen afresh for the scene.
 
-\paragraph{What a moment contains.} An object's appearance is a vector of 16 numbers drawn from a standard normal distribution. It varies slightly from glance to glance (noise with standard deviation 0.05), and is all zeros when nothing is in view. The motor stream takes one of eleven values: none, a short or a long step to the left or right, jump, follow (moving with the caregiver to something that has no left or right), move to another row, hear a sound, see something removed, or see things moved. The last three are happenings and not movements, but share the stream. Neighbouring objects are one place apart or, a third of the time, further, and a long step means any distance beyond one place. The joint-attention stream says that the caregiver is attending to nothing in particular, sweeping over the whole scene, or attending to a place up to three steps left or right of the learner's gaze. In practice the offset is never more than one step.
+What a thing looks like is a pattern of 16 numbers. All fingers share a part of their look, and so do all things of one kind of line; the things in a heap share nothing. To this are added a pattern common to the scene and one that belongs to the single thing, so that no two hands, and no two fingers, look the same. Looks therefore tell the learner that it is attending to a finger, but not which one. In early trials in which each finger had a look of its own, the learner attached the words to the looks, and no order was carried over to anything else.
 
-\paragraph{Vocabulary.} There are 43 words and silence: the numerals 1--12; 16 names, assigned afresh in each scene; ``this,'' ``is,'' ``row,'' ``count,'' ``start,'' ``more''; the relations ``next,'' ``previous,'' ``next to,'' ``before,'' ``after''; and second versions of ``next,'' ``previous,'' ``before'' and ``after'' used only in the split-words condition. There are no negatives.\footnote{An obvious control would be to say ``this is not count'' and see whether the row is left alone, but the result would be hard to read. Even in a young child, \check{a negative may prime the very thing it denies}: to be told that this is not a count is still to be made to think of counting. Negatives also get in the way of learning. In pilot work some naming questions took the form ``this is not \ldots'' and were answered with the name of another object. An object was thus followed by a wrong name, chosen at random, which worked against learning the right one. We removed them.} Words are arbitrary symbols to the learner. Even the numerals carry no built-in order.
+\subsection{The learner}
 
-\begin{table}[ht]
-\centering
-\begin{tabular}{@{}lll@{}}
-\toprule
-Stream & Content & Contribution \\ \midrule
-Perception & The one object in view & What things look like \\
-Motor & The learner's own last movement & Direction along a row \\
-Language & One word, or silence & Names, numbers, relations \\
-Joint attention & Where the caregiver is attending & What a word refers to \\
-\bottomrule
-\end{tabular}
-\caption{The four streams.}
-\label{tab:streams}
-\end{table}
+The learner is a small causal transformer with two layers, four attention heads per layer, 64 units, and about 114,000 weights. The streams of each moment are mapped to 64 units and added together, with a learned code for the moment's place in the scene, and a separate output predicts the next moment of each stream. The loss is the cross-entropy for the next word, plus one tenth of the loss for each other stream. Nothing in the learner refers to songs, things, counting or views. It gets no reward and is never asked anything. Each training step uses 64 new scenes, with AdamW at a learning rate of 0.001, rising over the first 200 steps and falling towards the end, a weight decay of 0.01, and gradients clipped to norm 1. Each learner has its own starting weights and its own stream of experience.
 
-\paragraph{Joint attention.} A word names what the \emph{caregiver} is attending to. While a row is explored, this is often the neighbour of the object the learner is looking at.
+\subsection{The test}
 
-\paragraph{Relational language.} ``Next'' depends on which way the caregiver is going, not on left or right. The caregiver looks at one object (``this''), moves to its neighbour (``next''), and the learner follows, feeling its own movement.
+The parent leads attention along a line of blocks, which look like nothing the learner has met, and says the first three words of a song, one for each block, in step. The parent waits at the third block and then leads on without a word. From there the learner speaks for itself: at each moment it says a word if it expects that word more than silence or any other word, and it hears what it has said. We count an answer as right only if the word is the next one in the song, is said in the moment after attention arrives at the next block, and is the only word said while attention is there. In a second version the things are in a heap.
 
-\paragraph{How a view is signalled.} It is either \emph{stated} (``this is count,'' then ``start,'' looking at one end) or only \emph{shown} (``one,'' ``two,'' while looking at the first two objects). ``Is'' is learned from ordinary naming (``this is dax''), so it can apply any view. The two signals carry different information. The shown signal includes a movement from the first object to the second, so the learner feels which way the count runs. The stated signal gives only the starting end, and the direction must be worked out from the row.
+\subsection{The character of the experiments}
 
-\paragraph{An example.} Table~\ref{tab:trace} shows everything the learner receives in one short test scene. The row is seen in two pieces, and at moment 2 the caregiver names an object the learner is not looking at. No one ever says what order the objects are in, that the row has five of them, or what number any of them has. To answer, the learner must join the two pieces, find the starting end, and count back from the object named. Similar traces of every kind of training scene, and of the main tests, are in the repository (\texttt{traces/scenes.md}). They are printed by the code that generates the learner's experience (\texttt{row\_trace.py}).
-
-\input{trace_example}
-
-\paragraph{What a letter stands for.} The learner receives no letters and no pictures. Figure~\ref{fig:looks} shows what it actually gets when it looks at the objects in Table~\ref{tab:trace}. An object is an arbitrary pattern of 16 numbers, with no shape, colour or other property that could hint at its name, place or number. Objects C and D are each seen twice, and the two glances are nearly but not exactly the same, so the learner must recognise the object from the pattern. Inside the learner, the 16 numbers are mapped by learned weights to 128 units and added to the codes for the movement, the word and the caregiver's attention at that moment.
-
-\begin{figure}[ht]
-\centering
-\includegraphics{looks}
-\caption{What the learner sees at the first seven moments of Table~\ref{tab:trace}. Each row is one glance: 16 numbers, coloured here from blue (negative) to red (positive) to make patterns easier to compare. Moments 1 and 6 are two glances at the same object, D, and moments 2 and 7 at C.}
-\label{fig:looks}
-\end{figure}
-
-\paragraph{Questions.} The caregiver asks a question in words and then supplies the answer. Nothing is in view during a question about a row or a count, so the learner cannot step along the row to find the answer. Some naming questions keep the object in view.
-
-\section{The learner}
-
-The learner is a small causal transformer (4 layers, 128 units, about 820,000 parameters) trained only to predict the next moment in every stream. It has four attention heads per layer and a learned code for each moment's place in the sequence, up to 48 moments. The four streams are each mapped to 128 units and added together, and a separate output predicts the next moment of each stream. The loss is the cross-entropy for the next word, plus one tenth of the loss for each other stream. Nothing in it refers to rows, counts, or views. The learner receives no reward and no separate training signal for questions: an answer is simply the next word. Learning rates are uniform across layers. The developmental wave of plasticity studied by Shrager and Johnson \cite{shragerjohnson1996} is left for later work.
-
-\paragraph{Training.} Each step uses 64 new scenes, and no scene is stored or repeated. We use AdamW (learning rate 0.001, weight decay 0.01, gradients clipped to norm 1), with a 200-step warm-up. \todo{Number of steps, learning-rate schedule, and final size of the learner, once the pilot is passed.}
-
-\section{Experience and conditions}
-
-The learner first acquires language: naming, exploring rows, and relational words, with no numbers. It then also hears the count list recited and hears sounds being counted. Conditions differ in what else it experiences (Table~\ref{tab:conditions}).
-
-\begin{table}[ht]
-\centering
-\begin{tabular}{@{}lp{0.36\textwidth}p{0.38\textwidth}@{}}
-\toprule
-Condition & Experience & Question \\ \midrule
-Events & Counts sounds and loose objects, never a row & Does VA arise without being shown? \\
-Events, split words & The same, with different words for ``next'' in the count list & Do shared words carry the view? \\
-Rows & Also counts rows of 5, 6, 8, 9 and 10 objects & Does practised VA extend to 7, 11 and 12? \\
-Rows, still & Rows, but loose objects are only moved or looked at again, never taken away & Is a changing count carried over to rows? \\
-Scrambled & Rows, numbered in random order after the first object & Control: same words, no usable view \\
-Mixed language & Rows, no separate language stage & Must language come first? \\
-One kind removed & Rows, with motor, joint attention, or recitation scrambled & Which combinations matter? \\
-\bottomrule
-\end{tabular}
-\caption{Conditions.}
-\label{tab:conditions}
-\end{table}
-
-\paragraph{Language.} Scenes are of two kinds. In \emph{naming} scenes, three to six loose objects are shown and named, then named again on request. In \emph{row} scenes, the learner explores a row, is shown ``this'' and ``next,'' and is asked about neighbours and names. Some row scenes contain a second row. No numerals are heard. Row scenes come equally often in three levels of difficulty: in the easiest the row is seen in one walk from end to end, and in the easier two every object is named while it is in view. In the easiest the objects are evenly spaced. At the harder two levels a third of the single rows lose an object, and another third are spread out or squeezed together: every step becomes long, or every step short. Half the time the learner then sees three neighbouring objects again, including those on either side of the gap if there is one. A long step may thus mean that something is missing, that the row was spread, or nothing at all; only the objects met along the way tell which. After a removal, the first question is about the two objects on either side of the gap half the time. \todo{How often ``next'' is shown, and the rule for ending the stage, once settled.}
-
-\paragraph{Reciting.} A stretch of five to nine numbers from the count list, starting anywhere from 1 to 7 and stopping at 12, followed by seven questions such as ``next, four,'' ``three, two, more,'' and ``two after three.'' No objects appear.
-
-\paragraph{Counting sounds.} Five to twelve sounds are heard and named in order. The view is stated or shown equally often, before the sounds in 40\% of scenes and after them otherwise. When there are more than five sounds the count may start at the first, second or third, so that ``start'' carries information. Five questions follow, about numbers (45\%), distances (40\%) and neighbours (15\%).
-
-\paragraph{Counting loose objects.} Five to twelve objects that are not in a row are laid out one at a time, named, and counted in that order, with the same five questions. In three of four scenes something then happens, either before the count is given or after up to two of the questions. One object is taken away, and the answers that follow are those for the objects left; or the objects are moved; or one of them is looked at again. The last two change no number. This is the only place where a learner can find out that the numbers in a count change, and what does not change them. In the \emph{rows, still} group only the last two ever happen.
-
-\paragraph{Counting rows.} The same questions about a row of 5, 6, 8, 9 or 10 objects. The view always comes after the row has been explored, and nothing is ever removed. Views given early, counted rows of 7, 11 or 12, and any change to a counted row therefore appear only in the tests. The learner has met rows of every one of these lengths while learning language, and has counted sounds up to twelve; what is new about a row of 7 or 11 is only that it is counted. No question about a longer row asks for a number above ten, the largest ever said of an object in a row, so a word never heard in that use cannot explain a failure.
-
-\paragraph{Proportions.} After the language stage, language scenes continue as 30\% of experience. Reciting is 10.5\%. In the conditions with counted rows, sounds are 10.5\%, loose objects 17.5\% and counted rows 31.5\%; in the two events conditions, sounds are 22\% and loose objects 37\%. The events learners therefore have more practice in counting other things, which should favour them if it matters at all.
-
-\paragraph{Controls.} In the scrambled condition the count starts at one end of the row, as usual, but the objects after the first are numbered in random order. ``Next'' and ``previous'' still follow the row itself, so this condition does not teach a wrong meaning for them. In the no-recitation condition, the numbers recited and the answers to questions about them are random. Numerals are still heard in order when sounds and rows are counted, so this condition removes practice in reciting, not the count list.
-
-\section{Testing}
-
-Table~\ref{tab:tests} lists the tests. Every item is a new scene, and only the last question is scored. It is also the only question about the count, so nothing in the item itself gives the answer away. The answer is the single word the learner rates most likely, out of the whole vocabulary. Number questions ask only about positions from three up, because one and two are spoken aloud in the shown signal. Each count test is run with both signals, except the wording test, which varies the stated one.
-
-\begin{table}[ht]
-\centering
-\begin{tabular}{@{}lp{0.72\textwidth}@{}}
-\toprule
-Test & What is asked \\ \midrule
-Position & What number is this object? \\
-Distance* & What is $d$ after (or before) this object, $d \geq 2$? The same row is counted from each end, and there is an object at that distance on both sides. Both answers must be right. \\
-Reversal* & What number is this object, with the same row counted from each end? Never the middle object. Both answers must be right. \\
-Unasked change* & An object within the count is removed. What number is an object beyond it? We also record how often the old number is given. \\
-Unasked change, gap crossed & The same, after the learner has seen the row again on both sides of the gap. \\
-Irrelevant change & The counted row is spread or squeezed; or one of its objects is looked at again; or an object that was never in it is taken away. No number should change. \\
-Removal first & The same, but the object is removed before the view is given. \\
-Unaffected by change & The same as unasked change, for an object before the one removed. \\
-Row length & Position and the three key tests, scored separately for practised lengths, the length in between (7), and longer rows (11 and 12). \\
-Early view & Position and distance, with the view given before the row is seen. \\
-Old facts & What is next to this object, once the row is counted? \\
-Scope & Two rows, one counted. Does the learner expect a number for an object in the other? \\
-Wording & ``Count'' alone. \\
-\bottomrule
-\end{tabular}
-\caption{Tests of the count view. An asterisk marks the three that must be passed together.}
-\label{tab:tests}
-\end{table}
-
-\paragraph{Ordinary skills.} A failure on these tests means little if the learner lacks the skills they draw on. We therefore also test naming, delayed naming, ``next'' and ``previous,'' ``next to,'' reciting, and counting sounds, and interpret the count tests only for learners that have them. ``Next'' and ``previous'' must be scored on objects with a neighbour on each side. An object at the end of a row has only one neighbour, so a learner with no sense of direction can still answer correctly. \todo{State the level required for each skill.}
-
-\paragraph{Replicates.} Each replicate has its own starting network and its own stream of experience. Test items are fixed within a replicate and shared across conditions. Learners are tested on 300 items per test at regular points during training and on 1,000 new items at the end. Replicates used in pilot work are not used in the main experiment.
-
-\todo{Say exactly what counts as passing: how far above the best shortcut, on how many replicates. This must be fixed with the predictions, before the main runs.}
-
-\section{Checking the tests}
-
-We checked the tests with scripted solvers that read only what the learner receives (Table~\ref{tab:solvers}). An ideal observer must pass every test, and no solver lacking part of the view may pass the three key tests together.
-
-\begin{table}[ht]
-\centering
-\begin{tabular}{@{}lcccc@{}}
-\toprule
-Solver & Position & Distance & Reversal & Unasked change \\ \midrule
-Ideal observer & 1.00 & 1.00 & 1.00 & 1.00 \\
-Guessing & 0.25 & 0.04 & 0.04 & 0.24 \\
-Neighbours, no direction or number & 0.25 & 0.00 & 0.04 & 0.24 \\
-Count list only & 0.25 & 0.04 & 0.04 & 0.24 \\
-Direction, no number & 0.25 & 0.00 & 0.04 & 0.24 \\
-Row and number, no direction & 0.58 & 0.23 & 0.26 & 0.55 \\
-Copies the last word of the right kind & 0.25 & 0.00 & 0.04 & 0.24 \\
-Ideal, but ignores removal & 1.00 & 1.00 & 1.00 & 0.00 \\
-\bottomrule
-\end{tabular}
-\caption{Proportion correct for scripted solvers, stated signal, 1,500 items per cell. Distance and reversal require correct answers for the row counted from both ends.}
-\label{tab:solvers}
-\end{table}
-
-This check mattered, and our first version of it was incomplete. An earlier distance test asked about a row counted from one end only. During the pilot we added a solver that knows the row and the meaning of ``three,'' but not which way the count runs. It scored 93\% on that test, because in a short row usually only one object is that far away. A pilot learner scored 50\% on that test and essentially zero on the corrected one, which asks about both ends.
-
-\paragraph{Changes made during pilot work.} The language scenes were revised several times because pilot learners failed to acquire ordinary skills. In the first version, for example, an object always vanished before its name was asked for, and following the caregiver gave no feeling of direction. These revisions were guided by naming, ``next'' and ``previous,'' not by scores on the count tests. The change to the distance test was prompted by a scripted solver, though a pilot learner's score on it was known by then. \todo{Confirm these statements against the dated log, \texttt{paper/design\_log.md}, and move the log to an appendix.}
-
-\section{Learning the language: pilot work}
-
-Figure~\ref{fig:curves} follows two pilot learners through the language stage. These learners had heard no numbers, so this says nothing about VA. It shows what must be in place before VA can be tested.
-
-\begin{figure}[ht]
-\centering
-\includegraphics{learning_curves}
-\caption{Language skills of two pilot learners, tested every 250 steps on the same 300 scenes per skill, none of them used in training. The dashed line is what a learner would score on ``next'' and ``previous'' if it knew every neighbour but guessed the side; it is above 50\% because a third of the questions are about end objects, which have only one neighbour. In the shaded periods the learning rate was a fifth of its usual value. It returned to full value at step 10,000, when training was extended.}
-\label{fig:curves}
-\end{figure}
-
-Names come first. ``Next'' and ``previous'' then improve in two stages. In the first, which is abrupt, the learner works out which objects are neighbours, and ``next to'' rises at the same moment. In the second it works out which side is meant. One learner spent some 8,000 steps between the two; the other moved on gradually. For objects with a neighbour on each side, where guessing the side gives about 50\%, the two learners scored 47\% and 61\% after 10,000 steps, and 92\% and 90\% after 20,000.
-
-Two learners are too few to say how typical this is, and the learning rate was returned to its full value when their training was extended. Four new learners trained without interruption also reached the criterion, after 12,500 to 25,000 steps, so the return was not needed. Because the timing varies so much, the language stage ends when the skills are learned, not at a fixed step. When rows were lengthened to as many as twelve objects, three of four further learners reached the criterion, after 20,750 to 25,750 steps. The fourth had learned the names and the neighbours but was still guessing the side after 50,000.
-
-\section{Counting rows: pilot work}
-\label{sec:countpilot}
-
-These learners served to test the design. The practised lengths, the amount of training and the tests were all changed in the light of their results, so they are not evidence for or against VA.
-
-Four learners that only recited and counted sounds did no better than guessing at the numbers of objects in rows when told or shown that a row was a count. Four that had also practised counting rows of five and six did well on those lengths and badly on seven and eight. Two neighbouring lengths turned out to be too narrow a base: with practice on rows of 5, 6, 8, 9 and 10, three learners gave the right number for 83--90\% of objects in rows of seven, which they had never counted, against 94--99\% on practised lengths. Beyond the practised range performance fell away, to 70--77\% on rows of eleven and 39--45\% on rows of twelve, although no question there called for a number they had not heard said of an object in a row.
-
-None of them renumbered a row after an object had been removed. Asked about an object beyond the missing one, they gave its old number. They did so even when the view was given only after the removal, so that the row left was the only one ever counted. They also often failed to say what came ``next'' across the gap in a row that had not been counted (75\% correct in one learner, 30--48\% in the others). They had not learned what a removal does to a row, so the failure says nothing about whether they had applied the view.
-
-\section{Predictions}
-
-\todo{Commit before the main runs and copy here unchanged. Say which were revised during pilot work, and why.}
+These are exploratory experiments. Each was designed after seeing the one before, with three or four learners to a condition, and no hypothesis was registered beforehand. We report every learner, and the numbers should be read as showing what such a learner can do and what makes a large difference to it. An earlier design, in which the view was announced (``this is count'') and the learner was questioned about rows of named objects, was given up. It made VA into something explicit and occasional, which we do not believe it is.
 
 \section{Results}
 
-\todo{No results yet. Pilot learners served only to debug the world and are not evidence for or against VA.}
+\subsection{Synchrony gives order and timing}
+
+We begin with one song, the count from one to five, said along the five fingers. For some learners the words were in step with attention. For others the same words came in the same order and with the same gaps, but on a clock of their own. For a third group the words and the leading came apart, one after the other. There were three learners in each group, trained for 4,000 steps.
+
+Learners raised in step carry the count to blocks. When the parent has said ``three'' and attention rests, they expect no number. When attention moves on they expect ``four'' (with a probability of 85, 28 and 88\%). Learners raised out of step do the opposite. They expect a number while attention rests (40 to 56\% for most of the wait), and none when it moves on. Those raised with the two apart expect hardly any number at either time. When they speak for themselves, two of the three in-step learners said ``one, two, three, four, five'' along every row of seven blocks, one word to a block, and then repeated ``five'' at the last two. The third did so in 14\% of rows and was otherwise silent after three. Out-of-step learners said words in the right order but not one to a block, and the remaining group said nothing.
+
+\subsection{One word colors the setting}
+
+The learner predicts not only words but also what it will see. This lets us ask whether a word changes what is expected of the whole scene, and not merely which word comes next. We led attention along blocks, had the parent say ``one,'' an ordinary name, or nothing at the first block, and looked at what the learner expected to see at the second. After ``one,'' what it expected leaned towards the look of a finger, by 31, 29 and 25\% of the way in the three in-step learners. After a name, or nothing, it did not lean at all (0 to 2\%, once $-6$). Nobody had mentioned fingers, and there were none in the scene. The setting had been colored.
+
+This effect needs the words and the fingers to have been met together, but not in step. Two out-of-step learners showed it equally (25 and 27\%), and one for whom words and leading came apart did not (3\%). Company is enough for a word to bring the hand with it. Synchrony is needed for the order and the timing.
+
+\subsection{A song known only as a song stays apart}
+\label{sec:six}
+
+If the sound of the count comes first, and is then bound to things, one might expect a child who can sing to ten and has been led along five fingers to go on to ``six'' at a sixth thing. Our learners did not. Eight learners also heard the count to ten, and ``do, re, mi, fa, so, la, ti,'' as songs. None ever said ``six'' at a sixth block. They repeated ``five,'' fell silent, or used ordinary names. None went on with ``fa'' when the parent had said ``do, re, mi'' along blocks. Nine further learners met the songs first, or the fingers first, or both together. The order made no consistent difference, and putting the songs first did not help. The only learners to say ``six'' at a sixth thing with any regularity were two of the three who had met the fingers first, in up to 45\% of rows. ``Do, re, mi'' never carried over.
+
+What had been etched was the count to five on things, and not one word of any song to each thing. This is much what Chang and Bisk found in larger networks that recited perfectly and could not count \cite{changbisk2025}. In the terms of this paper, the learner had met only one song along things, and so the song was as much a part of the view as anything else.
+
+\subsection{Variety loosens the view from its songs}
+
+We therefore varied the songs. Learners now knew ninety songs, each an arbitrary order of seven words drawn from the same 27, so that a song could be known only by its order. All were sung alone, and when nothing was led, each of the 24 learners we checked continued the test songs without a mistake. Ten or fifty of them were also led along things. The total amount of leading was the same, so learners led through fifty songs had met each of them a fifth as often. There were four learners in each condition, trained for 9,000 steps. We then tested songs that had \emph{never} been met with things. To be sure that nothing could be carried over from a neighbouring song, we used only the 23 songs whose third and fourth words never follow one another in any song that was led.
+
+At first, with learners always led along five fingers, there was mostly silence at the fourth block. But the word they came closest to saying, as attention arrived there, was the right one in 36, 39, 42 and 20\% of cases after fifty songs, against 18, 8, 3 and 4\% after ten. The unmet song was colored by the view, though too faintly to be spoken.
+
+The silence turned out to be something we had taught. In three of every ten led scenes, the parent had fallen silent partway along and stayed silent. Without this, learners spoke at every block (Figure~\ref{fig:unmet}). Those led through fifty songs, along two to seven fingers, said the right next word of an unmet song in 46, 55, 67 and 29\% of rows. Those led through ten songs, as often and along as many fingers, did so in 7, 8, 2 and 2\%, which is no better than guessing among the words (about 4\%). They said the ten songs themselves almost perfectly. They had the form, and they knew the new song, but the one could not be filled with the other.
+
+\begin{figure}[ht]
+\centering
+\includegraphics{unmet_songs}
+\caption{The next word of a song that was never met with things, said aloud by the learner at the fourth block. Each dot is one learner and each bar the mean of four. The same 23 songs were used throughout. \emph{Top:} how many songs, and how many things, learners were led through. \emph{Middle:} the ordinary names of other things came at random moments, so that only songs were ever in step. \emph{Bottom:} the parent fell silent partway along in three led scenes of ten.}
+\label{fig:unmet}
+\end{figure}
+
+Varying the number of things did much less. Learners led along two to five fingers did slightly better than those always led along five, and not reliably so for so few learners. Two to seven was better still, but that also means longer lines and more of each song.
+
+\subsection{The form of the view survives its errors}
+\label{sec:form}
+
+What learners say when they are wrong is as telling as what they say when they are right. At the fourth to the seventh block they said exactly one word, as attention arrived, in 88 to 100\% of cases, whether the word was right or wrong, in every condition at the top of Figure~\ref{fig:unmet}, including the one with only ten songs. This was so even at the sixth and seventh blocks for learners who had never been led along more than five things.
+
+The wrong words were not arbitrary either. In 57 to 82\% of cases after fifty songs, the wrong fourth word was one that follows the third word in some \emph{other} song that had been led. A wrong word picked at random would do so in 35\%. The learner had slipped from an unfamiliar song into a familiar one, and went on counting.
+
+One might suspect that ``one word to a thing'' was learned from ordinary naming, since there too each thing was given a word as attention arrived. We therefore raised further learners for whom ordinary names came at random moments, so that the songs led along fingers were the only thing they ever met in step. The form survived (72 to 100\% at each of the last four blocks, and 90\% or more up to the sixth), and unmet songs were continued nearly as well as before (Figure~\ref{fig:unmet}, middle). The form comes from being led along the fingers.
+
+%START
+\subsection{Starting unasked}
+\label{sec:start}
+
+\todo{Running: what makes a learner begin to count when the parent says nothing at all, after being led along one, four or sixteen kinds of things.}
+%END
 
 \section{Discussion}
 
-\todo{After the results. Points to cover: ``is'' versus ``like''; whether a view built by VA can itself be applied, giving the number line and the grid; cortical development; limits of learning a row within a single scene.}
+Two things are learned when a child is led along its fingers to a song, and they are learned under different conditions. One is the form of the view: one word to each thing, in order, as attention reaches it. This comes from synchrony, and it spreads readily, to new things, to more of them, and to songs that the learner gets wrong. The other is the freedom of that form from any particular content. This comes from variety. A learner led through a few songs has a view made partly of those songs. A learner led through many has one from which the songs have begun to drop out. That is what we mean by a deep abstraction: not something further from experience, but what is left standing after many experiences of the same kind.
+
+\paragraph{Coloring.} The results also give some substance to the idea that a view colors things, more or less strongly, instead of being switched on. A single number word makes the learner expect something a little like a finger. A song that has never been near a thing is expected, faintly and in step, by learners who do not say it. Nothing in the network reaches for the view, and there is no moment at which it is selected.
+
+\paragraph{Coherence.} We have claimed that VA may lead one to see a thing wrongly but not incoherently. The learners' errors are of this kind. They lose the song and keep the count. An incoherent result would have been easy to produce: words bunched together, skipped, or said while attention rested, as the learners raised out of step did. This is not proof of the claim, which is about views in general, but it is what the claim leads one to expect once a view has formed.
+
+\paragraph{Children.} Two predictions follow. Children who have been led along things with many different sequences, such as the alphabet, the days of the week, or the names of the people around a table, should more readily go along things with a new sequence than children who have had as much practice with the count alone. And their errors with a new sequence should keep one word to a thing, and run off into sequences they already know. Nobody is led along their fingers through fifty songs, and we attach no importance to the number. \check{Parents do supply the synchrony: mothers teaching a new word tend to say it in time with moving the object, and most of all to the youngest infants} \cite{gogate2000}.
+
+\paragraph{Limits.} The parent always begins the song along the blocks, so the learner is shown the form before it continues it; Section~\ref{sec:start} takes this up. Unmet songs are continued mostly along lines. In heaps learners do much worse, so that the view remains tied to things in a row. Performance also fades after the fourth thing. We have studied one small kind of network, with few learners, and chose each experiment in the light of the last. One result we do not understand: learners whose parent sometimes fell silent had the right word of an unmet song in mind \emph{more} often than those who spoke. Finally, the learner knows nothing of how many things there are. It has the beginning of a view of things as enumerable, and not of number.
+
+\paragraph{What comes next.} The account says that each view, once formed, helps to form the next. We have shown two layers, a song and the leading of attention, making a third thing that neither contains. The natural next layer is ``how many,'' in which the last word said comes to stand for all the things together. The learner here is equally plastic throughout. In a developing brain, what is etched early may be fixed while later regions form around it \cite{shragerjohnson1996}, and whether that makes the early view color more of what follows is a question for a learner that grows.
 
 \section*{Code}
-Code, plan and session notes: \url{https://github.com/jeffshrager/VADevModel}.
+Code, results for every learner, and a dated log of the design, including the earlier design and all pilot work: \url{https://github.com/jeffshrager/VADevModel}.
 
 \bibliographystyle{plain}
 \bibliography{../related}
