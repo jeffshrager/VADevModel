@@ -2,7 +2,7 @@
 
 One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
 
-**What this is for.** Counting is a lens on View Application. This is not a model of how children learn number, and does not compete with those that are. Enumerability is taken to be an early, deep view that many others are built from.
+**What this is for.** Counting is a lens on View Application. This is not a model of how children learn number, and does not compete with those that are. Enumerability is taken to be an early, deep view that many others are built from. In the end views are for building models of new things, as people did with BigTrak. Such a model is made by applying several views, and is not itself a view.
 
 **The theory.** A sound sequence and an attentional sequence, led by the parent, happen together and are bound into one thing: the view. Later, something similar brings it on. Similar means a similar *sequence*, in sound or in attention.
 
