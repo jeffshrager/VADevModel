@@ -679,3 +679,9 @@ After two to five fingers counted in 25 of the 50 led songs, attention sweeps ov
 - The claim that variety ties the view to the line is withdrawn. Without piles the order is the other way: more kinds, more counting of new piles (two learners of four strongly, two weakly).
 - Starting on things that look like the former heap things is now 32-63 percent, so the earlier 3-5 was learned from looks too.
 - Large differences among learners; four per cell.
+
+### 2027-01-01, 8:55 pm: how many, by number of songs (`runs/how2_s10`, `s50`; `how_many_pairs.py`)
+
+All four learners per cell bring numseq. Songs never led, three to five blocks, only where the last two words had never ended a swept count, percent saying the last word again: 10 songs swept 9 10 8 12; 25 songs 25 23 13 22; 50 songs **49 55 27 51**. Picking any word heard: about 26. With 50, six and seven things in songs never led: 49 42 21 36, though never shown. Still 0-3 when the last word was not heard, and 0-1 for a thing being expected to have its number.
+
+**Confound:** more songs also meant more sweeps in all. Control running: 50 songs (and 25) with as many sweeps in all as the 10-song learners had (`--often .16`, `.32`; `runs/how3_*`). Not in the paper until then.

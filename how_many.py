@@ -15,7 +15,7 @@ import torch, torch.nn as nn
 import row_world as w, hand_world as h, numseq as q, numseq_many as y
 from row_model import RowLearner, loss_fn
 
-y.KNOWN, LED, SWEPT = 90, 50, 25
+y.KNOWN, LED, SWEPT, OFTEN = 90, 50, 25, .8
 SET = dict(swept=y.SONGS[:SWEPT], led=y.SONGS[SWEPT:LED], unmet=y.SONGS[LED:90])
 def sweeps(n):
     """How many of the led songs are ever swept."""
@@ -25,7 +25,7 @@ def sweep(e, word):
 def led(R):
     k = R.randrange(LED); s = y.SONGS[k]; e = w.Episode(R); n = R.randint(2, 7); rest = q.gaps(R, n); q.looks(e, R, n, h.SKIN)
     q.play(e, n, rest, q.along(R), {sum(rest[:j]) + 1: s[j] for j in range(n)})
-    return sweep(e, s[n - 1]) if k < SWEPT and n <= 5 and R.random() < .8 else e
+    return sweep(e, s[n - 1]) if k < SWEPT and n <= 5 and R.random() < OFTEN else e
 def other(R):
     e = y.loose(R); return sweep(e, w.SIL if R.random() < .5 else w.names_for(R, 1)[0]) if R.random() < .5 else e
 def scene(R, lead=True):
@@ -68,5 +68,5 @@ def main(a):
     else: json.dump(dict(start=a.start, rep=a.rep, hist=hist), open(f'{a.out}/{a.start}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.start}_r{a.rep}_done.pt')
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('start', choices=('numseq', 'songs', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=6000); p.add_argument('--out', default='runs/many_how1'); p.add_argument('--pretrain', action='store_true'); p.add_argument('--swept', type=int, default=25)
-    a = p.parse_args(); sweeps(a.swept); os.makedirs(a.out, exist_ok=True); main(a)
+    p = argparse.ArgumentParser(); p.add_argument('start', choices=('numseq', 'songs', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=6000); p.add_argument('--out', default='runs/many_how1'); p.add_argument('--pretrain', action='store_true'); p.add_argument('--swept', type=int, default=25); p.add_argument('--often', type=float, default=.8)
+    a = p.parse_args(); sweeps(a.swept); OFTEN = a.often; os.makedirs(a.out, exist_ok=True); main(a)
