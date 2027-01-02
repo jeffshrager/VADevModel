@@ -21,7 +21,7 @@ One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: 
 | Is there a silent count? | No: in silence the same next word is expected at every thing | Good; inner speech on hold |
 | Do two views make the model of a new thing (a looping toy) sooner than either alone? | **Yes.** 40-70 steps with both, 70-140 with starting over alone, 400-1,000 with the enumerable alone, 500-2,000 with neither | Good for both against starting over (twelve learners each) |
 | Can the two be learned side by side? | Yes, but the enumerable view then reaches new songs less well | Fair |
-| Do the views help in counting the toy's *runs*, as against its cards? | **No, they hinder it** | Fair: four learners each |
+| Do the views help in counting the toy's *runs*, as against its cards? | **No, they hinder it.** Having counted claps and jumps too does not mend this; why is not known | Fair: four learners each |
 | Does a thing take on something from being counted? | Not found, but not well tested | Open |
 
 **Main finding, if one sentence:** a view spreads to new cases when the guidance has been varied.

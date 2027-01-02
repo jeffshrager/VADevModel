@@ -767,3 +767,16 @@ Steps until the whole second time through is right for half of new toys with thr
 - The toy itself still comes soonest with both.
 - **A guess at why, not tested:** the enumerable view here was only ever met as a word when attention reaches a thing. A run is not a thing attention reaches, and its word comes in a pause in which, for starting over, nothing is ever said. The views are etched to the circumstances they were learned in. If so, having counted other sorts of things (claps, turns, not only things attended to) should help.
 - Decision for Jeff: what next.
+
+### 2027-01-02, 1:05 am: widening the enumerable view (`wide_count`, `wide_seen`, `toy5_*`; four learners each)
+
+| | Narrow (toy4) | Claps and jumps counted | Same claps, not counted |
+|---|---|---|---|
+| Runs counted, used songs, steps to half: both views | 800 300 400 500 | 650 400 650 500 | 800 300 300 650 |
+| enumerable only | 200 200 200 130 | 160 300 500 300 | 250 160 250 250 |
+| New songs at the end: both views | 4 13 15 15 | 7 13 21 13 | 13 16 26 11 |
+| enumerable only | 31 13 12 37 | 15 13 2 15 | 18 27 10 22 |
+
+- **Widening does not help.** My explanation (etched to attention reaching a thing) finds no support. Why the views hinder counting runs is open.
+- By the way: learners with the enumerable view only, who met claps in either way, learn the toy itself sooner (250-400 steps against 650-1000). As it makes no difference whether the claps were counted, it is from meeting one deed over and over, and not from the view.
+- The richer toy (`rich1`) therefore uses the narrow version.
