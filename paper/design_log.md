@@ -440,3 +440,9 @@ The hand network (kind 'lines') is fixed and a new network of the same size is a
 - **Apart:** nothing after the parent stops.
 - With nothing said by the parent, in-step learners count hands by themselves (90-96 percent start) but blocks only 8-10 percent of the time.
 - 1 2 3 4 5 5 5 is the very example Jeff gave on 2026-12-31 of a count that would be odd, perhaps useless, and yet coherent if it is the learner's view. Here it is steady over every row, unlike the scattered repeats of pilot 4. These learners have never heard "six".
+
+### 2027-01-01, evening: a stack of views (discussion with Jeff)
+
+- **Order (Jeff).** The sound of the counting sequence comes first, from a different training: counting songs. That then maps to attention going along a sequence of objects. So there is a stack of views.
+- **Coloring, not coupling (Jeff),** of how one view bears on the next. Attending to things, when led along them while the song plays, takes on the color of the song; practised enough, that is numseq, which colors what comes next. On this reading synchrony is how the color gets in.
+- **Tentative title (Jeff):** "A Model of the Development of the Enumerable View: Coupling Singing and Counting to Learn and Apply Deep Abstraction".

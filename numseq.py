@@ -9,13 +9,17 @@ Time runs in moments. Attention is led to a thing and rests there for two to fou
 Every learner gets "one two three four five" always in order and is always led along the fingers in order. In
 three scenes in ten the parent goes quiet after one to four words. Fingers look different each time, so looks
 cannot say which is which. There are also other lines and heaps, led along in the same way, with other names in
-step, or with nothing said. Exploratory."""
+step, or with nothing said.
+  +songs     two scenes in ten are songs: "one" to "ten", or "do re mi fa so la ti", sung alone with nothing attended
+             to. Numbers above five, and do re mi, are never met together with things. Exploratory."""
 import argparse, json, os, random, time
 import torch, torch.nn as nn
 import row_world as w, hand_world as h
 from row_model import RowLearner, loss_fn
 
-KINDS = ('in', 'out', 'apart')
+KINDS = ('in', 'out', 'apart', 'in+songs', 'out+songs')
+SOLFA = [w.W[x] for x in ('this', 'is', 'row', 'count', 'start', 'next', 'previous')]   # seven words used for nothing else here: do re mi fa so la ti
+SONGS = dict(number=list(range(1, 11)), solfa=SOLFA)
 gaps = lambda R, n: [R.randrange(2, 5) for _ in range(n)]
 
 def play(e, n, rest, step, words, lead=True):
@@ -35,7 +39,7 @@ def looks(e, R, n, base):
 
 def hand(R, kind):
     e = w.Episode(R); rest = gaps(R, 5); looks(e, R, 5, h.SKIN); said = R.randrange(1, 5) if R.random() < .3 else 5
-    if kind == 'in': at = [sum(rest[:j]) + 1 for j in range(5)]
+    if kind.startswith('in'): at = [sum(rest[:j]) + 1 for j in range(5)]
     else:                                                                      # the words' own clock
         while True:
             g = gaps(R, 5); at = [sum(g[:j]) for j in range(5)]; shift = R.randrange(0, 4); at = [a + shift for a in at]
@@ -50,16 +54,22 @@ def other(R):
     names = w.names_for(R, n); words = {} if R.random() < .5 else {sum(rest[:j]) + 1: names[j] for j in range(n)}
     return play(e, n, rest, along(R) if line else lambda j: 'jump', words)
 
-def scene(R, kind): return hand(R, kind) if R.random() < .5 else other(R)
+def song(R):
+    e = w.Episode(R); s = R.choice(list(SONGS.values())); n = len(s); rest = gaps(R, n)
+    return play(e, n, rest, None, {sum(rest[:j]) + 1: s[j] for j in range(n)}, lead=False)
+
+def scene(R, kind):
+    if 'songs' in kind and R.random() < .2: return song(R)
+    return hand(R, kind) if R.random() < .5 else other(R)
 
 # ---- test: the parent leads and counts up to three, then falls silent; attention waits, and is then led on
 
-def meet(R, thing, said, n=7):
+def meet(R, thing, said, n=7, words=SONGS['number']):
     """Returns the scene, the moments just after arriving at each thing, and the moments of waiting at the third."""
     e = w.Episode(R); n = 5 if thing == 'hand' else n; rest = gaps(R, n); rest[2] = 7
     looks(e, R, n, h.SKIN if thing == 'hand' else h.SORT[0] if thing == 'known line' else None)
     at = [sum(rest[:j]) for j in range(n)]
-    return play(e, n, rest, (lambda j: 'jump') if thing == 'heap' else along(R), {at[j] + 1: j + 1 for j in range(said)}), at, list(range(at[2] + 2, at[2] + 6))
+    return play(e, n, rest, (lambda j: 'jump') if thing == 'heap' else along(R), {at[j] + 1: words[j] for j in range(said)}), at, list(range(at[2] + 2, at[2] + 6))
 
 @torch.no_grad()
 def listen(m, thing, said, N=300):
