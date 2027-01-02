@@ -509,3 +509,17 @@ Sixty songs known by singing (all learners sing every one of them without a mist
 - Saying a led song's sixth word at the sixth thing, only where the fifth-sixth pair was never met on fingers: 18 5 17 4 with fifty led (35 songs), 30 7 30 with eleven led (11 songs), 0 0 0 0 with ten led (8 songs, plus 2 whose sixth word was never on fingers). Where the pair was met on fingers in another song: 51 16 43 8. So part of the 40 8 36 8 above was such overlap, and the rest is weak.
 - In nearly every case the word itself had been met on some finger, in some song. Whether a word never met on a thing would carry over is untested with many songs ("six" did not, with one).
 - Running next: ninety songs, ten or fifty led, new learners, so that there are many more held-back songs with new pairs.
+
+### 2027-01-01, evening: ninety songs, eight new learners (`results/many3`)
+
+Same training, 9,000 steps, with as many led scenes whether ten or fifty songs are led. Blocks; songs or pairs met on fingers elsewhere left out.
+
+| | Ten led (learners 5-8) | Fifty led (learners 5-8) |
+|---|---|---|
+| Never-led song: strongest word under the silence, arriving at the 4th thing, is right | 16 6 7 5 (69 songs) | **36 39 42 20** (23 songs) |
+| The same song: right word said aloud in step (last test, eight songs, overlap not removed) | 0 0 0 0 | 0 2 2 9 |
+| Led song: sixth word said aloud at the sixth thing | 0 0 0 0 (8 songs) | 3 8 7 0 (35 songs) |
+
+- **The difference holds**, with every fifty-led learner above every ten-led one, but it is smaller than with sixty songs (mean 34 against 56, the latter on four songs). Mean for ten led: 9.
+- It is a coloring and not yet an ability: almost nothing is said aloud, and led songs hardly go on past the fifth thing.
+- Four held-back songs in the ten-led runs have a fourth word never met on any finger: 0 0 4 0. Too few to say much, but there is no sign of carrying over to words that have never been met with things.
