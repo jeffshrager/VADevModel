@@ -447,3 +447,12 @@ The hand network (kind 'lines') is fixed and a new network of the same size is a
 - **Coloring, not coupling (Jeff),** of how one view bears on the next. Attending to things, when led along them while the song plays, takes on the color of the song; practised enough, that is numseq, which colors what comes next. On this reading synchrony is how the color gets in.
 - **Tentative title (Jeff):** "A Model of the Development of the Enumerable View: Coupling Singing and Counting to Learn and Apply Deep Abstraction"; then "Guided Singing and Counting ...".
 - **Stance of the paper (Jeff).** View Application is taken as a fact; the paper's question is only how it develops. The introduction says that the case for VA was made in the earlier papers and is not argued again.
+
+### 2027-01-01, evening: songs mixed in with the fingers (`results/numseq2`): the song does not reach the things
+
+Four learners each, in step and out of step, also hear the count to ten and do re mi fa so la ti as songs, sung alone with nothing attended to. Fingers are still counted only to five, and do re mi is never met with things. Songs and fingers are mixed throughout. Tested aloud, parent saying the first three words in step:
+
+- **No learner ever says "six" on the sixth of ten things** (0 percent, all eight). In-step learners go to five as before (right at four and five on blocks: 50, 78, 6 and 54 percent) and then repeat "five", fall silent, or use ordinary names.
+- **No learner goes on from "do re mi"** (0 percent, all eight). Most go on with ordinary names, as they have learned that things may have any name.
+- So the songs and the fingers are kept apart. What was etched is the count to five on things, not "any song, one word to each thing".
+- Possible reasons: the song should come first (running: `numseq_order.py`); only one song was ever led along things, so nothing says that others could be.

@@ -1,0 +1,20 @@
+runs/numseq2/numseq_out+songs_r4.pt
+   5 hand   number parent says 3 | right word, in step, from thing 4:   0   0                              | commonest: [1 2 3+4 - -] 36%   [1 2 3 - -] 29%
+   5 hand   number parent says 1 | right word, in step, from thing 2:  55  16   0   0                      | commonest: [1 2 3 - -] 38%   [1 2 3+4 5 -] 28%
+   5 hand   number parent says 0 | right word, in step, from thing 1:  14  24  12   0   2                  | commonest: [1 2 3 - -] 24%   [- - - - -] 20%
+   7 blocks number parent says 3 | right word, in step, from thing 4:   0   0   0   0                      | commonest: [1 2 3 - - - -] 41%   [1 2 3+4 5 - - -] 18%
+   7 blocks number parent says 1 | right word, in step, from thing 2:  68  26   0   2   0   0              | commonest: [1 2 3 - - - -] 50%   [1 2 3+4 5 - - -] 10%
+   7 blocks number parent says 0 | right word, in step, from thing 1:   0   0   0   0   0   0   0          | commonest: [- - - - - - -] 97%   [- 1 2+3+4 5 - - -] 1%
+   7 heap   number parent says 3 | right word, in step, from thing 4:   0   0   0   0                      | commonest: [1 2 3 - - - -] 100%
+   7 heap   number parent says 1 | right word, in step, from thing 2:   0   0   0   0   0   0              | commonest: [1 - - - - - -] 98%   [1 2 - - - - -] 2%
+   7 heap   number parent says 0 | right word, in step, from thing 1:   0   0   0   0   0   0   0          | commonest: [- - - - - - -] 99%   [- 1 - - - - -] 0%
+  10 blocks number parent says 3 | right word, in step, from thing 4:   0   0   0   0   0   0   0          | commonest: [1 2 3 - - - - - - -] 42%   [1 2 3+4 5 - - - - - -] 21%
+  10 blocks number parent says 1 | right word, in step, from thing 2:  71  28   0   1   0   0   0   0   0  | commonest: [1 2 3 - - - - - - -] 42%   [1 2 3+4 5 - - - - - -] 12%
+  10 blocks number parent says 0 | right word, in step, from thing 1:   0   0   0   0   0   0   0   0   0   0 | commonest: [- - - - - - - - - -] 95%   [- 1+2 3+4 5 - - - - - -] 2%
+   7 blocks solfa  parent says 3 | right word, in step, from thing 4:   0   0   0   0                      | commonest: [do re mi n n n n] 100%
+   7 blocks solfa  parent says 1 | right word, in step, from thing 2:   0   0   0   0   0   0              | commonest: [do n n n n n n] 100%
+  10 heap   number parent says 3 | right word, in step, from thing 4:   0   0   0   0   0   0   0          | commonest: [1 2 3 - - - - - - -] 100%
+  10 heap   number parent says 1 | right word, in step, from thing 2:   0   0   0   0   0   0   0   0   0  | commonest: [1 - - - - - - - - -] 99%   [1 2 - - - - - - - -] 1%
+  10 heap   number parent says 0 | right word, in step, from thing 1:   0   0   0   0   0   0   0   0   0   0 | commonest: [- - - - - - - - - -] 98%   [- 1 - - - - - - - -] 1%
+   7 heap   solfa  parent says 3 | right word, in step, from thing 4:   0   0   0   0                      | commonest: [do re mi n n n n] 100%
+   7 heap   solfa  parent says 1 | right word, in step, from thing 2:   0   0   0   0   0   0              | commonest: [do n n n n n n] 100%
