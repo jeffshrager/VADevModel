@@ -137,6 +137,38 @@ Time runs in moments. At each moment the learner receives what it sees, how its 
 
 What a thing looks like is a pattern of 16 numbers. All fingers share a part of their look, and so do all things of one kind of line; the things in a heap share nothing. To this are added a pattern common to the scene and one that belongs to the single thing, so that no two hands, and no two fingers, look the same. Looks therefore tell the learner that it is attending to a finger, but not which one. In early trials in which each finger had a look of its own, the learner attached the words to the looks, and no order was carried over to anything else.
 
+\subsection{The songs, step by step}
+\label{sec:songs}
+
+Much of what follows turns on what a song is here, and on the difference between hearing one and being led through one. So we go through it slowly, with made-up words.
+
+\paragraph{A song is a fixed order of sounds.} The learner's world has 27 words that are used in songs. They mean nothing to it. Seven of them in a fixed order make a song. One song might go \emph{ba, ko, mi, tu, la, ne, so}. It goes that way every time, as ``eeny, meeny, miny, mo'' does. It has no tune, and no rhythm of its own. Another song has its own fixed order, and may use some of the same words. In most of the experiments the songs are such arbitrary orders, and the count, ``one, two, three,'' is not among them. That is deliberate. We want to know what the learner takes from being led along, and not what it knows about numbers.
+
+\paragraph{Hearing a song.} The words come one after another, with nothing to attend to. All the learner ever does is to expect what comes next. Having heard the song many times, on hearing \emph{ba, ko, mi} it expects \emph{tu}. It then knows the song. This is how a sequence is learned, by the same thing coming in the same order again and again, and it is no different for a child learning to say the count.
+
+\paragraph{Being led through a song.} Now there are fingers. The parent brings the child's attention to one finger and says \emph{ba}, to the next and says \emph{ko}, to the next and says \emph{mi}. Attention and sound go in step. On each occasion it is one song, from its beginning, along two to seven fingers in most experiments, so that with four fingers only its first four words are said. On the next occasion it may be another song. Table~\ref{tab:songs} shows what this means for the fingers. Within a song, the first finger always gets the same word. From song to song it does not. No word belongs to a finger, and no word belongs to being first. What a finger gets depends on which song it is and how far along it we are. The one thing that is the same on every occasion is the form: attention comes to a finger, and the next word of the song is said.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & First finger & Second & Third & Fourth \\ \midrule
+One song, every time & \emph{ba} & \emph{ko} & \emph{mi} & \emph{tu} \\
+Another, every time & \emph{so} & \emph{ba} & \emph{ne} & \emph{ko} \\
+A third, every time & \emph{mi} & \emph{so} & \emph{ko} & \emph{ba} \\
+\bottomrule
+\end{tabular}
+\caption{Three songs led along the fingers, with made-up words. Each song always goes the same way, but a finger has no word of its own. ``First'' means the first finger that attention is brought to. Attention may go along the hand in either direction.}
+\label{tab:songs}
+\end{table}
+
+\paragraph{Led and unled songs.} A learner hears many songs but is led through only some of them. A \emph{led} song is met both ways, sung alone and along the fingers. An \emph{unled} song is only ever sung alone. The learner comes to know it just as well, but as sound: it has never gone with attention to anything. The question we ask most often is what happens when an unled song is begun along a row of blocks, which the learner has not met either. If the learner goes on with it, one word to a block as attention arrives, then it has put onto things a sequence that it had known only as sound. That is the view applied to something new.
+
+\paragraph{What the songs are for.} Two questions should be kept apart. The first is how a child comes to put the \emph{count} onto things. For that it needs the same song every time, and nothing about many songs is called for. The second is whether what was learned in this way can come loose from the count and take in another sequence. That is what the many songs are for. If one song always goes with the leading, nothing tells the learner that the song and the leading are two things. If the leading stays the same while the song changes, they may come apart. We do not suppose that any child is led along its fingers through fifty songs.
+
+\paragraph{Outside the model.} Children are, however, led along things to sequences that are not the count. In \check{``This little piggy'' a parent takes hold of one toe after another, and each gets the next piece of a rhyme. It is often played with babies who are far from counting.} There are finger rhymes that go from finger to finger, ``eeny, meeny, miny, mo'' pointed around a circle of children, the alphabet pointed out along a row of letters, and the days of the week along a calendar. ``Head, shoulders, knees and toes'' is a different matter. There each word names the thing it lands on. In the count, and in the piggy rhyme, the word belongs to a place in the sequence, and not to the finger or the toe.
+
 \subsection{The learner}
 
 The learner is a small causal transformer with two layers, four attention heads per layer, 64 units, and about 114,000 weights. The streams of each moment are mapped to 64 units and added together, with a learned code for the moment's place in the scene, and a separate output predicts the next moment of each stream. The loss is the cross-entropy for the next word, plus one tenth of the loss for each other stream. Nothing in the learner refers to songs, things, counting or views. It gets no reward and is never asked anything. Each training step uses 64 new scenes, with AdamW at a learning rate of 0.001, rising over the first 200 steps and falling towards the end, a weight decay of 0.01, and gradients clipped to norm 1. Each learner has its own starting weights and its own stream of experience.
@@ -177,6 +209,8 @@ We therefore varied the songs. Learners now knew ninety songs, each an arbitrary
 At first, with learners always led along five fingers, there was mostly silence at the fourth block. But the word they came closest to saying, as attention arrived there, was the right one in 36, 39, 42 and 20\% of cases after fifty songs, against 18, 8, 3 and 4\% after ten. The unmet song was colored by the view, though too faintly to be spoken.
 
 The silence turned out to be something we had taught. In three of every ten led scenes, the parent had fallen silent partway along and stayed silent. Without this, learners spoke at every block (Figure~\ref{fig:unmet}). Those led through fifty songs, along two to seven fingers, said the right next word of an unmet song in 46, 55, 67 and 29\% of rows. Those led through ten songs, as often and along as many fingers, did so in 7, 8, 2 and 2\%, which is no better than guessing among the words (about 4\%). They said the ten songs themselves almost perfectly. They had the form, and they knew the new song, but the one could not be filled with the other.
+
+It might be thought that the ten songs had simply been practised too much, since each was led five times as often as each of the fifty. Then learners should have begun loose and tightened with practice. They did not. We had tested them every 500 steps as they learned, on eight unled songs. Those led through ten songs said their led songs almost perfectly at the first of these tests, and at no test did any of them have the right next word of an unled song in more than 13\% of cases. With fifty songs it was the other way about: more practice made the view looser, up to between 26 and 80\% in the eight learners led along two to seven fingers. So the song does not become stuck to the leading by too much practice. It is part of what is learned from the start, and comes loose only if something shows that the two are separate.
 
 \begin{figure}[ht]
 \centering
