@@ -1,0 +1,30 @@
+{
+ "fingers, side by side": {
+  "right": 29.0,
+  "other": 30.25,
+  "same_row": 0.5,
+  "first": 39.5,
+  "second": 18.5
+ },
+ "fingers, apart": {
+  "right": 33.125,
+  "other": 31.0,
+  "same_row": 2.5,
+  "first": 34.25,
+  "second": 32.0
+ },
+ "new, side by side": {
+  "right": 26.5,
+  "other": 27.375,
+  "same_row": 1.25,
+  "first": 36.75,
+  "second": 16.25
+ },
+ "new, apart": {
+  "right": 27.75,
+  "other": 27.5,
+  "same_row": 1.5,
+  "first": 31.75,
+  "second": 23.75
+ }
+}

@@ -887,3 +887,20 @@ After "one, two, three": four (sequencing, learned on fingers) or one (starting 
 - **Second choice.** Of rows that went back, about 90 percent went back again at the midpoint, but most rows were already decided by their look. Only in rows with even chances at first (30-70 percent): 50 at the first choice, then 68 79 74 72 76 81 82 81. Selection alone would give about 53. So they lean to the way taken, without being bound to it.
 - **Songs never led:** whole rows 0-6 percent. Chance given to word four / word one: on fingers 22 / 5, on the other ground 9 / 13. Faint. These learners had 6,000 steps, and each view half the leading, less than where unled songs did well.
 - A critic can still say that context changes the next word. Whether a counted thing has a *place* is next.
+
+### 2027-01-02, 10:05 am: does a counted thing have a place? (`place1`, `place2`, `place_two.py`)
+
+"One two three _ five six", then attention goes back to the silent thing. Right word, led songs, four learners each:
+
+| | Its word was said: fingers / new things | Passed in silence: fingers / new things |
+|---|---|---|
+| Going back only to spoken things, 9,000 steps | 100 100 100 100 / 99 99 98 99 | 0 0 0 0 / 0 0 0 0 |
+| The same learners, then going back to silent ones too, on fingers only, 6,000 more | 100 100 100 100 / 99 100 99 100 | 82 88 95 95 / 72 75 83 89 |
+| Both from the start, 9,000 | 15 12 17 18 / 12 13 12 14 | 47 43 42 40 / 47 40 43 38 |
+| Both from the start, 15,000 | 10 9 92 10 / 9 9 77 10 | 59 64 51 57 / 60 59 43 55 |
+
+- The second stage was decided after seeing the first.
+- **Only the missing word?** Two silent things, back to one, new things. Right / the other missing word. Apart: 55 56 68 70 / 9 8 10 6. Side by side: 44 51 53 56 / 28 25 28 24. Both ways right in the very same row: 29 30 43 49 apart, 14 23 23 28 side by side. The learners given everything at once: 25-30 / 22-31, so for them it is only the missing word.
+- Songs never led: 1-8 percent for silent things, 91-97 for spoken ones. A label comes free with any song; a place does not.
+- Ordinary names: nothing to expect at a silent thing. They say some other word.
+- Still climbing at the end of the second stage.
