@@ -458,3 +458,4 @@ Four learners each, in step and out of step, also hear the count to ten and do r
 - Possible reasons: the song should come first (running: `numseq_order.py`); only one song was ever led along things, so nothing says that others could be.
 
 - **Priming (Jeff).** Priming primes a view: a bug found in a hotel room on vacation, and one found while giving a talk at the CIA. Now in the paper.
+- **Coherence again (Jeff).** VA is fundamental and ubiquitous, but what it gives is not just mush: the results cohere, based on the abstraction. Now stated in the introduction. For the experiments: priming one right word is not enough; what matters is whether the consequences come together as a set.
