@@ -21,19 +21,21 @@
 
 \begin{abstract}
 \noindent
-In View Application (VA), a learner takes an abstract schema, treats the thing at hand \emph{as an instance of it}, and rebuilds its theory in the schema's terms. How a mind could come to do this has been left open. We ask whether VA can develop in a small network that has no mechanism for it, given perceptual, motor, language and joint-attention experience. The test case is seeing a row as a count. The learner knows a row of objects by which is next to which, and knows counting from elsewhere. Told ``this is count,'' or shown someone beginning to count, does it rebuild the row as a count? We describe the world, the learner, and a set of tests that known shortcuts fail.
-\todo{The title is new and the abstract and methods still describe the earlier design, in which the view was announced. To be rewritten around numseq: songs, being led along things, and the coloring of one by the other.}
+People understand new things through what they already know well. In View Application (VA), an abstract body of knowledge, a \emph{view}, colors whatever is at hand, and the thing takes on the view's structure. Adults have a great many views and apply them constantly and without noticing. This paper asks how the ability develops. We follow one view from its beginnings: the \emph{enumerable} view, in which things are seen as something that can be counted. We propose that it is built in layers. First comes the sound of the count, learned as a song. Then a caregiver sings or says the count while leading the child's attention along a set of things, such as the fingers of a hand, and the synchrony of the two makes attending to things take on the order of the song. Once etched by practice, this colored way of attending is itself a view, which colors whatever else can be attended to one thing after another. We model this in a small network that learns only to predict what it will see, feel and hear next.
+\todo{Results. The body of the paper still describes an earlier design, in which the view was announced (``this is count''). To be rewritten.}
 \end{abstract}
 
 \section{Introduction}
 
 A child who can say ``one, two, three'' and who can find their way along a row of blocks does not yet necessarily see that the blocks can be \emph{counted}. When they do see it, the row is not merely compared with the count list. It becomes a count: each block has a number, one end is the start, and taking a block away changes the numbers of the blocks beyond it. Nothing about the blocks has changed, and the old facts about which is next to which still hold, but they now mean more.
 
-This is an example of \emph{View Application} \cite{shrager1987}. VA was proposed to explain how people work out a complex device without instruction \cite{shragerklahr1986}. In VA the learner treats the device as an instance of an abstract schema, a \emph{view}, and reorganizes its theory accordingly. This keeps the search through possible theories fast and coherent.
+This is \emph{View Application} \cite{shrager1987}. People do not meet a new thing bare. They meet it through views, abstract bodies of knowledge that they already have, and the thing takes on the structure of the view: its parts acquire roles, its facts acquire new meanings, and consequences follow that nobody has pointed out. VA was first described in adults working out a complex device without instruction \cite{shragerklahr1986}, where it can be seen to happen in a moment. But there is nothing special about devices. VA goes on wherever concepts are used, mostly without deliberation and without being noticed. The case for it has been made elsewhere \cite{shrager1987,shrager1990}, and we do not argue it again here. Our question is how it develops.
 
-The original account leaves two questions. How can a view be applied to a theory with which it shares few terms or none? Later work proposed that perception supplies the common ground \cite{shrager1989,shrager1990}. And where does the ability to apply views come from? Our hypothesis is that it develops in the first years of life through a rich combination of perception, action, language, and interaction with caregivers.
+The original account was explicit that it did not say where views come from \cite{shrager1987}. Later work proposed that perception supplies the common ground between a view and the thing it is applied to \cite{shrager1989,shrager1990}. We propose that the earliest views are formed in the first years of life, out of perception, action and sound brought into step by another person, and that each, once formed, helps to form the next.
 
-``A rich combination'' is compatible with almost any result unless it is made to run. We therefore build a small learner that has these streams of experience but no mechanism for VA. We ask whether it comes to apply a view to something the view has never been applied to, and which of its experiences this depends on. In particular, we ask whether shared relational language, such as ``next,'' can carry a view from one domain to another. We are not modelling how number is learned. The learner already knows how to count when the test begins, and the question is whether it can see something else as a count.
+We take up one view, which we call the \emph{enumerable} view. To have it is to see things as something one could count. A child hears the count as a song long before it means anything. Later a parent takes the child's hand and says the same words while touching the fingers one after another. The words and the movement of attention arrive together, again and again. We suggest that this synchrony is what matters. It gives attending to one thing after another the color of the song, and with enough practice that coloring becomes a fixed part of how the child attends to anything of the kind: blocks, stairs, beads. Nobody need say that the blocks \emph{are} a count.
+
+We model this in a small network with these streams of experience and no mechanism for VA, trained only to predict what comes next. We ask what it must live through for the view to form, and how far the view then reaches. This is not a study of how number is learned. Number is our example because it lies near the border between what is almost perceptual and what can be talked about, so that a view can be followed from the one to the other.
 
 \section{Background}
 
@@ -108,8 +110,10 @@ The two problems of 1989 give a way to read our experiment. The paradox of recog
 
 \todo{Views as a family: next-to, named sequence, numbered sequence, number line, grid. Include structural forms \cite{kemp2008} and number-line development \cite{siegleropfer2003,sieglerramani2008}.}
 
-\section{What counts as View Application}
+\section{When has the view developed?}
 \label{sec:criteria}
+
+\todo{This section and the next belong to the earlier design, with its announced view and all-or-nothing tests. In the new one the question is how strongly things are colored, by what, and after what experience.}
 
 We say the learner has applied the count view to a row only if it passes three tests together. The first is \emph{distance}: ``three after dax'' must be answered correctly for the same row and the same object, whichever end the row is counted from. The second is \emph{reversal}: when the same row is counted from the other end, an object's number must change accordingly. The third is \emph{unasked change}: when an object is removed from a counted row, the numbers beyond it must shift, although no one has said so and this never happens to a counted row in training.
 
