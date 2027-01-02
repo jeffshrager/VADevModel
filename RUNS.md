@@ -14,7 +14,7 @@ Newest last. "Idea" is what we thought, or wanted to know, when it was started. 
 | many_how1 | `how_many.py` | Numseq makes the next view, "how many", easier | Quicker, not better; learned song by song |
 | how2, how3 | `how_many.py --swept --often` | "How many" too needs variety, and not only amount | Both matter |
 | (test only) | `how_many_under.py` | They count under their breath (Jeff) | A word is expected at each thing, but the count does not move on |
-| silent1: first, late | `numseq_silent.py` | Similar means a similar sequence, so attention alone should bring on the count. Does the view work out by itself that entry order does not matter, or must it be seen? | Running |
-| silent1: sound, turns, random | `numseq_silent.py`, `numseq_entry.py` | Either sequence can come first and the other join (Jeff: run both ways, by turns, and at random) | Queued |
+| silent1: first, late | `numseq_silent.py` | Similar means a similar sequence, so attention alone should bring on the count. Does the view work out by itself that entry order does not matter, or must it be seen? | Attention alone brings on the count, but only at the very places where entry was met; not worked out unaided |
+| silent1: sound, turns, random | `numseq_silent.py`, `numseq_entry.py` | Either sequence can come first and the other join (Jeff: run both ways, by turns, and at random) | Sound first: joins anywhere, also where never met. Attention first: only where met, even when both ways were lived through |
 
-**Ideas on hold:** inner speech (a big jump); things taking on a role from being counted (first, next, already counted); growing the network.
+**Ideas on hold:** a program, a row of things seen as steps to carry out, as the next view built on this one (Jeff: something computational, built on top of the enumerable view; proposed, not decided); inner speech (a big jump); things taking on a role from being counted (first, next, already counted); growing the network.

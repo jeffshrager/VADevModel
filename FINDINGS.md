@@ -14,8 +14,10 @@ One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: 
 | Does "how many" reach songs never led? | Somewhat, after fifty songs; variety and amount both help | Fair |
 | Does having numseq help with "how many"? | Quicker, but no better in the end | Fair |
 | Are piles counted? | Depends on having grown up with piles nobody counted | Shaky: learners differ a lot |
-| Does counting start unasked? | Yes, but so far because of how things look, which is not the similarity we mean | Being redone |
-| Can attention alone bring on the count? Can sound alone, with attention joining? | | **Running** |
+| Does counting start unasked? | Yes, but that was because of how things look, which is not the similarity we mean. For sequences, see the next three lines | Superseded |
+| Can the sound come first and attention join? | Yes, at any point, also where that was never met | Good |
+| Can attention come first, in silence, and bring on the count? | Yes, but only at the places where the parent had come in | Good |
+| Does the learner work out by itself that entry order does not matter? | Partly for sound first; not at all for attention first | Fair |
 | Is there a silent count? | No: in silence the same next word is expected at every thing | Good; inner speech on hold |
 | Does a thing take on something from being counted? | Not found, but not well tested | Open |
 

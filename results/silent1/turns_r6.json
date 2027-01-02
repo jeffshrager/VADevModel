@@ -1,0 +1,968 @@
+{
+ "how": "turns",
+ "rep": 6,
+ "hist": [
+  {
+   "step": 1500,
+   "steady": {
+    "things": [
+     {
+      "any": 0.39118632674217224,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.271338552236557,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.10976021736860275,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.41999998688697815
+     },
+     {
+      "any": 0.2613498270511627,
+      "says_place": 0.054999999701976776,
+      "says_one": 0.0,
+      "under_place": 0.9800000190734863,
+      "under_one": 0.0,
+      "under_two": 0.019999999552965164
+     },
+     {
+      "any": 0.34782835841178894,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.44613921642303467,
+      "says_place": 0.2150000035762787,
+      "says_one": 0.0,
+      "under_place": 0.7149999737739563,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.5179136395454407,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      115
+     ],
+     [
+      "- - - - - - 6",
+      33
+     ],
+     [
+      "- - - - - 6 7",
+      27
+     ],
+     [
+      "- - - 4 5 6 7",
+      11
+     ],
+     [
+      "- - - - 6 7 7",
+      7
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.3907931447029114,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.20705990493297577,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.8650000095367432,
+      "under_one": 0.03500000014901161,
+      "under_two": 0.8650000095367432
+     },
+     {
+      "any": 0.05519064515829086,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.07000000029802322,
+      "under_two": 0.33500000834465027
+     },
+     {
+      "any": 0.03557545319199562,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.5899999737739563,
+      "under_one": 0.029999999329447746,
+      "under_two": 0.24500000476837158
+     },
+     {
+      "any": 0.03308817744255066,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.009999999776482582,
+      "under_two": 0.33500000834465027
+     },
+     {
+      "any": 0.0216553695499897,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.24500000476837158,
+      "under_one": 0.009999999776482582,
+      "under_two": 0.2800000011920929
+     },
+     {
+      "any": 0.01744227483868599,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.3149999976158142
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "step": 3000,
+   "steady": {
+    "things": [
+     {
+      "any": 0.399957537651062,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.25426414608955383,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.09037996083498001,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.5299999713897705
+     },
+     {
+      "any": 0.22755861282348633,
+      "says_place": 0.05000000074505806,
+      "says_one": 0.0,
+      "under_place": 0.9900000095367432,
+      "under_one": 0.0,
+      "under_two": 0.004999999888241291
+     },
+     {
+      "any": 0.3276563882827759,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.4777446985244751,
+      "says_place": 0.29499998688697815,
+      "says_one": 0.0,
+      "under_place": 0.7300000190734863,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.6023635268211365,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - 6",
+      68
+     ],
+     [
+      "- - - - - - -",
+      58
+     ],
+     [
+      "- - - - - 6 7",
+      44
+     ],
+     [
+      "- - - 4 5 6 7",
+      10
+     ],
+     [
+      "- - - - 4 5 6",
+      8
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.40075379610061646,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.20129086077213287,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.7099999785423279,
+      "under_one": 0.0,
+      "under_two": 0.7099999785423279
+     },
+     {
+      "any": 0.04980766400694847,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.014999999664723873,
+      "under_two": 0.4050000011920929
+     },
+     {
+      "any": 0.02821969985961914,
+      "says_place": 0.004999999888241291,
+      "says_one": 0.0,
+      "under_place": 0.48500001430511475,
+      "under_one": 0.004999999888241291,
+      "under_two": 0.2800000011920929
+     },
+     {
+      "any": 0.02223208360373974,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.004999999888241291,
+      "under_two": 0.4050000011920929
+     },
+     {
+      "any": 0.010687343776226044,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0949999988079071,
+      "under_one": 0.0,
+      "under_two": 0.41999998688697815
+     },
+     {
+      "any": 0.0065374551340937614,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.4449999928474426
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      199
+     ],
+     [
+      "- - - 4 - - -",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "step": 4500,
+   "steady": {
+    "things": [
+     {
+      "any": 0.4672226011753082,
+      "says_place": 0.009999999776482582,
+      "says_one": 0.009999999776482582,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.2586199641227722,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.09638965874910355,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.23999999463558197
+     },
+     {
+      "any": 0.33937129378318787,
+      "says_place": 0.12999999523162842,
+      "says_one": 0.0,
+      "under_place": 0.9950000047683716,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.40156039595603943,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.5361197590827942,
+      "says_place": 0.44999998807907104,
+      "says_one": 0.0,
+      "under_place": 0.8500000238418579,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.6788020133972168,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - 6 7",
+      62
+     ],
+     [
+      "- - - - - - 6",
+      59
+     ],
+     [
+      "- - - 4 5 6 7",
+      25
+     ],
+     [
+      "- - - - 4 5 6",
+      22
+     ],
+     [
+      "- - - - - - -",
+      21
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.4691697955131531,
+      "says_place": 0.004999999888241291,
+      "says_one": 0.004999999888241291,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.19899070262908936,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.6600000262260437,
+      "under_one": 0.0,
+      "under_two": 0.6600000262260437
+     },
+     {
+      "any": 0.04732108116149902,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.004999999888241291,
+      "under_two": 0.2800000011920929
+     },
+     {
+      "any": 0.0390959233045578,
+      "says_place": 0.019999999552965164,
+      "says_one": 0.0,
+      "under_place": 0.5199999809265137,
+      "under_one": 0.0,
+      "under_two": 0.1899999976158142
+     },
+     {
+      "any": 0.025378765538334846,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.33000001311302185
+     },
+     {
+      "any": 0.015505586750805378,
+      "says_place": 0.004999999888241291,
+      "says_one": 0.0,
+      "under_place": 0.18000000715255737,
+      "under_one": 0.0,
+      "under_two": 0.3199999928474426
+     },
+     {
+      "any": 0.005741016939282417,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.009999999776482582,
+      "under_one": 0.0,
+      "under_two": 0.29499998688697815
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      193
+     ],
+     [
+      "- - - - 4 - -",
+      1
+     ],
+     [
+      "- - - - 6 7 7",
+      1
+     ],
+     [
+      "- - - - - 6 7",
+      1
+     ],
+     [
+      "- - - 4 5 - 6",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "step": 6000,
+   "steady": {
+    "things": [
+     {
+      "any": 0.5292933583259583,
+      "says_place": 0.3050000071525574,
+      "says_one": 0.3050000071525574,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.3113504648208618,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.06376298516988754,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.2800000011920929
+     },
+     {
+      "any": 0.23093189299106598,
+      "says_place": 0.03999999910593033,
+      "says_one": 0.0,
+      "under_place": 0.9700000286102295,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.2914031147956848,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.5452496409416199,
+      "says_place": 0.5699999928474426,
+      "says_one": 0.0,
+      "under_place": 0.9549999833106995,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.742195725440979,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - 6 7",
+      61
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      61
+     ],
+     [
+      "- - - - - - 6",
+      52
+     ],
+     [
+      "- - - - - - -",
+      13
+     ],
+     [
+      "- - - - 6 7 7",
+      9
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.5296220183372498,
+      "says_place": 0.3700000047683716,
+      "says_one": 0.3700000047683716,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.23530271649360657,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.675000011920929,
+      "under_one": 0.0,
+      "under_two": 0.675000011920929
+     },
+     {
+      "any": 0.028646137565374374,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.014999999664723873,
+      "under_two": 0.33000001311302185
+     },
+     {
+      "any": 0.020187363028526306,
+      "says_place": 0.004999999888241291,
+      "says_one": 0.0,
+      "under_place": 0.574999988079071,
+      "under_one": 0.009999999776482582,
+      "under_two": 0.26499998569488525
+     },
+     {
+      "any": 0.013523046858608723,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.009999999776482582,
+      "under_two": 0.33500000834465027
+     },
+     {
+      "any": 0.010183663107454777,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.25999999046325684,
+      "under_one": 0.0,
+      "under_two": 0.25999999046325684
+     },
+     {
+      "any": 0.0058115036226809025,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.04500000178813934,
+      "under_one": 0.0,
+      "under_two": 0.20000000298023224
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      126
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "step": 7500,
+   "steady": {
+    "things": [
+     {
+      "any": 0.3811627924442291,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.27171751856803894,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.09222358465194702,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.20499999821186066
+     },
+     {
+      "any": 0.45580795407295227,
+      "says_place": 0.3700000047683716,
+      "says_one": 0.0,
+      "under_place": 0.9900000095367432,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.46646735072135925,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.6623321771621704,
+      "says_place": 0.7549999952316284,
+      "says_one": 0.0,
+      "under_place": 0.949999988079071,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.821587085723877,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - 4 5 6 7",
+      74
+     ],
+     [
+      "- - - - - 6 7",
+      66
+     ],
+     [
+      "- - - - 6 7 7",
+      21
+     ],
+     [
+      "- - - - 4 5 6",
+      19
+     ],
+     [
+      "- - - - - - 6",
+      17
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.38013023138046265,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.21589769423007965,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.6549999713897705,
+      "under_one": 0.0,
+      "under_two": 0.6549999713897705
+     },
+     {
+      "any": 0.049394603818655014,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.1850000023841858
+     },
+     {
+      "any": 0.03863980621099472,
+      "says_place": 0.02500000037252903,
+      "says_one": 0.0,
+      "under_place": 0.699999988079071,
+      "under_one": 0.0,
+      "under_two": 0.03500000014901161
+     },
+     {
+      "any": 0.02321665920317173,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.054999999701976776
+     },
+     {
+      "any": 0.015298137441277504,
+      "says_place": 0.014999999664723873,
+      "says_one": 0.0,
+      "under_place": 0.23000000417232513,
+      "under_one": 0.0,
+      "under_two": 0.06499999761581421
+     },
+     {
+      "any": 0.006403516512364149,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.03999999910593033,
+      "under_one": 0.0,
+      "under_two": 0.054999999701976776
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      190
+     ],
+     [
+      "- - - - - 6 7",
+      3
+     ],
+     [
+      "- - - 4 5 6 7",
+      2
+     ],
+     [
+      "- - - - 6 7 7",
+      1
+     ],
+     [
+      "- - 4 5 - - 6",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "step": 9000,
+   "steady": {
+    "things": [
+     {
+      "any": 0.43503960967063904,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.28038290143013,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 1.0
+     },
+     {
+      "any": 0.05257679149508476,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.35499998927116394
+     },
+     {
+      "any": 0.5345212817192078,
+      "says_place": 0.6349999904632568,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.4788123369216919,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.7138518691062927,
+      "says_place": 0.8100000023841858,
+      "says_one": 0.0,
+      "under_place": 0.9750000238418579,
+      "under_one": 0.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.8798210620880127,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.0
+     }
+    ],
+    "aloud": [
+     [
+      "- - - 4 5 6 7",
+      127
+     ],
+     [
+      "- - - - - 6 7",
+      31
+     ],
+     [
+      "- - - - 4 5 6",
+      21
+     ],
+     [
+      "- - - - 6 7 7",
+      11
+     ],
+     [
+      "- - - - - - 6",
+      10
+     ]
+    ]
+   },
+   "random": {
+    "things": [
+     {
+      "any": 0.4333619177341461,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 1.0,
+      "under_one": 1.0,
+      "under_two": 0.0
+     },
+     {
+      "any": 0.21242420375347137,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.6549999713897705,
+      "under_one": 0.0,
+      "under_two": 0.6549999713897705
+     },
+     {
+      "any": 0.03392268344759941,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.23499999940395355
+     },
+     {
+      "any": 0.043100956827402115,
+      "says_place": 0.03999999910593033,
+      "says_one": 0.0,
+      "under_place": 0.6850000023841858,
+      "under_one": 0.0,
+      "under_two": 0.009999999776482582
+     },
+     {
+      "any": 0.021228324621915817,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.0,
+      "under_one": 0.0,
+      "under_two": 0.029999999329447746
+     },
+     {
+      "any": 0.0093543641269207,
+      "says_place": 0.004999999888241291,
+      "says_one": 0.0,
+      "under_place": 0.10000000149011612,
+      "under_one": 0.0,
+      "under_two": 0.029999999329447746
+     },
+     {
+      "any": 0.00315359840169549,
+      "says_place": 0.0,
+      "says_one": 0.0,
+      "under_place": 0.05000000074505806,
+      "under_one": 0.0,
+      "under_two": 0.014999999664723873
+     }
+    ],
+    "aloud": [
+     [
+      "- - - - - - -",
+      192
+     ],
+     [
+      "- - - 4 5 6 7",
+      5
+     ],
+     [
+      "- - - 4 - - 3",
+      1
+     ],
+     [
+      "- - - 4 - 5 6",
+      1
+     ],
+     [
+      "- - - 4 5 - 6",
+      1
+     ]
+    ]
+   }
+  }
+ ]
+}

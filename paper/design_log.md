@@ -714,3 +714,10 @@ Songs never led, last two words a new pair, three to five blocks, same number of
 - My guess was right about `first`, and wrong that `late` would carry over to places not met.
 - Control added to `numseq_entry.py` for the sound-first test: the song's own timing.
 - **What the paper is (Jeff; binding).** We do not compete with McClelland's or Cohen's groups: we are not making a model that learns numeracy like a child. Counting is a lens ("a view, if you will") on View Application. And enumerability is an early and deep view that many others are built from. The last is an idea, not something we have shown. Now in the abstract, introduction, background and discussion.
+
+### 2027-01-01, 9:50 pm: entry order, all twenty learners (`results/silent1/entry.txt`)
+
+- **Sound first, attention joins silently partway.** Learners who had met this (`sound`, `turns`, `random`): the right word as attention is taken up, 97-100 percent at every point, **also at the third, fifth and seventh, never met**. Control, the same moments with attention not taken up: 30-65. Learners who had never met it: `first` 0-100, mostly above the control in two of four; `late` mostly below.
+- **Attention first, in silence.** Those who had met it come in at the fourth and sixth (25-92 and 76-100) and never at the third, fifth or seventh (0, all twelve). Having met sound-first too (`turns`, `random`) does not help. `sound` learners never come in late (0).
+- By turns or at random makes no clear difference. Each direction is learned for itself.
+- **Likely reason:** when the song is heard it says where one is, and attention only has to bring out the next word. In silence the learner must keep its place by itself, which it cannot do (see the test of counting under the breath). So not knowing the place, and not the lack of a bond, may be what limits attention-first.
