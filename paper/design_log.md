@@ -829,7 +829,7 @@ Jeff: that starting over gets in the way of stopping seems a correct result; chi
 - Compare within learners, not between groups: nobody was ever shown happenings end and stay quiet, so all are surprised by that, and those without the view more in total.
 - **Correction to the entry above:** "the guess is wrong" was too strong. With toys, at 100 to 300 steps those with all three views expect attention back at the first card when it should stop more than those without starting over in 11, 9 and 10 of 12 pairs, and at 100 steps they do so also when it should go on (11 of 12). From 300 steps they also rest more when it should go on (9 to 11 of 12 pairs at 300 to 700). That second part is still unexplained.
 
-### 2027-01-02, 8:30 am: piggy and the count, one song after another (`piggy1`; 24 learners, 600 steps of each song)
+### 2027-01-02, 8:30 am: piggies and the count, one song after another (`piggies1`; 24 learners, 600 steps of each song)
 
 Jeff: what many songs loosen is *sequencing*, a view of its own; *enumerating* is built on it. And "sooner" is the key, though here, unlike BigTrak, the thing learned is itself etched as a view. So: four songs with no word in common, led one after another. All four known perfectly from hearing (100 percent next word) before any was led.
 
@@ -843,9 +843,9 @@ Right word said in step at the fourth to seventh thing, things never seen, after
 
 - Before any leading of the song itself, the fourth song is right on its own things in 9 79 14 0 and 22 65 8 0 percent after three led songs, 0-1 in both controls. So with few but distinct songs the view may begin to come loose, for one replicate strongly. (Ten songs with shared words: 2-11 after 9,000 steps.)
 - Out of step gives about half the gain: words and leading in each other's company help later, even without synchrony. Never together gives none, so it is not practice with the songs or the leading.
-- Piggy, led on toes only, reaches new things poorly when first (42 52 43 29 at the end), and better after the count, which is led on anything (79 94 85 82).
+- Piggies, led on toes only, reaches new things poorly when first (42 52 43 29 at the end), and better after the count, which is led on anything (79 94 85 82).
 - "How many" half right after 40-60 steps with led or out-of-step pasts, 60-100 when never together.
-- Chosen after seeing it: looking at step 20. Steps to half are mostly 20 or 40 on this grid, too coarse. `piggy2` repeats it, finer.
+- Chosen after seeing it: looking at step 20. Steps to half are mostly 20 or 40 on this grid, too coarse. `piggies2` repeats it, finer.
 
 ### 2027-01-02, 8:40 am: activation and operation (Jeff)
 

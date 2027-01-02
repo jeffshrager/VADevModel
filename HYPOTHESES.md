@@ -5,7 +5,7 @@ Still exploring. Later a few of these will be tested again with hypotheses regis
 ## How a view is learned
 1. It takes two sequences in step, sound and attention. *Good evidence.*
 2. The form comes early. Its content comes loose only with variety. *Good evidence for songs. For looks only in part: learners led along sixteen kinds of things start on more new kinds, but still by resemblance.*
-3. A view makes the next one come sooner (sequencing, then enumerating). *Fair. `piggy2` is running.*
+3. A view makes the next one come sooner (sequencing, then enumerating). *Fair. `piggies2` is running.*
 4. Repetition across different things etches a view; working a thing out once leaves a model. *Untested.*
 
 ## How a view is applied

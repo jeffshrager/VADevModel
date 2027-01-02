@@ -1,12 +1,12 @@
-"""One song after another put onto things: does each come sooner than the last? python piggy.py hear|live ORDER PAST REPLICATE
+"""One song after another put onto things: does each come sooner than the last? python piggies.py hear|live ORDER PAST REPLICATE
 
 Four songs of seven words, no word in two of them (which words is drawn anew for each replicate):
-  piggy     led along toes only
+  piggies     led along toes only
   count     led along anything, and kept up more often than the others
   alphabet  led along one sort of thing, and days along another
 First everyone hears all four, sung alone, and is led along things in silence or with names at odd moments ('hear'; the
 same learner then begins every condition of its replicate). Then the songs are led one at a time, earlier ones being kept up.
-ORDER = piggy (piggy count alphabet days) or count (count piggy alphabet days); in odd replicates days come before alphabet.
+ORDER = piggies (piggies count alphabet days) or count (count piggies alphabet days); in odd replicates days come before alphabet.
 PAST, what the learner went through before each song:
   led     the earlier songs were led, each word as attention arrives
   out     the same songs along the same things, the words on a clock of their own
@@ -23,9 +23,9 @@ from row_model import RowLearner, loss_fn
 
 NAMED = w.NNAME - 1; w.names_for = lambda R, n: [w.NNUM + 1 + i for i in R.sample(range(NAMED), n)]      # one name is freed to be a song word
 WORDS = [i for i in range(1, w.NW) if not w.is_name(i)] + [w.NNUM + w.NNAME]
-LOOK = dict(piggy=h.SKIN, count=None, alphabet=h.SORT[0], days=h.SORT[1]); NAMES = list(LOOK)
+LOOK = dict(piggies=h.SKIN, count=None, alphabet=h.SORT[0], days=h.SORT[1]); NAMES = list(LOOK)
 def songs(rep): W = random.Random(f'words{rep}').sample(WORDS, 28); return {n: W[7 * i:7 * i + 7] for i, n in enumerate(NAMES)}
-def order(first, rep): a = ['alphabet', 'days']; return (['piggy', 'count'] if first == 'piggy' else ['count', 'piggy']) + (a[::-1] if rep % 2 else a)
+def order(first, rep): a = ['alphabet', 'days']; return (['piggies', 'count'] if first == 'piggies' else ['count', 'piggies']) + (a[::-1] if rep % 2 else a)
 
 def sung(R, s): e = w.Episode(R); g = q.gaps(R, 7); return q.play(e, 7, g, None, {sum(g[:j]) + 1: s[j] for j in range(7)}, lead=False)
 def along(R, look, words=(), how='led', n=None):
@@ -98,4 +98,4 @@ def main(a):
     json.dump(dict(order=a.order, past=a.past, rep=a.rep, songs=res), open(f'{a.out}/{a.order}_{a.past}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.order}_{a.past}_r{a.rep}.pt')
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('what', choices=('hear', 'live')); p.add_argument('order', choices=('piggy', 'count', '-')); p.add_argument('past', choices=('led', 'out', 'apart', '-')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=0); p.add_argument('--out', default='runs/piggy1'); p.add_argument('--fine', action='store_true'); a = p.parse_args(); FINE = a.fine; main(a)
+    p = argparse.ArgumentParser(); p.add_argument('what', choices=('hear', 'live')); p.add_argument('order', choices=('piggies', 'count', '-')); p.add_argument('past', choices=('led', 'out', 'apart', '-')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=0); p.add_argument('--out', default='runs/piggies1'); p.add_argument('--fine', action='store_true'); a = p.parse_args(); FINE = a.fine; main(a)
