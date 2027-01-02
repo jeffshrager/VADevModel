@@ -11,7 +11,7 @@ Newest last. "Idea" is what we thought, or wanted to know, when it was started. 
 | start1, 2 | `numseq_start.py` | With more kinds of things led, counting starts unasked on new kinds | It does, but by looks, at the first thing |
 | view1 | `view_break.py`, `view_down.py`, `view_damage.py` | If it is a view it holds together when disturbed, and colors how things look | Form holds; no such coloring found. Damage says nothing about coherence (Jeff) |
 | start3 | `numseq_start.py --noheaps` | Piles are not counted because of their form | Mostly because piles had been seen left uncounted |
-| many_how1 | `how_many.py` | Numseq makes the next view, "how many", easier | Quicker, not better; learned song by song |
+| many_how1 | `how_many.py` | Numseq makes the next view, "how many", easier | Yes: quicker, which is the point of a view. Learned song by song, though |
 | how2, how3 | `how_many.py --swept --often` | "How many" too needs variety, and not only amount | Both matter |
 | (test only) | `how_many_under.py` | They count under their breath (Jeff) | A word is expected at each thing, but the count does not move on |
 | silent1: first, late | `numseq_silent.py` | Similar means a similar sequence, so attention alone should bring on the count. Does the view work out by itself that entry order does not matter, or must it be seen? | Attention alone brings on the count, but only at the very places where entry was met; not worked out unaided |

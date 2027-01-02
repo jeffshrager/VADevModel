@@ -12,7 +12,7 @@ One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: 
 | Does it reach songs never led? | Yes after fifty songs, not after ten | Good |
 | Does the form survive when the parent makes an odd move? | Yes, even when the song is lost | Good |
 | Does "how many" reach songs never led? | Somewhat, after fifty songs; variety and amount both help | Fair |
-| Does having numseq help with "how many"? | Quicker, but no better in the end | Fair |
+| Does having numseq help with "how many"? | **Yes: much quicker.** Half right after about 400 steps, against 600-800 with the songs alone and 1,000-1,250 with nothing. Being quicker is what a view is for | Fair: four learners each |
 | Are piles counted? | Depends on having grown up with piles nobody counted | Shaky: learners differ a lot |
 | Does counting start unasked? | Yes, but that was because of how things look, which is not the similarity we mean. For sequences, see the next three lines | Superseded |
 | Can the sound come first and attention join? | Yes, at any point, also where that was never met | Good |
