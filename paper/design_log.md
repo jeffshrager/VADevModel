@@ -665,3 +665,17 @@ After two to five fingers counted in 25 of the 50 led songs, attention sweeps ov
 - **Never by keeping the count itself** (last word not heard): 0-5. **Things are not expected to have their number:** 0-1.
 - **Coming with numseq is quicker.** Swept songs reach 50 percent at steps 600 400 400 400; songs only 600 600 800 800; nothing 1250 1000 1250 1250. But numseq learners had also practised being led, which this world includes. The advantage is in speed only; all end alike.
 - Queued: 10 or 50 songs swept, to see whether variety is what is missing, as it was for numseq.
+
+### 2027-01-01, 8:46 pm: learners who never met a pile (`runs/start3`, `results/start3`)
+
+**This overturns the reading given at 8:30.** Silent, percent of all rows counted to seven, learners 5-8:
+
+| | New kind, line | New kind, pile | Counted kind, pile |
+|---|---|---|---|
+| Sixteen kinds, no piles ever | 48 62 54 56 | **11 58 48 7** | 13 84 78 14 |
+| Fingers only, no piles ever | 24 31 25 28 | 2 0 2 0 | 40 0 50 0 |
+
+- Not counting piles was largely taught, by meeting piles nobody counted. It is not that the view is by its nature about a steady passage along.
+- The claim that variety ties the view to the line is withdrawn. Without piles the order is the other way: more kinds, more counting of new piles (two learners of four strongly, two weakly).
+- Starting on things that look like the former heap things is now 32-63 percent, so the earlier 3-5 was learned from looks too.
+- Large differences among learners; four per cell.

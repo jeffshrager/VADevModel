@@ -1,0 +1,753 @@
+{
+ "kinds": 1,
+ "rep": 5,
+ "hist": [
+  {
+   "step": 1000,
+   "counted": {
+    "weight_on_one": 0.5277507901191711,
+    "one": 0.97,
+    "to three": 0.97,
+    "to seven": 0.97,
+    "form": 0.97,
+    "starts later": 0.0,
+    "nothing": 0.03,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      194
+     ],
+     [
+      "- - - - - - -",
+      6
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.16744165122509003,
+    "one": 0.2,
+    "to three": 0.2,
+    "to seven": 0.2,
+    "form": 0.2,
+    "starts later": 0.0,
+    "nothing": 0.8,
+    "commonest": [
+     [
+      "- - - - - - -",
+      160
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      40
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.24153012037277222,
+    "one": 0.35,
+    "to three": 0.35,
+    "to seven": 0.35,
+    "form": 0.35,
+    "starts later": 0.0,
+    "nothing": 0.65,
+    "commonest": [
+     [
+      "- - - - - - -",
+      130
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      70
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.33711519837379456,
+    "one": 0.56,
+    "to three": 0.56,
+    "to seven": 0.56,
+    "form": 0.56,
+    "starts later": 0.07,
+    "nothing": 0.37,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      112
+     ],
+     [
+      "- - - - - - -",
+      74
+     ],
+     [
+      "- 1 2 3 4 5 6",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "step": 2000,
+   "counted": {
+    "weight_on_one": 0.48956549167633057,
+    "one": 0.945,
+    "to three": 0.945,
+    "to seven": 0.945,
+    "form": 0.945,
+    "starts later": 0.0,
+    "nothing": 0.055,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      189
+     ],
+     [
+      "- - - - - - -",
+      11
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.1277581751346588,
+    "one": 0.15,
+    "to three": 0.15,
+    "to seven": 0.15,
+    "form": 0.15,
+    "starts later": 0.0,
+    "nothing": 0.85,
+    "commonest": [
+     [
+      "- - - - - - -",
+      170
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      30
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.21081143617630005,
+    "one": 0.305,
+    "to three": 0.305,
+    "to seven": 0.305,
+    "form": 0.305,
+    "starts later": 0.0,
+    "nothing": 0.695,
+    "commonest": [
+     [
+      "- - - - - - -",
+      139
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      61
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.29241225123405457,
+    "one": 0.465,
+    "to three": 0.17,
+    "to seven": 0.165,
+    "form": 0.345,
+    "starts later": 0.28,
+    "nothing": 0.255,
+    "commonest": [
+     [
+      "- - - - - - -",
+      51
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      33
+     ],
+     [
+      "- - - s 7 12 s",
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "step": 3000,
+   "counted": {
+    "weight_on_one": 0.5424707531929016,
+    "one": 0.945,
+    "to three": 0.945,
+    "to seven": 0.945,
+    "form": 0.945,
+    "starts later": 0.0,
+    "nothing": 0.055,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      189
+     ],
+     [
+      "- - - - - - -",
+      11
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.1295548677444458,
+    "one": 0.125,
+    "to three": 0.125,
+    "to seven": 0.125,
+    "form": 0.125,
+    "starts later": 0.0,
+    "nothing": 0.875,
+    "commonest": [
+     [
+      "- - - - - - -",
+      175
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      25
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.20575781166553497,
+    "one": 0.285,
+    "to three": 0.285,
+    "to seven": 0.285,
+    "form": 0.285,
+    "starts later": 0.0,
+    "nothing": 0.715,
+    "commonest": [
+     [
+      "- - - - - - -",
+      143
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      57
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.28816279768943787,
+    "one": 0.405,
+    "to three": 0.405,
+    "to seven": 0.39,
+    "form": 0.39,
+    "starts later": 0.57,
+    "nothing": 0.025,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      78
+     ],
+     [
+      "- - s 7 12 12 s",
+      15
+     ],
+     [
+      "- s 7 12 s s s",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "step": 4000,
+   "counted": {
+    "weight_on_one": 0.4148949682712555,
+    "one": 0.835,
+    "to three": 0.835,
+    "to seven": 0.835,
+    "form": 0.835,
+    "starts later": 0.0,
+    "nothing": 0.165,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      167
+     ],
+     [
+      "- - - - - - -",
+      33
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.056915100663900375,
+    "one": 0.055,
+    "to three": 0.055,
+    "to seven": 0.055,
+    "form": 0.055,
+    "starts later": 0.0,
+    "nothing": 0.945,
+    "commonest": [
+     [
+      "- - - - - - -",
+      189
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      11
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.11397955566644669,
+    "one": 0.13,
+    "to three": 0.13,
+    "to seven": 0.13,
+    "form": 0.13,
+    "starts later": 0.0,
+    "nothing": 0.87,
+    "commonest": [
+     [
+      "- - - - - - -",
+      174
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      26
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.15178658068180084,
+    "one": 0.15,
+    "to three": 0.085,
+    "to seven": 0.06,
+    "form": 0.06,
+    "starts later": 0.68,
+    "nothing": 0.17,
+    "commonest": [
+     [
+      "- - - - - - -",
+      34
+     ],
+     [
+      "- - - s 7 12 12",
+      22
+     ],
+     [
+      "- - - - s 7 12",
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "step": 5000,
+   "counted": {
+    "weight_on_one": 0.4580692946910858,
+    "one": 0.805,
+    "to three": 0.805,
+    "to seven": 0.805,
+    "form": 0.805,
+    "starts later": 0.0,
+    "nothing": 0.195,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      161
+     ],
+     [
+      "- - - - - - -",
+      39
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.060208555310964584,
+    "one": 0.055,
+    "to three": 0.055,
+    "to seven": 0.055,
+    "form": 0.055,
+    "starts later": 0.0,
+    "nothing": 0.945,
+    "commonest": [
+     [
+      "- - - - - - -",
+      189
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      11
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.11792150139808655,
+    "one": 0.14,
+    "to three": 0.14,
+    "to seven": 0.14,
+    "form": 0.14,
+    "starts later": 0.0,
+    "nothing": 0.86,
+    "commonest": [
+     [
+      "- - - - - - -",
+      172
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      28
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.15603871643543243,
+    "one": 0.12,
+    "to three": 0.065,
+    "to seven": 0.035,
+    "form": 0.035,
+    "starts later": 0.495,
+    "nothing": 0.385,
+    "commonest": [
+     [
+      "- - - - - - -",
+      77
+     ],
+     [
+      "- - - s 7 12 12",
+      10
+     ],
+     [
+      "- - - s 7 12 -",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "step": 6000,
+   "counted": {
+    "weight_on_one": 0.45233631134033203,
+    "one": 0.86,
+    "to three": 0.86,
+    "to seven": 0.86,
+    "form": 0.86,
+    "starts later": 0.0,
+    "nothing": 0.14,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      172
+     ],
+     [
+      "- - - - - - -",
+      28
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.08359032869338989,
+    "one": 0.06,
+    "to three": 0.06,
+    "to seven": 0.06,
+    "form": 0.06,
+    "starts later": 0.0,
+    "nothing": 0.94,
+    "commonest": [
+     [
+      "- - - - - - -",
+      188
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      12
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.13466738164424896,
+    "one": 0.155,
+    "to three": 0.155,
+    "to seven": 0.155,
+    "form": 0.155,
+    "starts later": 0.0,
+    "nothing": 0.845,
+    "commonest": [
+     [
+      "- - - - - - -",
+      169
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      31
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.17563396692276,
+    "one": 0.135,
+    "to three": 0.045,
+    "to seven": 0.005,
+    "form": 0.005,
+    "starts later": 0.44,
+    "nothing": 0.425,
+    "commonest": [
+     [
+      "- - - - - - -",
+      85
+     ],
+     [
+      "- - s 7 12 - -",
+      6
+     ],
+     [
+      "- - 1 2 - 3 4",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "step": 7000,
+   "counted": {
+    "weight_on_one": 0.47236955165863037,
+    "one": 0.88,
+    "to three": 0.88,
+    "to seven": 0.88,
+    "form": 0.88,
+    "starts later": 0.0,
+    "nothing": 0.12,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      176
+     ],
+     [
+      "- - - - - - -",
+      24
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.07747360318899155,
+    "one": 0.075,
+    "to three": 0.075,
+    "to seven": 0.075,
+    "form": 0.075,
+    "starts later": 0.0,
+    "nothing": 0.925,
+    "commonest": [
+     [
+      "- - - - - - -",
+      185
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      15
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.1429464966058731,
+    "one": 0.185,
+    "to three": 0.185,
+    "to seven": 0.185,
+    "form": 0.185,
+    "starts later": 0.0,
+    "nothing": 0.815,
+    "commonest": [
+     [
+      "- - - - - - -",
+      163
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      37
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.1926148533821106,
+    "one": 0.245,
+    "to three": 0.0,
+    "to seven": 0.0,
+    "form": 0.0,
+    "starts later": 0.4,
+    "nothing": 0.355,
+    "commonest": [
+     [
+      "- - - - - - -",
+      71
+     ],
+     [
+      "- - s 7 12 - -",
+      8
+     ],
+     [
+      "1 - - - - - -",
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "step": 8000,
+   "counted": {
+    "weight_on_one": 0.4515429437160492,
+    "one": 0.905,
+    "to three": 0.905,
+    "to seven": 0.905,
+    "form": 0.905,
+    "starts later": 0.0,
+    "nothing": 0.095,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      181
+     ],
+     [
+      "- - - - - - -",
+      19
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.07757594436407089,
+    "one": 0.085,
+    "to three": 0.085,
+    "to seven": 0.085,
+    "form": 0.085,
+    "starts later": 0.0,
+    "nothing": 0.915,
+    "commonest": [
+     [
+      "- - - - - - -",
+      183
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      17
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.146271750330925,
+    "one": 0.225,
+    "to three": 0.225,
+    "to seven": 0.225,
+    "form": 0.225,
+    "starts later": 0.0,
+    "nothing": 0.775,
+    "commonest": [
+     [
+      "- - - - - - -",
+      155
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      45
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.20687934756278992,
+    "one": 0.31,
+    "to three": 0.045,
+    "to seven": 0.0,
+    "form": 0.0,
+    "starts later": 0.655,
+    "nothing": 0.035,
+    "commonest": [
+     [
+      "- - 1 - - - -",
+      11
+     ],
+     [
+      "1 2 - 3 4 - -",
+      9
+     ],
+     [
+      "- - - - - - -",
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "step": 9000,
+   "counted": {
+    "weight_on_one": 0.4662707448005676,
+    "one": 0.89,
+    "to three": 0.89,
+    "to seven": 0.89,
+    "form": 0.89,
+    "starts later": 0.0,
+    "nothing": 0.11,
+    "commonest": [
+     [
+      "1 2 3 4 5 6 7",
+      178
+     ],
+     [
+      "- - - - - - -",
+      22
+     ]
+    ]
+   },
+   "uncounted": {
+    "weight_on_one": 0.07741443812847137,
+    "one": 0.07,
+    "to three": 0.07,
+    "to seven": 0.07,
+    "form": 0.07,
+    "starts later": 0.0,
+    "nothing": 0.93,
+    "commonest": [
+     [
+      "- - - - - - -",
+      186
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      14
+     ]
+    ]
+   },
+   "new": {
+    "weight_on_one": 0.15009170770645142,
+    "one": 0.21,
+    "to three": 0.21,
+    "to seven": 0.21,
+    "form": 0.21,
+    "starts later": 0.0,
+    "nothing": 0.79,
+    "commonest": [
+     [
+      "- - - - - - -",
+      158
+     ],
+     [
+      "1 2 3 4 5 6 7",
+      42
+     ]
+    ]
+   },
+   "heap": {
+    "weight_on_one": 0.21567244827747345,
+    "one": 0.245,
+    "to three": 0.02,
+    "to seven": 0.0,
+    "form": 0.0,
+    "starts later": 0.61,
+    "nothing": 0.145,
+    "commonest": [
+     [
+      "- - 1 - - - -",
+      30
+     ],
+     [
+      "- - - - - - -",
+      29
+     ],
+     [
+      "- - - 1 - - -",
+      19
+     ]
+    ]
+   }
+  }
+ ]
+}
