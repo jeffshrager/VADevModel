@@ -754,3 +754,16 @@ Steps until the whole second time through is right for half of new toys with thr
 
 - **Twelve learners each, finer steps** (the second time through all right for half of new toys): both views 50 60 70 50 40 50 50 50 60 60 50 50; starting over alone 110 110 80 80 70 80 140 100 90 120 80 80. The enumerable view nearly halves the time even on top of starting over.
 - **Times through: my test was at fault.** Third word right for songs used with toys 89-98 percent (four learners looked at per run, both and enum). For songs never used, 2-12, but those same songs heard alone had fallen from 92-97 to 2-13 once toys began, as they were no longer heard. They had been forgotten, and half or more of the wrong words followed the second word in a used song. So "nobody counts the times through" is withdrawn. `toy4` keeps all songs alive (30 percent of scenes).
+
+### 2027-01-01, 11:55 pm: counting the times through, songs kept alive (`toy4`, four learners each)
+
+| | Both | Starting over | Enumerable | Neither |
+|---|---|---|---|---|
+| Songs used with toys, steps to half right | 800 300 400 500 | 250 650 500 400 | 200 200 200 130 | 130 160 250 200 |
+| Songs never used with toys or fingers, right at the end | 4 13 15 15 | 22 8 27 18 | 31 13 12 37 | 61 32 27 38 |
+| The toy itself, steps to half right | 60 80 80 60 | 130 160 130 100 | 650 650 1000 650 | 800 2000 2000 1000 |
+
+- **Against the hypothesis.** Counting whole runs is learned no sooner with the enumerable view, later with starting over, and reaches new songs least in those with both views. All come to about 90 percent with songs used that way. The songs themselves were not forgotten this time (91-99 alone).
+- The toy itself still comes soonest with both.
+- **A guess at why, not tested:** the enumerable view here was only ever met as a word when attention reaches a thing. A run is not a thing attention reaches, and its word comes in a pause in which, for starting over, nothing is ever said. The views are etched to the circumstances they were learned in. If so, having counted other sorts of things (claps, turns, not only things attended to) should help.
+- Decision for Jeff: what next.
