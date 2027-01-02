@@ -593,3 +593,19 @@ In half of the ordinary scenes things are named in turn, in step, up to seven of
 - **Modelled before.** Learning to count with pointing, often with recitation learned first: Rucinski; Pecyna and Cangelosi; Pecyna et al. 2020 (recites to ten and points before counting); De La Cruz et al. 2014 (number words in sequence with finger configurations); Fang et al. 2018; Sabathiel et al. 2020 (several counting tasks from a teacher's demonstrations; learning to touch or to recite first helps). Chang and Bisk 2025: transformers that recite a longer list perfectly still count poorly beyond the sizes met; the same as our "six". All train counting itself, with one list.
 - **Variety.** Gomez 2002: infants and adults pick up what stays the same only when what lies between varies most. Raventos et al. 2023: transformers solve new tasks in context only above a threshold of task diversity. So our effect of variety has precedents in both infants and networks. Not found: a model in which the *list* varies, or in which one learned way of attending spreads to sequences never met with things. The search was short, mostly of abstracts.
 - **Code for Sabathiel et al. 2020 (Jeff asked).** Not found: no link in the paper, nothing under the title or author on GitHub. Found on the way: Dulberg, Webb and Cohen 2021, whose agent carries counting beyond the trained sizes by using an arbitrary count sequence; there the separation of symbols from things is built in. Now in the paper.
+
+### 2027-01-01, 7:30 pm: starting unasked (`numseq_start.py`, `results/start1`)
+
+Ninety songs, fifty led, two to seven things, parent never falling silent partway. Half of led scenes use the count, one to seven. Led scenes are about 1 (fingers), 4 or 16 kinds of things, as many scenes in all; eight other kinds of line, and heaps, are never counted. Test: attention led along seven things, parent says nothing. Percent of 200 rows in which the learner starts with "one", four learners each:
+
+| Kinds counted | A counted kind | **A kind never seen** | A kind known but never counted | Heap |
+|---|---|---|---|---|
+| 1 | 87 86 86 86 | **23 18 22 23** | 7 8 6 8 | 8 9 8 9 |
+| 4 | 86 86 86 85 | **46 46 46 47** | 11 11 11 12 | 5 4 6 6 |
+| 16 | 82 82 81 81 | **64 66 62 60** | 20 21 14 20 | 3 4 3 4 |
+
+- **Variety of things counted decides how readily new things are counted unasked.** It also makes the learner count more of what it knows is not counted, but much less so.
+- **It comes whole.** In a line, a learner that says "one" goes on to "seven", one word to a thing, every time. In a heap it stops after "one", as attention jumps.
+- The learners agree suspiciously well because they all had the same kinds of things and the same test items. So the kinds are one sample, not four. Rerunning with kinds of its own for each learner (`--own`, `runs/start2`).
+- Starting is probably decided on the first look: how much the thing looks like counted rather than uncounted ones. Not checked.
+- Also running: the test of variety of songs with an LSTM (119,000 weights) in place of the transformer.

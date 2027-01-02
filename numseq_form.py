@@ -1,8 +1,8 @@
 """The form of what is said of a never-led song: one word, on arrival? python numseq_form.py LEARNER.pt LED"""
 import sys,torch,numseq_many as y
 from numseq_aloud import aloud
-from row_model import RowLearner
-torch.set_num_threads(1); path=sys.argv[1]; m=RowLearner(d=64,layers=2,heads=4); m.load_state_dict(torch.load(path)['model']); m.eval()
+from row_model import load_small
+torch.set_num_threads(1); path=sys.argv[1]; m = load_small(path)
 K=int(sys.argv[2]); L=y.SONGS[:K]; pairs={(s[i],s[i+1]) for s in L for i in range(6)}; allp={(s[i],s[i+1]) for s in y.SONGS[:90] for i in range(6)}
 n=w1=fl=fa=0; step=[0]*4; one=[0]*4
 for s in y.SONGS[K:90]:

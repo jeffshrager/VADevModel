@@ -1,0 +1,21 @@
+  ping 19:10:03 16 kinds 1 step 709 loss 0.850
+16 kinds, learner 1 1000 95s counted: one 52 (weight 33), to seven 52, silent 48 | uncounted: one 10 (weight 15), to seven 10, silent 90 | new: one 36 (weight 27), to seven 36, silent 64 | heap: one 1 (weight 5), to seven 0, silent 99
+  ping 19:11:03 16 kinds 1 step 1240 loss 0.732
+  ping 19:12:03 16 kinds 1 step 1916 loss 0.782
+16 kinds, learner 1 2000 192s counted: one 71 (weight 37), to seven 71, silent 29 | uncounted: one 18 (weight 18), to seven 18, silent 82 | new: one 55 (weight 32), to seven 55, silent 46 | heap: one 2 (weight 8), to seven 0, silent 98
+  ping 19:13:03 16 kinds 1 step 2434 loss 0.576
+16 kinds, learner 1 3000 303s counted: one 80 (weight 40), to seven 80, silent 20 | uncounted: one 27 (weight 19), to seven 27, silent 73 | new: one 67 (weight 35), to seven 67, silent 33 | heap: one 6 (weight 12), to seven 0, silent 94
+  ping 19:14:07 16 kinds 1 step 3001 loss 0.612
+  ping 19:15:07 16 kinds 1 step 3885 loss 0.820
+16 kinds, learner 1 4000 376s counted: one 80 (weight 37), to seven 80, silent 20 | uncounted: one 22 (weight 17), to seven 22, silent 78 | new: one 56 (weight 30), to seven 56, silent 44 | heap: one 4 (weight 9), to seven 0, silent 96
+  ping 19:16:07 16 kinds 1 step 4687 loss 0.630
+16 kinds, learner 1 5000 450s counted: one 90 (weight 41), to seven 90, silent 10 | uncounted: one 29 (weight 21), to seven 29, silent 71 | new: one 76 (weight 36), to seven 76, silent 24 | heap: one 11 (weight 16), to seven 0, silent 89
+  ping 19:17:07 16 kinds 1 step 5444 loss 0.749
+16 kinds, learner 1 6000 531s counted: one 88 (weight 41), to seven 88, silent 12 | uncounted: one 36 (weight 22), to seven 36, silent 64 | new: one 79 (weight 37), to seven 79, silent 21 | heap: one 9 (weight 12), to seven 0, silent 91
+  ping 19:18:07 16 kinds 1 step 6166 loss 0.600
+  ping 19:19:07 16 kinds 1 step 6984 loss 0.642
+16 kinds, learner 1 7000 609s counted: one 77 (weight 43), to seven 77, silent 23 | uncounted: one 18 (weight 17), to seven 18, silent 82 | new: one 61 (weight 37), to seven 61, silent 39 | heap: one 2 (weight 10), to seven 0, silent 98
+  ping 19:20:07 16 kinds 1 step 7714 loss 0.738
+16 kinds, learner 1 8000 690s counted: one 81 (weight 37), to seven 81, silent 19 | uncounted: one 20 (weight 15), to seven 20, silent 80 | new: one 62 (weight 31), to seven 62, silent 38 | heap: one 3 (weight 7), to seven 0, silent 97
+  ping 19:21:07 16 kinds 1 step 8458 loss 0.670
+16 kinds, learner 1 9000 767s counted: one 82 (weight 42), to seven 82, silent 18 | uncounted: one 20 (weight 16), to seven 20, silent 80 | new: one 64 (weight 35), to seven 64, silent 36 | heap: one 3 (weight 7), to seven 0, silent 97

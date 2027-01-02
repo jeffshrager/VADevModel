@@ -36,6 +36,26 @@ class RowLearner(nn.Module):
         return {k: f(h) for k, f in s.head.items()}
 
 
+class RecurrentLearner(nn.Module):
+    """The same streams, with an LSTM in place of the transformer and no code for a moment's place."""
+    def __init__(s, d=112):
+        super().__init__()
+        s.look = nn.Linear(D, d)
+        s.emb = nn.ModuleDict(dict(word=nn.Embedding(NW, d), move=nn.Embedding(NM, d), care=nn.Embedding(NC, d)))
+        s.rnn = nn.LSTM(d, d, batch_first=True)
+        s.head = nn.ModuleDict(dict(word=nn.Linear(d, NW), move=nn.Linear(d, NM), care=nn.Linear(d, NC), look=nn.Linear(d, D)))
+
+    def forward(s, x):
+        h, _ = s.rnn(s.look(x['look']) + sum(e(x[k]) for k, e in s.emb.items()))
+        return {k: f(h) for k, f in s.head.items()}
+
+
+def load_small(path):
+    """A saved small learner of either sort."""
+    d = torch.load(path)['model']; m = RecurrentLearner() if 'rnn.weight_ih_l0' in d else RowLearner(d=64, layers=2, heads=4)
+    m.load_state_dict(d); return m.eval()
+
+
 SIDE = 0.1      # weight of each non-word stream
 
 def loss_fn(out, x):

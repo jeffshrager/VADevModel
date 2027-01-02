@@ -5,9 +5,9 @@ moment, another word, an ordinary name, or nothing."""
 import collections, sys, torch
 import row_world as w, numseq_many as y
 from numseq_aloud import aloud
-from row_model import RowLearner
+from row_model import load_small
 torch.set_num_threads(1); path, k, known = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-m = RowLearner(d=64, layers=2, heads=4); m.load_state_dict(torch.load(path)['model']); m.eval()
+m = load_small(path)
 pairs = {(s[i], s[i + 1]) for s in y.SONGS[:k] for i in range(6)}; C = collections.Counter(); n = 0
 for s in y.SONGS[k:known]:
     if (s[2], s[3]) in pairs: continue
