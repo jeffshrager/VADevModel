@@ -456,3 +456,5 @@ Four learners each, in step and out of step, also hear the count to ten and do r
 - **No learner goes on from "do re mi"** (0 percent, all eight). Most go on with ordinary names, as they have learned that things may have any name.
 - So the songs and the fingers are kept apart. What was etched is the count to five on things, not "any song, one word to each thing".
 - Possible reasons: the song should come first (running: `numseq_order.py`); only one song was ever led along things, so nothing says that others could be.
+
+- **Priming (Jeff).** Priming primes a view: a bug found in a hotel room on vacation, and one found while giving a talk at the CIA. Now in the paper.
