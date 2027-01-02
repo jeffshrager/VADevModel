@@ -868,3 +868,22 @@ Steps of being led until half right, medians (own things / new things):
 - New things: the mean of the two orders hides that the piggies, led on toes only, reach new things slowly when first (200-300 steps or never half), the count in 32-52.
 - "How many": 36 (24-48), 40 (28-52), 56 (52-80).
 - Limits: four songs only, all of seven words; the controls are copies trained through the song in step, so each song is their first in step.
+
+### 2027-01-02, 9:45 am: duck-rabbit (`duck1`, `duck_second.py`; eight learners, 6,000 steps)
+
+After "one, two, three": four (sequencing, learned on fingers) or one (starting over, learned on another sort). Same fifty songs for both. Percent of rows gone through wholly in one way, led songs, means: on / over.
+
+| | On | Over |
+|---|---|---|
+| Row looks like fingers | 98 | 1 |
+| Row looks like the other ground | 1 | 99 |
+| New row, first thing finger-like | 67 | 25 |
+| The same row, first thing like the other | 38 | 50 |
+| The same kind of row, no cue | 55 | 38 |
+| After a silent glance at fingers / the other | 43 / 40 | 23 / 25 |
+
+- Same rows, only the first thing changed: on to over in 15-22 percent, over to on in 0, all eight learners.
+- Morph between grounds: smooth change. Mixed rows 2-9 percent in the middle with likeliest words, 6-15 with words drawn by chance.
+- **Second choice.** Of rows that went back, about 90 percent went back again at the midpoint, but most rows were already decided by their look. Only in rows with even chances at first (30-70 percent): 50 at the first choice, then 68 79 74 72 76 81 82 81. Selection alone would give about 53. So they lean to the way taken, without being bound to it.
+- **Songs never led:** whole rows 0-6 percent. Chance given to word four / word one: on fingers 22 / 5, on the other ground 9 / 13. Faint. These learners had 6,000 steps, and each view half the leading, less than where unled songs did well.
+- A critic can still say that context changes the next word. Whether a counted thing has a *place* is next.

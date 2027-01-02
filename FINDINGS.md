@@ -25,6 +25,7 @@ One line per finding. The idea behind each run: `RUNS.md`. The hypotheses: `HYPO
 | Do the views help in counting the toy's *runs*, as against its cards? | **No, they hinder it.** Having counted claps and jumps too does not mend this; why is not known | Fair: four learners each |
 | With a richer toy, told when to stop, does each of three views help with its own part? | **Starting over and *until*: yes.** Enumerable: helps with going round again, not with stopping | Good for these two (twelve learners each) |
 | Can a view get in the way of another part of the same model? | Yes: starting over delays learning when to stop. As it should (Jeff): one is surprised when something that is repeating stops, and so are they, before any toy. Later they also wrongly rest when it goes on, which this does not explain | Good |
+| Is the same row taken differently under two views (counting on, or starting over)? | **Yes, by degrees**, for led songs; faintly for songs never led. When torn, learners lean to the way they first took, but can slip | Good (eight learners, all alike) |
 | Does a thing take on something from being counted? | Not found, but not well tested | Open |
 
 **Main finding, if one sentence:** a view spreads to new cases when the guidance has been varied.
