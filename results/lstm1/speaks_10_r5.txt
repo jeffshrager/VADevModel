@@ -1,0 +1,2 @@
+lstm1/many_10of90_r5.pt 1460 | right, in step 8, right, other moment 0, other word 86, ordinary name 5, nothing 1
+lstm1/many_10of90_r5.pt | exactly one word, on arrival, at 4 5 6 7: 98 98 98 98 | wrong 4th words: 1327, of which follow the 3rd in some led song 31%, come from elsewhere in the same song 16%

@@ -21,7 +21,7 @@
 
 \begin{abstract}
 \noindent
-People understand new things through what they already know well. In View Application (VA), an abstract body of knowledge, a \emph{view}, colors whatever is at hand, and the thing takes on the view's structure. This is not an occasional feat. It goes on all the time, unnoticed, wherever there is thought. This paper asks how the ability develops. We follow one view from its beginnings: the \emph{enumerable} view, in which things are seen as something that can be counted. We propose that it is built in layers. First comes the sound of the count, learned as a song. Then a caregiver sings or says the count while leading the child's attention along a set of things, such as the fingers of a hand, and the synchrony of the two makes attending to things take on the order of the song. Once etched by practice, this way of attending is itself a view, which colors whatever else can be attended to one thing after another. We model this in a small network that learns only to predict what it will see, feel and hear next. Words that come in step with the movement of attention give the learner a \emph{form}: one word for each thing, as attention reaches it. Learners carry this form from fingers to blocks, and past the largest number of things they were ever led along. Whether a \emph{new} song can fill the form depends on how many songs they were led through. Learners led along their fingers through fifty songs go on, aloud and in step along blocks, with a song they have only ever sung; those led as often through ten do no better than guess. When learners go wrong they mostly keep the form and slip into another song. The errors, in other words, are coherent in the terms of the view. The experiments are exploratory.
+People understand new things through what they already know well. In View Application (VA), an abstract body of knowledge, a \emph{view}, colors whatever is at hand, and the thing takes on the view's structure. This is not an occasional feat. It goes on all the time, unnoticed, wherever there is thought. This paper asks how the ability develops. We follow one view from its beginnings: the \emph{enumerable} view, in which things are seen as something that can be counted. We propose that it is built in layers. First comes the sound of the count, learned as a song. Then a caregiver sings or says the count while leading the child's attention along a set of things, such as the fingers of a hand, and the synchrony of the two makes attending to things take on the order of the song. Once etched by practice, this way of attending is itself a view, which colors whatever else can be attended to one thing after another. We model this in a small network that learns only to predict what it will see, feel and hear next. Words that come in step with the movement of attention give the learner a \emph{form}: one word for each thing, as attention reaches it. Learners carry this form from fingers to blocks, and past the largest number of things they were ever led along. Whether a \emph{new} song can fill the form depends on how many songs they were led through. Learners led along their fingers through fifty songs go on, aloud and in step along blocks, with a song they have only ever sung; those led as often through ten do no better than guess. When learners go wrong they mostly keep the form and slip into another song. The errors, in other words, are coherent in the terms of the view. With nobody speaking, learners begin to count new things by themselves, the more readily the more those things resemble what they have counted, and having begun they carry it through. The experiments are exploratory.
 \end{abstract}
 
 \section{Introduction}
@@ -181,7 +181,7 @@ The silence turned out to be something we had taught. In three of every ten led 
 \begin{figure}[ht]
 \centering
 \includegraphics{unmet_songs}
-\caption{The next word of a song that was never met with things, said aloud by the learner at the fourth block. Each dot is one learner and each bar the mean of four. The same 23 songs were used throughout. \emph{Top:} how many songs, and how many things, learners were led through. \emph{Middle:} the ordinary names of other things came at random moments, so that only songs were ever in step. \emph{Bottom:} the parent fell silent partway along in three led scenes of ten.}
+\caption{The next word of a song that was never met with things, said aloud by the learner at the fourth block. Each dot is one learner and each bar the mean of four. The same 23 songs were used throughout. \emph{Top:} how many songs, and how many things, learners were led through. \emph{Middle:} the ordinary names of other things came at random moments, so that only songs were ever in step. \emph{Then:} the parent fell silent partway along in three led scenes of ten. \emph{Last:} a recurrent network in place of the transformer, raised like the first and fourth groups.}
 \label{fig:unmet}
 \end{figure}
 
@@ -196,24 +196,46 @@ The wrong words were not arbitrary either. In 57 to 82\% of cases after fifty so
 
 One might suspect that ``one word to a thing'' was learned from ordinary naming, since there too each thing was given a word as attention arrived. We therefore raised further learners for whom ordinary names came at random moments, so that the songs led along fingers were the only thing they ever met in step. The form survived (72 to 100\% at each of the last four blocks, and 90\% or more up to the sixth), and unmet songs were continued nearly as well as before (Figure~\ref{fig:unmet}, middle). The form comes from being led along the fingers.
 
-%START
 \subsection{Starting unasked}
 \label{sec:start}
 
-\todo{Running: what makes a learner begin to count when the parent says nothing at all, after being led along one, four or sixteen kinds of things.}
-%END
+So far the parent has begun every song. Finally we asked when a learner begins by itself. Learners were raised as before, with two changes. Half of the time they were led along, it was to the count from one to seven. And what they were led along was either always fingers, or one of sixteen kinds of things, as often in all. Eight other kinds of line, and heaps, were led along without being counted. In the test, attention was led along seven things and the parent said nothing. Each learner had kinds of things of its own.
+
+Table~\ref{tab:start} shows how often learners began with ``one.'' Those who had counted sixteen kinds of things did so for about six in ten lines of a kind they had never seen, against three in ten for those who had counted only fingers. They were also a little readier to count things they knew and had never counted.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Led along & A counted kind & A kind never seen & A kind never counted & A heap \\ \midrule
+Fingers only & 87, 86, 84, 82 & 22, 34, 28, 33 & 10, 6, 14, 10 & 5, 5, 5, 4 \\
+Sixteen kinds & 76, 86, 80, 70 & 57, 67, 60, 60 & 18, 10, 18, 14 & 4, 4, 4, 3 \\
+\bottomrule
+\end{tabular}
+\caption{How often learners began to count, in percent of 200 lines or heaps, when attention was led along things and nobody spoke. Each number is one learner. Eight earlier learners who had all been given the same kinds of things behaved alike, and four led along four kinds fell in between.}
+\label{tab:start}
+\end{table}
+
+Two things about this are worth noting. Whether a learner began depended on how near the first thing it saw lay to what it had counted before, as against what it had not. Among the new things least like those it had counted, learners led along sixteen kinds began in 7 to 11\% of lines; among those most like them, in 92 to 96\%; and the steps between were gradual. The wider ground that comes with variety is thus, at least for the most part, a matter of resemblance: with more kinds counted, a new thing is more likely to be near one of them. It need not mean that the learner has come to see things in general as countable.
+
+The other is that what was graded was only the beginning. Once a learner had said ``one'' in a line, it went on to ``seven,'' one word to a thing, every time. In a heap, where attention jumps from place to place, it never did. The view was brought on by degrees, but it came whole.
+
+\subsection{Another kind of network}
+
+Transformers might owe these results to their particular way of looking back over a scene. We therefore repeated the main comparison, between fifty songs and ten, with a recurrent network of about the same size (an LSTM with 112 units). It showed the same difference, somewhat larger (Figure~\ref{fig:unmet}, last two rows), and the same form in its errors.
+
 
 \section{Discussion}
 
 Two things are learned when a child is led along its fingers to a song, and they are learned under different conditions. One is the form of the view: one word to each thing, in order, as attention reaches it. This comes from synchrony, and it spreads readily, to new things, to more of them, and to songs that the learner gets wrong. The other is the freedom of that form from any particular content. This comes from variety. A learner led through a few songs has a view made partly of those songs. A learner led through many has one from which the songs have begun to drop out. That is what we mean by a deep abstraction: not something further from experience, but what is left standing after many experiences of the same kind.
 
-\paragraph{Coloring.} The results also give some substance to the idea that a view colors things, more or less strongly, instead of being switched on. A single number word makes the learner expect something a little like a finger. A song that has never been near a thing is expected, faintly and in step, by learners who do not say it. Nothing in the network reaches for the view, and there is no moment at which it is selected.
+\paragraph{Coloring.} The results also give some substance to the idea that a view colors things, more or less strongly, instead of being switched on. A single number word makes the learner expect something a little like a finger. A song that has never been near a thing is expected, faintly and in step, by learners who do not say it. Learners left to themselves begin to count the more readily, the closer things are to those they have counted. Nothing in the network reaches for the view. How far it colors a scene depends on how close the present ground is to the ground on which it was etched.
 
 \paragraph{Coherence.} We have claimed that VA may lead one to see a thing wrongly but not incoherently. The learners' errors are of this kind. They lose the song and keep the count. An incoherent result would have been easy to produce: words bunched together, skipped, or said while attention rested, as the learners raised out of step did. This is not proof of the claim, which is about views in general, but it is what the claim leads one to expect once a view has formed.
 
 \paragraph{Children.} Two predictions follow. Children who have been led along things with many different sequences, such as the alphabet, the days of the week, or the names of the people around a table, should more readily go along things with a new sequence than children who have had as much practice with the count alone. And their errors with a new sequence should keep one word to a thing, and run off into sequences they already know. Nobody is led along their fingers through fifty songs, and we attach no importance to the number. \check{Parents do supply the synchrony: mothers teaching a new word tend to say it in time with moving the object, and most of all to the youngest infants} \cite{gogate2000}.
 
-\paragraph{Limits.} The parent always begins the song along the blocks, so the learner is shown the form before it continues it; Section~\ref{sec:start} takes this up. Unmet songs are continued mostly along lines. In heaps learners do much worse, so that the view remains tied to things in a row. Performance also fades after the fourth thing. We have studied one small kind of network, with few learners, and chose each experiment in the light of the last. One result we do not understand: learners whose parent sometimes fell silent had the right word of an unmet song in mind \emph{more} often than those who spoke. Finally, the learner knows nothing of how many things there are. It has the beginning of a view of things as enumerable, and not of number.
+\paragraph{Limits.} New songs are continued only after the parent has begun them, so the learner is shown the form first. Where it begins by itself, with the count, it does so mostly by resemblance (Section~\ref{sec:start}). Unmet songs are continued mostly along lines. In heaps learners do much worse, so that the view remains tied to things in a row. Performance also fades after the fourth thing. We have studied two small networks, with few learners, and chose each experiment in the light of the last. One result we do not understand: learners whose parent sometimes fell silent had the right word of an unmet song in mind \emph{more} often than those who spoke. Finally, the learner knows nothing of how many things there are. It has the beginning of a view of things as enumerable, and not of number.
 
 \paragraph{What comes next.} The account says that each view, once formed, helps to form the next. We have shown two layers, a song and the leading of attention, making a third thing that neither contains. The natural next layer is ``how many,'' in which the last word said comes to stand for all the things together. The learner here is equally plastic throughout. In a developing brain, what is etched early may be fixed while later regions form around it \cite{shragerjohnson1996}, and whether that makes the early view color more of what follows is a question for a learner that grows.
 

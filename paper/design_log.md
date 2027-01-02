@@ -609,3 +609,10 @@ Ninety songs, fifty led, two to seven things, parent never falling silent partwa
 - The learners agree suspiciously well because they all had the same kinds of things and the same test items. So the kinds are one sample, not four. Rerunning with kinds of its own for each learner (`--own`, `runs/start2`).
 - Starting is probably decided on the first look: how much the thing looks like counted rather than uncounted ones. Not checked.
 - Also running: the test of variety of songs with an LSTM (119,000 weights) in place of the transformer.
+
+### 2027-01-01, 7:55 pm: own kinds for each learner, resemblance, and a recurrent network
+
+- **Starting unasked, with kinds of its own for each learner** (`results/start2`): starts on kinds never seen: fingers only 22 34 28 33, sixteen kinds 57 67 60 60. Counted kinds 87 86 84 82 and 76 86 80 70; known but never counted 10 6 14 10 and 18 10 18 14; heaps 3 to 5. The earlier result holds.
+- **It is graded by resemblance** (`numseq_resemble.py`, 1,500 new lines per learner). By fifths of how much nearer the first look is to a counted than to a never-counted kind, sixteen-kind learners start in 7-11, 36-51, 64-83, 81-89, 92-96 percent; finger learners 0, 0-1, 5-13, 33-51, 81-85. So most of the effect of variety here is that a new thing is likelier to be near something counted. Not evidence that things in general are seen as countable. But it is coloring by closeness of ground.
+- The start is graded, what follows is whole: whoever says "one" in a line goes on to "seven".
+- **LSTM** (`results/lstm1`, 119,000 weights): never-led song, same 23 songs: fifty led 42 58 47 85, ten led 2 2 6 9. One word on arrival 94-100 percent. All sing the songs perfectly alone. So not a peculiarity of transformers.
