@@ -6,6 +6,8 @@ A new stream carries happenings: twelve kinds, such as a clap or a stomp, which 
                  Nothing is attended to and nothing is said. Which happenings, and how many, are new each time
 GROUP = both, enum, over or neither. A group without a view gets the same things without what makes the view: fingers led
 along with names out of step; happenings with the same pauses that never start over. All have the same amount of everything.
+--wide count: in half of the scenes of being led along, claps, jumps and the like are counted instead, with nothing attended
+to. --wide seen: the same deeds, with names out of step. Whole runs of happenings are never counted in either.
 Tests. Enumerable: as numseq_many.py, next words aloud along seven blocks. Starting over: the second time through, which
 happening is likeliest next, at the start and after it; for three, four and, never met, five happenings."""
 import argparse, json, os, random, time
@@ -13,7 +15,7 @@ import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 import row_world as w, hand_world as h, numseq as q, numseq_many as y
 from row_model import RowLearner, loss_fn
 
-NA = 13; y.KNOWN, y.UPTO, y.STOPS, y.LOOSE = 90, 7, 0, True
+NA = 13; y.KNOWN, y.UPTO, y.STOPS, y.LOOSE = 90, 7, 0, True; WIDE = ''
 class TwoLearner(RowLearner):
     def __init__(s, d=64, layers=2, heads=4):
         super().__init__(d, layers, heads); s.act = nn.Embedding(NA, d); s.head['act'] = nn.Linear(d, NA)
@@ -40,8 +42,18 @@ def happen(R, k, laps, over=True):
 def apart(R):
     e = w.Episode(R); n = R.randint(2, 7); rest = q.gaps(R, n); q.looks(e, R, n, h.SKIN); names = w.names_for(R, n)
     return q.play(e, n, rest, q.along(R), dict(zip(sorted(R.sample(range(1, sum(rest) + 1), n)), names)))
+DEEDS = ('event', 'remove', 'follow', 'other-row', 'far-left', 'far-right', 'moved')   # movements never used with things here
+def deeds(R, count):
+    """Two to seven claps, jumps or the like, nothing attended to: one deed over and over, or a new one each time."""
+    e = w.Episode(R); e.act = []; n = R.randint(2, 7); rest = q.gaps(R, n); song = R.choice(y.SONGS[:50]); names = w.names_for(R, n); own = R.random() < .5; same = R.random() < .5
+    pick = (lambda: R.choice(DEEDS)) if own else (lambda: R.randrange(1, NA)); d = pick(); at = [sum(rest[:j]) for j in range(n)]
+    words = {t + 1: song[j] for j, t in enumerate(at)} if count else dict(zip(sorted(R.sample(range(1, sum(rest) + 1), n)), names))
+    for t in range(sum(rest) + 1):
+        hit = t in at; d = d if same or not hit else pick(); e.step(move=d if hit and own else 'none', word=words.get(t, w.SIL)); e.act.append(d if hit and not own else 0)
+    return e
 def scene(R, enum, over):
     u = R.random()
+    if WIDE and .25 <= u < .55 and R.random() < .5: return deeds(R, enum and WIDE == 'count')
     if u < .25: return y.sung(R, R.choice(y.SONGS[:90]))
     if u < .55: return y.led(R, R.choice(y.SONGS[:50])) if enum else apart(R)
     return y.loose(R) if u < .7 else happen(R, R.randint(2, 4), R.randint(2, 4), over)[0]
@@ -68,5 +80,5 @@ def main(a):
     f = f'{a.out}/{a.group}_r{a.rep}'; json.dump(dict(group=a.group, rep=a.rep, hist=hist), open(f + '.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f + '.pt')
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('group', choices=('both', 'enum', 'over', 'neither')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--out', default='runs/two1')
-    a = p.parse_args(); os.makedirs(a.out, exist_ok=True); main(a)
+    p = argparse.ArgumentParser(); p.add_argument('group', choices=('both', 'enum', 'over', 'neither')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=9000); p.add_argument('--out', default='runs/two1'); p.add_argument('--wide', default='', choices=('', 'count', 'seen'))
+    a = p.parse_args(); WIDE = a.wide; os.makedirs(a.out, exist_ok=True); main(a)
