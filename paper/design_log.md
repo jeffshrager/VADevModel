@@ -415,3 +415,20 @@ The hand network (kind 'lines') is fixed and a new network of the same size is a
 - **The cost** of names that fight the hand shows only when the hand itself speaks: 3,096 against 2,520 for new words. For tint and on top, hearing the hand helps with any fixed order, which is knowledge of place and not of the names.
 - **Nothing came along untaught.** Helped at the first three blocks only, every wiring ended at 0 on the fourth and fifth. Where the hand speaks, the fourth was right 48 percent of the time before any help, and teaching one to three *wiped that out*. Likewise turning back mostly fails: the new part learns what to say at which moment, not at which place.
 - **Muting.** Naming sorts of things, which has nothing to do with the hand, falls from 98-99 to 79-87 (listen), 29-47 (tint), 8-80 (listen, hand speaks) and 0-2 (on top). So 'listen' is colored rather than seeing through, and is helped least; 'on top' is blind. A network that has never met silence from the hand may also just be thrown by it, so the middle figures are hard to read.
+
+### 2027-01-01, early evening: numseq and synchrony (`numseq.py`, `results/numseq1`)
+
+**Jeff's proposal.** The sound sequence and the sequence of attention are bound together by the parent leading the child through finger counting, and their synchrony is what etches the view: *numseq*. So the view is the coupling, not the hand.
+
+**Test.** All learners hear "one two three four five" in order, equally often, and are led along fingers in order, equally often. What differs is whether the words come in step with attention, on their own clock in the same scene, or apart. Then a parent leads them along things never counted, counts to three, and falls silent. Attention rests at the third thing for seven moments and is then led on. Weight on any number word, blocks in a line, means of three learners:
+
+| Raised with words | While attention rests | When it arrives at the fourth | Share of that on "four" |
+|---|---|---|---|
+| in step | 0 0 0 0 | 67 (85, 28, 88) | 100 |
+| on their own clock | 40 50 49 1 | 0 | (52) |
+| apart | 6 3 1 0 | 0 | (36) |
+
+- **Synchrony makes the difference.** The in-step learners wait and then say "four" when attention moves. The out-of-step learners go by the clock: "four" is due a few moments after "three", wherever attention is, and is then given up. Learners raised apart hardly expect numbers where there is anything to attend to.
+- **It carries to heaps** (66 on arrival at the fourth), which the hand as a view did not in silence. It is tied to attention moving on, not to lines.
+- **The count does not go on by itself.** At the fifth, with the fourth unspoken, number words fall to 14 for blocks. The parent's silence was met in training as the end of counting.
+- Limits: three learners each, one of the three much weaker than the others. Some carrying over to new looks is expected, as looks were useless in training; what is new is that what carries over depends on synchrony alone.
