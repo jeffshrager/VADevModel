@@ -729,3 +729,9 @@ Songs never led, last two words a new pair, three to five blocks, same number of
 
 - Aim: several views applied to one new thing, making a model of it, which is not itself a view. The thing will be a toy with a row of cards that does something at each, and then goes through the row again. Enumerable: one happening at each card, in order. Starting over: after one time through, the next is known. Both: each time through can itself be counted, which neither view gives. Judge by how soon the toy is learned.
 - Step 1, running: four groups (both views, either, neither) with the same amount of the same things. Happenings are a stream of their own, apart from words, so that the two views do not compete for one slot. Where they may clash is at the last thing: go on, stop, or go back.
+
+### 2027-01-01, 10:31 pm: the two views side by side (`two1`, four learners each)
+
+- **Starting over** is learned fully and is not hurt: with three or four happenings 98-100 percent, with five, never met, 80-96; the same with and without the enumerable view. Without it, 0-8.
+- **The enumerable view** keeps led songs (94-100) but reaches songs never led less well when raised with starting over: first silent thing 22 28 48 34 against 45 40 72 76 alone. So there is interference, in what the view reaches and not in what it was taught. The network may be too small for both, or starting over, which copies what was met before, may draw learners to known songs. Not settled.
+- Not broken, and it weighs against the hypothesis, so on to the toy (`toy1`). A bigger network is the thing to try if the toy is unclear.
