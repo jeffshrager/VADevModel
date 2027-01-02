@@ -348,3 +348,11 @@ Percent, final test (1,000 items), view stated, practised lengths unless noted:
 - **Number without a view** (`row_unannounced.py`): the planned comparison is not usable, because showing "next" first lowered the scores even when a view followed (from 93-98% to 37-79%). With neither direction nor view, learners still go the asked number of steps, though they cannot know which way: for "two after" they are right 57-58% and exactly the wrong way 27-31% of the time (`rows`). So the announcement is not what makes them use number on a row. Having practised number on rows is enough to explain it; it is not evidence of VA.
 
 Nothing further is to be trained until discussed with Jeff.
+
+### 2026-12-31, evening: the hand as the view, and what applying it means (discussion with Jeff; no design settled)
+
+- **The hand (Jeff).** Begin with children's massive practice at counting the fingers of one hand. That is the view: a small set of items next to one another, having names.
+- **No reaching (Jeff).** The learner does not choose or call up the view. It is etched into the network, so that everything is colored by it at least a little, depending on how closely the present ground fits the view's own ground. That ground is something quasi-perceptual which rings through the network according to the context. This is what the question about transistors was after: something seen activates the etched view.
+- **Not a passage (Jeff).** Things do not pass *through* the view; they get colored by it. The paper said otherwise and is corrected.
+- **Possible signs (Claude's suggestions).** A slight expectation of number words, in order, when nothing calls for them; more of it the more hand-like the situation; interference when things side by side are named in conflict with the hand.
+- **Open.** What the fit is a fit of, in a world where looks are random and objects are seen one at a time.
