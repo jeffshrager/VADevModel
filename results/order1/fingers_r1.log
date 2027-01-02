@@ -1,0 +1,28 @@
+fingers 1 250 33s blocks number: 100 100 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 48 43 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 500 59s blocks number: 95 95 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 60 60 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:19:25 fingers 1 step 511 loss 0.441
+fingers 1 750 83s blocks number: 98 98 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 20 20 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 1000 106s blocks number: 92 92 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 3 3 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:20:25 fingers 1 step 1169 loss 0.424
+fingers 1 1250 130s blocks number: 38 38 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 3 3 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 1500 154s blocks number: 23 23 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 1750 177s blocks number: 97 97 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 2 2 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:21:25 fingers 1 step 1790 loss 0.385
+fingers 1 2000 200s blocks number: 100 100 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 13 13 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 2250 223s blocks number: 100 100 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 60 60 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:22:25 fingers 1 step 2455 loss 0.406
+fingers 1 2500 246s blocks number: 98 98 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 7 7 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 2750 273s blocks number: 60 60 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 98 98 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 3000 301s blocks number: 88 88 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 100 100 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:23:26 fingers 1 step 3001 loss 0.486
+fingers 1 3250 332s blocks number: 100 100 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 95 95 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 3500 361s blocks number: 97 97 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 63 63 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:24:26 fingers 1 step 3501 loss 0.475
+fingers 1 3750 390s blocks number: 55 55 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 4000 420s blocks number: 45 45 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 12 12 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:25:26 fingers 1 step 4010 loss 0.400
+fingers 1 4250 450s blocks number: 17 17 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 5 5 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 4500 482s blocks number: 48 48 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 40 40 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:26:27 fingers 1 step 4501 loss 0.454
+fingers 1 4750 514s blocks number: 17 17 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 22 22 0 0 0 0 0 | heap solfa: 0 0 0 0 
+fingers 1 5000 544s blocks number: 18 18 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 23 23 0 0 0 0 0 | heap solfa: 0 0 0 0 

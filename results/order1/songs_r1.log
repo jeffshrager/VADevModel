@@ -1,0 +1,29 @@
+songs 1 250 36s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:19:25 songs 1 step 481 loss 0.483
+songs 1 500 64s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 750 90s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 1000 115s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:20:25 songs 1 step 1048 loss 0.543
+songs 1 1250 143s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 1500 169s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:21:25 songs 1 step 1622 loss 0.489
+songs 1 1750 194s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 2000 220s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:22:25 songs 1 step 2218 loss 0.508
+songs 1 2250 245s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 2500 273s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 2750 300s blocks number: 63 63 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 63 27 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:23:26 songs 1 step 2751 loss 0.530
+songs 1 3000 333s blocks number: 22 22 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 97 85 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:24:26 songs 1 step 3245 loss 0.387
+songs 1 3250 363s blocks number: 22 22 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 78 63 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 3500 393s blocks number: 82 82 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 98 98 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:25:26 songs 1 step 3738 loss 0.425
+songs 1 3750 424s blocks number: 33 33 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 87 87 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 4000 455s blocks number: 28 28 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 88 88 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:26:26 songs 1 step 4205 loss 0.410
+songs 1 4250 489s blocks number: 40 40 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 75 75 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 4500 522s blocks number: 45 45 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 72 72 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:27:26 songs 1 step 4670 loss 0.366
+songs 1 4750 551s blocks number: 30 30 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 82 82 0 0 0 0 0 | heap solfa: 0 0 0 0 
+songs 1 5000 577s blocks number: 42 42 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 72 72 0 0 0 0 0 | heap solfa: 0 0 0 0 

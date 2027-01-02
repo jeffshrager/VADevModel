@@ -1,0 +1,29 @@
+together 3 250 37s blocks number: 95 97 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:19:25 together 3 step 463 loss 0.465
+together 3 500 66s blocks number: 100 100 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 2 2 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 750 93s blocks number: 85 85 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 0 0 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 1000 119s blocks number: 45 45 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 2 2 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:20:25 together 3 step 1008 loss 0.519
+together 3 1250 148s blocks number: 85 85 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 75 73 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 1500 174s blocks number: 88 88 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 97 97 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:21:25 together 3 step 1565 loss 0.449
+together 3 1750 200s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 43 43 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 2000 227s blocks number: 0 0 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 92 90 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:22:25 together 3 step 2138 loss 0.429
+together 3 2250 254s blocks number: 97 97 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 97 93 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 2500 282s blocks number: 47 47 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 100 100 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:23:25 together 3 step 2678 loss 0.465
+together 3 2750 311s blocks number: 63 63 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 82 82 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 3000 342s blocks number: 72 72 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 90 47 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:24:25 together 3 step 3154 loss 0.443
+together 3 3250 373s blocks number: 30 30 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 88 88 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 3500 403s blocks number: 53 53 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 73 73 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:25:25 together 3 step 3646 loss 0.391
+together 3 3750 434s blocks number: 32 32 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 95 95 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 4000 466s blocks number: 15 15 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 52 52 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:26:25 together 3 step 4115 loss 0.402
+together 3 4250 500s blocks number: 68 68 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 38 38 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 4500 532s blocks number: 58 58 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 72 72 0 0 0 0 0 | heap solfa: 0 0 0 0 
+  ping 17:27:26 together 3 step 4582 loss 0.413
+together 3 4750 560s blocks number: 52 52 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 47 47 0 0 0 0 0 | heap solfa: 0 0 0 0 
+together 3 5000 585s blocks number: 60 60 0 0 0 0 0 | blocks solfa: 0 0 0 0 | heap number: 70 70 0 0 0 0 0 | heap solfa: 0 0 0 0 

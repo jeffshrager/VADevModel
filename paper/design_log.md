@@ -460,3 +460,20 @@ Four learners each, in step and out of step, also hear the count to ten and do r
 - **Priming (Jeff).** Priming primes a view: a bug found in a hotel room on vacation, and one found while giving a talk at the CIA. Now in the paper.
 - **Coherence again (Jeff).** VA is fundamental and ubiquitous, but what it gives is not just mush: the results cohere, based on the abstraction. Now stated in the introduction. For the experiments: priming one right word is not enough; what matters is whether the consequences come together as a set.
 - **What priming is (Jeff).** To say that something primes the microphone or the insect meaning is to say that the spying or the insect abstraction colors one's understanding of the *setting*. So the example is VA, and not merely the selection of a stored word meaning as the paper first had it. Corrected.
+
+### 2027-01-01, evening: songs first? And does one word color the setting?
+
+**Order** (`numseq_order.py`, `results/order1`; three learners each, equal numbers of songs and finger countings). Ten things, parent says "one two three" in step, then only leads. Final percent right on blocks at the fourth and fifth / at the sixth:
+
+| | Learner 1 | 2 | 3 |
+|---|---|---|---|
+| Songs first | 42 / 0 | 28 / 0 | 60 / 0 |
+| Together | 38 / 0 | 48 / 0 | 60 / 0 |
+| Fingers first | 18 / 0 | 57 / **28** | 100 / 2 (heap 92 / **28**) |
+
+- Songs first did not help. The only learners ever to say "six" of a sixth thing met the *fingers* first and the songs afterwards: two of three, at best 45 percent, and never "seven". This is the opposite of what was proposed, in three learners, and may be peculiar to the model.
+- Do re mi never carried over, in any order. Scores jump about a great deal from test to test.
+
+**The setting** (`numseq_setting.py`). The learner also predicts what it will *see*. If the parent says "one" at the first block, the next look it expects leans 25-31 percent of the way towards skin; after an ordinary name, or nothing, 0. All three in-step learners; the two out-of-step learners tried do the same (25, 27), the one raised apart does not (3). So one word colors what is expected beyond words, and this needs the words and the hand to have been met together, but not in step.
+
+**Next, running:** `numseq_many.py`: one, four or eleven of twelve songs led along fingers; does the twelfth come across?

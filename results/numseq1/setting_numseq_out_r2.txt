@@ -1,0 +1,7 @@
+numseq_out_r2.pt
+   blocks     "one"        skin-like:  0.27  0.19  0.25  0.05   attention moves on now: 0.58 0.66 1.00 0.59
+   blocks     "name"       skin-like: -0.02  0.01  0.09  0.00   attention moves on now: 0.59 0.56 1.00 0.73
+   blocks     "nothing"    skin-like: -0.02  0.02  0.12 -0.02   attention moves on now: 0.61 0.56 1.00 0.69
+   known line "one"        skin-like:  0.34  0.20  0.28  0.11   attention moves on now: 0.59 0.65 1.00 0.50
+   known line "name"       skin-like:  0.05  0.06  0.16  0.07   attention moves on now: 0.59 0.68 1.00 0.64
+   known line "nothing"    skin-like:  0.08  0.08  0.18  0.06   attention moves on now: 0.61 0.64 1.00 0.60
