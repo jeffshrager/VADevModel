@@ -1,0 +1,1 @@
+lines-shuffled_r1_tint_count_part_r1 15s | help until learned 1983 | start 100 0 0 0 0 | end 92 98 100 0 0 | back 96 98 100 0 100 0 | sorts 100 | muted: there 100 0 100 0 0 sorts 68

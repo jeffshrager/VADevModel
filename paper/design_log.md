@@ -398,3 +398,20 @@ Fingers look different each time ('dressed'). Three scenes in ten are now lines 
 - **The order still comes across.** After "one", the right number for blocks 2-5 gets 100 99 97 78 of the weight among one to five (shuffled names: 26 25 23 27). At the sixth, "four" gets 95. In silence 69 72 50 17, of a faint total.
 - **"One" drowns the fit.** It makes numbers expected even along lines known never to be counted, and in heaps, which is new: learners raised on hands only expected 1 there. In heaps the order is lost after the second thing.
 - Limit: "one" was only ever heard of fingers, so it is itself a strong sign of a hand.
+
+### 2026-12-31, late: network grown around the hand (`hand_grow.py`, `results/grow1`)
+
+The hand network (kind 'lines') is fixed and a new network of the same size is added, in five wirings. It learns to name five blocks in a line; a parent gives the name only when the learner is wrong. Corrections needed until 95 percent right (means; three learners, shuffled two; * one learner never got there and is left out):
+
+| Wiring | one two three four five | three one four five two | five new words | one to five, *shuffled* hand |
+|---|---|---|---|---|
+| deaf | 4,002 | 3,573* | 3,633 | |
+| listen (attention to world and hand) | 3,176 | 2,735 | 3,718 | 3,869* |
+| tint (hand added in) | 1,209 | 1,522 | 1,778 | 3,096 |
+| on top (hand only) | 649 | 1,382 | 1,365 | 2,214 |
+| listen, and the hand speaks | 351 | 3,096 | 2,520 | 2,006 |
+
+- **A range (Jeff: this may be part of the result).** The more directly the hand is heard, the less help the hand's own names need: 4,002 down to 351. Little of this is seen with the shuffled hand.
+- **The cost** of names that fight the hand shows only when the hand itself speaks: 3,096 against 2,520 for new words. For tint and on top, hearing the hand helps with any fixed order, which is knowledge of place and not of the names.
+- **Nothing came along untaught.** Helped at the first three blocks only, every wiring ended at 0 on the fourth and fifth. Where the hand speaks, the fourth was right 48 percent of the time before any help, and teaching one to three *wiped that out*. Likewise turning back mostly fails: the new part learns what to say at which moment, not at which place.
+- **Muting.** Naming sorts of things, which has nothing to do with the hand, falls from 98-99 to 79-87 (listen), 29-47 (tint), 8-80 (listen, hand speaks) and 0-2 (on top). So 'listen' is colored rather than seeing through, and is helped least; 'on top' is blind. A network that has never met silence from the hand may also just be thrown by it, so the middle figures are hard to read.

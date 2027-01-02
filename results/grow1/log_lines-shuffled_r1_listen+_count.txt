@@ -1,0 +1,1 @@
+lines-shuffled_r1_listen+_count_r1 17s | help until learned 1996 | start 0 12 9 3 20 | end 96 100 100 100 100 | back 99 100 100 100 0 0 | sorts 98 | muted: there 100 3 100 17 0 sorts 22

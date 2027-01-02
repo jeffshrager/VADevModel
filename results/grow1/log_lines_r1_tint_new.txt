@@ -1,0 +1,1 @@
+lines_r1_tint_new_r1 15s | help until learned 1809 | start 0 0 0 0 0 | end 90 96 100 100 100 | back 90 97 100 100 0 0 | sorts 100 | muted: there 96 0 2 87 92 sorts 88

@@ -1,0 +1,1 @@
+lines_r3_deaf_odd_r3 16s | help until learned 3507 | start 0 100 0 0 0 | end 95 99 62 99 100 | back 98 99 60 98 0 0 | sorts 99 | muted: there 95 99 62 99 100 sorts 99

@@ -1,0 +1,1 @@
+lines_r1_listen_count_r1 17s | help until learned 2576 | start 100 0 0 0 0 | end 97 100 100 98 86 | back 97 100 100 97 0 0 | sorts 99 | muted: there 98 28 99 0 0 sorts 98

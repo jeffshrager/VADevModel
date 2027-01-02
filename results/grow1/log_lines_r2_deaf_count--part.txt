@@ -1,0 +1,1 @@
+lines_r2_deaf_count_part_r2 14s | help until learned None | start 100 0 0 0 0 | end 90 100 0 0 0 | back 89 100 0 0 0 100 | sorts 100 | muted: there 90 100 0 0 0 sorts 100
