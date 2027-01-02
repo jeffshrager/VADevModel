@@ -15,7 +15,7 @@ import torch, torch.nn as nn
 import row_world as w, hand_world as h, numseq as q, numseq_many as y, two_views as v
 
 GROUPS = dict(all=(1, 1, 1), noenum=(0, 1, 1), noover=(1, 0, 1), nountil=(1, 1, 0), none=(0, 0, 0))
-GRID = list(range(0, 201, 20)) + [250, 300, 400, 500, 650, 800, 1000, 1250, 1500, 2000, 2500, 3000]
+GRID = sorted({*range(0, 201, 20), *range(250, 1001, 50), 1250, 1500, 2000, 2500, 3000})
 def until(R, real, song=None, goal=None, stop=None):
     """Gives also the moment of the last thing said or done."""
     e = w.Episode(R); e.act = []; sung = song is not None or R.random() < .5; line = song or (R.choice(y.SONGS[:90]) if sung else R.sample(range(1, v.NA), 7))

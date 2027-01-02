@@ -780,3 +780,20 @@ Steps until the whole second time through is right for half of new toys with thr
 - **Widening does not help.** My explanation (etched to attention reaching a thing) finds no support. Why the views hinder counting runs is open.
 - By the way: learners with the enumerable view only, who met claps in either way, learn the toy itself sooner (250-400 steps against 650-1000). As it makes no difference whether the claps were counted, it is from meeting one deed over and over, and not from the view.
 - The richer toy (`rich1`) therefore uses the narrow version.
+
+### 2027-01-02, 2:10 am: a toy told how far to go (`rich1`; four learners each, 2,000 steps with toys)
+
+All views were learned by those meant to have them (*until* 74-96 percent against 0-5 without; starting over 92-100 against 0-10 for three to five; led songs 92-100).
+
+| Lacking | Second run right, steps to half | When to stop (used songs), steps to half | New songs, right at the end |
+|---|---|---|---|
+| nothing | 180 120 180 120 | 800 400 500 500 | 39 43 63 51 |
+| enumerable | 300 250 250 250 | 500 650 650 1000 | 45 37 39 27 |
+| starting over | 650 1250 800 1000 | 650 500 250 300 | 57 35 41 45 |
+| until | 120 120 120 100 | 1000 650 650 800 | 30 43 23 32 |
+| all three | 1500 never 1500 1250 | 650 500 500 1500 | 42 55 55 21 |
+
+- **Going round again:** as in the simpler toy, and with no overlap between groups apart from *until*, which makes no such difference (if anything those without it are a little sooner).
+- **When to stop:** the learner without *until* is later than the one with all three in each of the four pairs, as hoped, but the ranges overlap. Those lacking starting over tend to be the soonest, as if starting over led attention to be expected back at the first card every time. Those with no view at all are not clearly worse than those with all. So the three-view story is not shown for this part.
+- *Until* in its own songs fades while they are with toys (about 84 to 34 percent on average in those with all three), as it is no longer met. Only songs are kept alive.
+- Followed by `rich2`: eight more of each, finer steps.
