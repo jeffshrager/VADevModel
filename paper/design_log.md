@@ -349,7 +349,7 @@ Percent, final test (1,000 items), view stated, practised lengths unless noted:
 
 Nothing further is to be trained until discussed with Jeff.
 
-### 2026-12-31, evening: the hand as the view, and what applying it means (discussion with Jeff; no design settled)
+### 2027-01-01, afternoon: the hand as the view, and what applying it means (discussion with Jeff; no design settled)
 
 - **The hand (Jeff).** Begin with children's massive practice at counting the fingers of one hand. That is the view: a small set of items next to one another, having names.
 - **No reaching (Jeff).** The learner does not choose or call up the view. It is etched into the network, so that everything is colored by it at least a little, depending on how closely the present ground fits the view's own ground. That ground is something quasi-perceptual which rings through the network according to the context. This is what the question about transistors was after: something seen activates the etched view.
@@ -357,14 +357,14 @@ Nothing further is to be trained until discussed with Jeff.
 - **Possible signs (Claude's suggestions).** A slight expectation of number words, in order, when nothing calls for them; more of it the more hand-like the situation; interference when things side by side are named in conflict with the hand.
 - **Open.** What the fit is a fit of, in a world where looks are random and objects are seen one at a time.
 
-### 2026-12-31, later in the evening: away from "is"; growing the network (discussion with Jeff)
+### 2027-01-01, afternoon: away from "is"; growing the network (discussion with Jeff)
 
 - **Mush is fine (Jeff).** Much of everyday cognition is mush; parents, teachers and coaches guide the de-mushing. So jumbled numbers in pilots 4 and 5 are not by themselves evidence against VA, and the readings above that treat them so are too strong. Each view is coherent in itself; several at once may not be.
 - **"Is" is part of the trouble (Jeff).** It is all or nothing, declared from outside, and sounds like identity. The yes-or-no tests with a pass mark have the same fault.
 - **Growing (Jeff).** Learn finger counting, then *add network* for more complex things. The additions are new bells, or metal for them, and the world is now met in the context of the etched counting view. Related: Johnson and Shrager's wave, Elman.
 - Draft plan for discussion: `HAND_PLAN.md`. No training until agreed.
 
-### 2026-12-31, night: does the hand ring? First exploration (`hand_world.py`, `results/hand1`)
+### 2027-01-01, afternoon: does the hand ring? First exploration (`hand_world.py`, `results/hand1`)
 
 Jeff: these are exploratory experiments; structures and tests need not be fixed beforehand. Jeff on wiring: added network should be partly beside and partly on top of the hand network, with attention and a larger input space; several structures to be tried; things are colored by the view, not seen through it. Claude's suggestion for telling the two apart: mute the hand, and see whether the learner goes blind or only loses the color.
 
@@ -384,7 +384,7 @@ Nothing was added to the network yet. Small networks (2 layers, 64 units, 3,000 
 - Beyond five, the dressed learners expect mostly four, as after turning back on a hand, though they are still going the same way.
 - Limits. Lines were met only with hands, so stepping along is itself a strong sign of a hand; and a learner that had to ignore looks will ignore those of blocks. This is transfer to new looks, a first step and no more. Going back along the blocks is poor (60, 39), but so it is on the hand itself (48, 38): the hand was not fully learned. "Blocks felt" is no test for the first and third kinds, which had felt hands that are the same thing.
 
-### 2026-12-31, night: other lines in the world (`results/hand2`)
+### 2027-01-01, afternoon: other lines in the world (`results/hand2`)
 
 Fingers look different each time ('dressed'). Three scenes in ten are now lines of other things, gone along just like a hand, never with numbers: one sort ('fence') or eight sorts ('lines'). 6,000 steps, three learners each (shuffled: two). Weight on any number word at the second thing:
 
@@ -399,7 +399,7 @@ Fingers look different each time ('dressed'). Three scenes in ten are now lines 
 - **"One" drowns the fit.** It makes numbers expected even along lines known never to be counted, and in heaps, which is new: learners raised on hands only expected 1 there. In heaps the order is lost after the second thing.
 - Limit: "one" was only ever heard of fingers, so it is itself a strong sign of a hand.
 
-### 2026-12-31, late: network grown around the hand (`hand_grow.py`, `results/grow1`)
+### 2027-01-01, afternoon: network grown around the hand (`hand_grow.py`, `results/grow1`)
 
 The hand network (kind 'lines') is fixed and a new network of the same size is added, in five wirings. It learns to name five blocks in a line; a parent gives the name only when the learner is wrong. Corrections needed until 95 percent right (means; three learners, shuffled two; * one learner never got there and is left out):
 

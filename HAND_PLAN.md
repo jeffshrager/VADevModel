@@ -1,6 +1,6 @@
 # The hand as a view: a plan to pick apart
 
-*Draft, 2026-12-31. Nothing here has been built or run. It would replace the announced-view design ("this is count").*
+*Draft, 2027-01-01. Nothing here has been built or run. It would replace the announced-view design ("this is count").*
 
 **The idea.** What we know well colors whatever we meet, more strongly the better it fits, and other people help us turn that coloring into something useful. Nobody reaches for the view or announces it. The view here is the hand: five things side by side, in order, each with a name, practised far more than anything else.
 
