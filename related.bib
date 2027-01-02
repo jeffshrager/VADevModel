@@ -950,8 +950,8 @@
   title = {Modelling the Development of Counting with Memory-Augmented Neural Networks},
   journal = {arXiv preprint arXiv:2105.10577},
   year = {2021},
-  annote = {An agent learns to pick out N items. Trained on 1 to 10 it succeeds on 11 to 15, so long as it can use an arbitrary count sequence of at least that length. Its architecture keeps symbols apart from what they are bound to. RELEVANCE: VERY CLOSE: carries over to more things by way of a sequence; the separation that our learners get from variety is built in.},
-  summarybasis = {abstract read}
+  annote = {An agent learns by reward to pick out N items. Trained on 1 to 10 it succeeds on 11 to 15. A separate counter module, trained beforehand on the successor function to 15 and frozen, feeds it the next number at every step; a general key/value memory keeps symbols apart from inputs, and baselines with the counter but without the memory do not extrapolate. One sequence only. RELEVANCE: VERY CLOSE, but the counter is counting-specific, and its being in step with action is built in; that is what our learners must learn.},
+  summarybasis = {abstract, introduction and methods read}
 }
 
 @unpublished{mcclelland2016,
