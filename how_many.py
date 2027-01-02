@@ -17,6 +17,9 @@ from row_model import RowLearner, loss_fn
 
 y.KNOWN, LED, SWEPT = 90, 50, 25
 SET = dict(swept=y.SONGS[:SWEPT], led=y.SONGS[SWEPT:LED], unmet=y.SONGS[LED:90])
+def sweeps(n):
+    """How many of the led songs are ever swept."""
+    global SWEPT; SWEPT = n; SET.update(swept=y.SONGS[:n], led=y.SONGS[n:LED]); [SET.pop(k) for k in list(SET) if not SET[k]]
 def sweep(e, word):
     e.step(move='none', care=w.CARE_SWEEP); e.step(word=word, care=w.CARE_NONE); e.step(); return e
 def led(R):
@@ -65,5 +68,5 @@ def main(a):
     else: json.dump(dict(start=a.start, rep=a.rep, hist=hist), open(f'{a.out}/{a.start}_r{a.rep}.json', 'w'), indent=1); torch.save(dict(model=m.state_dict()), f'{a.out}/{a.start}_r{a.rep}_done.pt')
 
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('start', choices=('numseq', 'songs', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=6000); p.add_argument('--out', default='runs/many_how1'); p.add_argument('--pretrain', action='store_true')
-    a = p.parse_args(); os.makedirs(a.out, exist_ok=True); main(a)
+    p = argparse.ArgumentParser(); p.add_argument('start', choices=('numseq', 'songs', 'fresh')); p.add_argument('rep', type=int); p.add_argument('--steps', type=int, default=6000); p.add_argument('--out', default='runs/many_how1'); p.add_argument('--pretrain', action='store_true'); p.add_argument('--swept', type=int, default=25)
+    a = p.parse_args(); sweeps(a.swept); os.makedirs(a.out, exist_ok=True); main(a)

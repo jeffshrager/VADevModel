@@ -655,3 +655,13 @@ Learners of `many5`, `many6` (ten songs), `many7` and `lstm1`, two to seven thin
 - **Variety moves the view from the stuff to the form:** three of four finger learners go on counting scattered fingers; of sixteen-kind learners none does so often.
 - Caution: piles were met in training and never counted. Queued: learners who never meet a pile (`--noheaps`, `runs/start3`).
 - A first version of this test had a bug (looks of "strangers" not stored); found and rerun before use.
+
+### 2027-01-01, 8:35 pm: how many (`how_many.py`, `how_many_errors.py`, `results/how1`)
+
+After two to five fingers counted in 25 of the 50 led songs, attention sweeps over all and the last word is said again. Four learners each bring numseq, songs only, or nothing; 6,000 steps. Tests on blocks.
+
+- **It is learned song by song.** Swept songs, three to five things: 99-100 percent everywhere. Songs led but never swept: 20-41 (numseq), 19-33 (songs), 18-27 (nothing). Songs never led: 13-31, 16-27, 17-29. Picking any word just heard would give about 26. Errors: words heard earlier, words not yet reached, and words from other songs (about 14-45 percent). So no rule "say the last word again".
+- **It does not go to six and seven** even for swept songs (5-19).
+- **Never by keeping the count itself** (last word not heard): 0-5. **Things are not expected to have their number:** 0-1.
+- **Coming with numseq is quicker.** Swept songs reach 50 percent at steps 600 400 400 400; songs only 600 600 800 800; nothing 1250 1000 1250 1250. But numseq learners had also practised being led, which this world includes. The advantage is in speed only; all end alike.
+- Queued: 10 or 50 songs swept, to see whether variety is what is missing, as it was for numseq.
