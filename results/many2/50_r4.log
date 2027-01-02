@@ -1,0 +1,29 @@
+50 led, learner 4 500 36s led, blocks: 0 8 0 0 | led, heap: 0 0 0 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:43:17 50 4 step 832 loss 0.736
+50 led, learner 4 1000 74s led, blocks: 88 85 9 1 | led, heap: 1 1 0 0 | never led, blocks: 10 0 2 0 | never led, heap: 0 0 0 0
+50 led, learner 4 1500 115s led, blocks: 100 100 15 0 | led, heap: 0 1 1 0 | never led, blocks: 11 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:44:17 50 4 step 1570 loss 0.614
+50 led, learner 4 2000 154s led, blocks: 98 98 12 5 | led, heap: 0 5 1 0 | never led, blocks: 1 0 0 0 | never led, heap: 1 0 0 0
+  ping 17:45:17 50 4 step 2327 loss 0.664
+50 led, learner 4 2500 197s led, blocks: 94 94 10 5 | led, heap: 2 1 0 0 | never led, blocks: 0 0 0 1 | never led, heap: 1 0 0 0
+50 led, learner 4 3000 238s led, blocks: 89 89 12 2 | led, heap: 2 1 0 0 | never led, blocks: 0 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:46:17 50 4 step 3024 loss 0.581
+50 led, learner 4 3500 279s led, blocks: 100 100 4 0 | led, heap: 1 1 1 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:47:17 50 4 step 3793 loss 0.581
+50 led, learner 4 4000 317s led, blocks: 80 80 8 0 | led, heap: 5 2 0 0 | never led, blocks: 0 0 0 0 | never led, heap: 0 0 0 0
+50 led, learner 4 4500 355s led, blocks: 100 99 22 2 | led, heap: 4 5 2 0 | never led, blocks: 1 0 0 1 | never led, heap: 1 0 0 0
+  ping 17:48:17 50 4 step 4569 loss 0.598
+50 led, learner 4 5000 393s led, blocks: 98 99 12 8 | led, heap: 0 1 0 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:49:17 50 4 step 5387 loss 0.599
+50 led, learner 4 5500 430s led, blocks: 88 90 10 6 | led, heap: 4 1 0 1 | never led, blocks: 2 0 0 0 | never led, heap: 1 0 0 0
+50 led, learner 4 6000 468s led, blocks: 42 58 4 1 | led, heap: 2 5 0 1 | never led, blocks: 2 0 0 0 | never led, heap: 2 0 1 0
+  ping 17:50:17 50 4 step 6181 loss 0.551
+50 led, learner 4 6500 505s led, blocks: 52 57 4 0 | led, heap: 0 0 0 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:51:17 50 4 step 6997 loss 0.646
+50 led, learner 4 7000 543s led, blocks: 50 59 20 2 | led, heap: 2 1 1 0 | never led, blocks: 5 0 0 0 | never led, heap: 1 0 0 0
+50 led, learner 4 7500 580s led, blocks: 59 70 14 5 | led, heap: 0 1 0 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:52:17 50 4 step 7783 loss 0.563
+50 led, learner 4 8000 618s led, blocks: 65 72 8 4 | led, heap: 0 1 0 0 | never led, blocks: 11 1 0 0 | never led, heap: 1 0 0 0
+50 led, learner 4 8500 656s led, blocks: 20 30 1 0 | led, heap: 0 5 1 0 | never led, blocks: 1 0 0 0 | never led, heap: 0 0 0 0
+  ping 17:53:17 50 4 step 8567 loss 0.505
+50 led, learner 4 9000 694s led, blocks: 66 68 8 2 | led, heap: 0 0 0 0 | never led, blocks: 0 0 0 0 | never led, heap: 0 0 0 0

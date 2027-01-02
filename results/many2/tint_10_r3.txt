@@ -1,0 +1,3 @@
+many_10of60_r3.pt
+  led       rest: any word   0, strongest is the right one  10 | arrive: any word  87, strongest is the right one 100
+  never led rest: any word   0, strongest is the right one   0 | arrive: any word  36, strongest is the right one  10

@@ -1,0 +1,3 @@
+many_50of60_r2.pt
+  led       rest: any word   0, strongest is the right one  39 | arrive: any word  61, strongest is the right one 100
+  never led rest: any word   0, strongest is the right one  24 | arrive: any word  27, strongest is the right one  54

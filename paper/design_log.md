@@ -491,3 +491,21 @@ Twelve songs of seven words known by singing; 1, 4 or 11 of them also led along 
 - With eleven songs, two of three learners carry led songs on past the fifth thing, with words they only ever sang. With one or four songs none does.
 - One learner gives the next word of a never-led song, in step, in about half of the lines and four fifths of the heaps, but only that one word. This is the first sign that the view is coming loose from particular songs. With eleven led there is only one such song to test, so it is a thin sign.
 - Running next: sixty songs, ten or fifty led.
+
+### 2027-01-01, 6 pm: sixty songs (`results/many2`, `numseq_tint.py`)
+
+Sixty songs known by singing (all learners sing every one of them without a mistake, tested on twenty), ten or fifty also led along fingers for their first five words. Four learners each, 9,000 steps. The parent says three words of a song along blocks and then only leads.
+
+| Learner | Led songs: right in step at the 6th thing | Never-led songs: says the right 4th word in step | Never-led: strongest word *under the silence*, as attention arrives, is the right one |
+|---|---|---|---|
+| 10 led: 1 2 3 4 | 0 0 0 0 | 0 0 0 0 | 10 0 10 5 |
+| 50 led: 1 2 3 4 | 40 8 36 8 | 2 18 9 0 | **56 54 63 55** |
+
+(First two columns: last test in training, eight songs of each sort. Third: ten songs, 300 rows. There are 43 words, so guessing would give about 2.)
+
+- **Variety decides how far the view reaches,** with every learner raised on fifty above every learner raised on ten, on the sixth thing and under the silence.
+- With a song that has never met a thing, learners mostly stay silent (76-86 percent). But as attention moves on, the word they most nearly say is the right one more than half the time. While attention rests, it is so in 3-24 percent, and any word at all is hardly expected (0-2). So the never-led song is colored by the view: faintly, in the right order, and in step.
+- **Overlap between songs** (`numseq_overlap.py`). Songs draw on the same 43 or so words, so with fifty led, six of the ten held-back songs have a third-fourth pair that occurs in some led song, and this inflates the table. Under the silence, only songs whose pair occurs in *no* led song: 50 30 70 74 with fifty led (only four such songs), 10 13 9 4 with ten led (45 songs). With eleven led of twelve, 100 95 90 (one song). So the difference stands, on few songs.
+- Saying a led song's sixth word at the sixth thing, only where the fifth-sixth pair was never met on fingers: 18 5 17 4 with fifty led (35 songs), 30 7 30 with eleven led (11 songs), 0 0 0 0 with ten led (8 songs, plus 2 whose sixth word was never on fingers). Where the pair was met on fingers in another song: 51 16 43 8. So part of the 40 8 36 8 above was such overlap, and the rest is weak.
+- In nearly every case the word itself had been met on some finger, in some song. Whether a word never met on a thing would carry over is untested with many songs ("six" did not, with one).
+- Running next: ninety songs, ten or fifty led, new learners, so that there are many more held-back songs with new pairs.
