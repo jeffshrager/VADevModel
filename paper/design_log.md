@@ -781,9 +781,9 @@ Steps until the whole second time through is right for half of new toys with thr
 - By the way: learners with the enumerable view only, who met claps in either way, learn the toy itself sooner (250-400 steps against 650-1000). As it makes no difference whether the claps were counted, it is from meeting one deed over and over, and not from the view.
 - The richer toy (`rich1`) therefore uses the narrow version.
 
-### 2027-01-02, 2:10 am: a toy told how far to go (`rich1`; four learners each, 2,000 steps with toys)
+### 2027-01-02, 2:00 am: a toy told how far to go (`rich1`; four learners each, 2,000 steps with toys)
 
-All views were learned by those meant to have them (*until* 74-96 percent against 0-5 without; starting over, all right the second time, 90-100 against 0-10, for three to five happenings; led songs 89-100).
+All views were learned by those meant to have them (*until* 74-96 percent against 0-5 without; starting over, later happenings right the second time, 90-100 against 0-10, for three to five happenings; led songs 89-100).
 
 | Lacking | Second run right, steps to half | When to stop (used songs), steps to half | New songs, right at the end |
 |---|---|---|---|
