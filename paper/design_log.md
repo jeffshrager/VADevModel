@@ -749,3 +749,8 @@ Steps until the whole second time through is right for half of new toys with thr
 - The form (a happening when attention arrives) is learned by all within 20-60 steps, so it does not tell groups apart.
 - In the end all learn it. Cards in another order the second time: no group settles on the card's own happening or the one due by order.
 - **Times through are not counted** by anyone: third word right 3-6 percent at the end, at its best 13 (enumerable, neither). Four learners, and the difference between both and starting over alone is small in number of steps, so both points are followed up (`toy2`, `toy3`).
+
+### 2027-01-01, 11:45 pm: the toy, followed up (`toy2`, `toy3`)
+
+- **Twelve learners each, finer steps** (the second time through all right for half of new toys): both views 50 60 70 50 40 50 50 50 60 60 50 50; starting over alone 110 110 80 80 70 80 140 100 90 120 80 80. The enumerable view nearly halves the time even on top of starting over.
+- **Times through: my test was at fault.** Third word right for songs used with toys 89-98 percent (four learners looked at per run, both and enum). For songs never used, 2-12, but those same songs heard alone had fallen from 92-97 to 2-13 once toys began, as they were no longer heard. They had been forgotten, and half or more of the wrong words followed the second word in a used song. So "nobody counts the times through" is withdrawn. `toy4` keeps all songs alive (30 percent of scenes).
