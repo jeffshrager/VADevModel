@@ -1,0 +1,18 @@
+fence 1 500 31s loss 0.986 silent hand, right name: 67 70 66 33 24
+  ping 16:32:25 fence 1 step 939 loss 0.827
+fence 1 1000 64s loss 0.811 silent hand, right name: 69 50 56 76 17
+fence 1 1500 98s loss 0.772 silent hand, right name: 70 75 81 32 10
+  ping 16:33:25 fence 1 step 1850 loss 0.708
+fence 1 2000 130s loss 0.725 silent hand, right name: 65 79 77 21 13
+fence 1 2500 162s loss 0.694 silent hand, right name: 65 71 84 35 12
+  ping 16:34:25 fence 1 step 2788 loss 0.691
+fence 1 3000 194s loss 0.786 silent hand, right name: 70 77 86 49 14
+fence 1 3500 226s loss 0.765 silent hand, right name: 64 70 87 23 18
+  ping 16:35:25 fence 1 step 3727 loss 0.748
+fence 1 4000 258s loss 0.710 silent hand, right name: 67 62 94 27 8
+fence 1 4500 291s loss 0.624 silent hand, right name: 67 75 84 38 12
+  ping 16:36:25 fence 1 step 4647 loss 0.648
+fence 1 5000 324s loss 0.737 silent hand, right name: 59 77 88 31 17
+fence 1 5500 357s loss 0.675 silent hand, right name: 59 76 90 32 16
+  ping 16:37:25 fence 1 step 5553 loss 0.636
+fence 1 6000 390s loss 0.755 silent hand, right name: 65 73 91 32 16

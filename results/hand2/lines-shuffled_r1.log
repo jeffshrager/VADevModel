@@ -1,0 +1,18 @@
+lines-shuffled 1 500 31s loss 1.051 silent hand, right name: 19 18 21 19 24
+  ping 16:32:25 lines-shuffled 1 step 942 loss 0.922
+lines-shuffled 1 1000 64s loss 0.754 silent hand, right name: 21 19 15 20 29
+lines-shuffled 1 1500 97s loss 0.652 silent hand, right name: 15 18 23 27 21
+  ping 16:33:25 lines-shuffled 1 step 1855 loss 0.801
+lines-shuffled 1 2000 129s loss 0.832 silent hand, right name: 24 22 19 17 22
+lines-shuffled 1 2500 162s loss 0.781 silent hand, right name: 16 17 23 31 19
+  ping 16:34:25 lines-shuffled 1 step 2792 loss 0.723
+lines-shuffled 1 3000 193s loss 0.740 silent hand, right name: 23 19 15 21 25
+lines-shuffled 1 3500 226s loss 0.863 silent hand, right name: 19 19 21 22 23
+  ping 16:35:25 lines-shuffled 1 step 3722 loss 0.822
+lines-shuffled 1 4000 258s loss 0.803 silent hand, right name: 22 16 21 17 28
+lines-shuffled 1 4500 291s loss 0.775 silent hand, right name: 20 18 17 19 29
+  ping 16:36:25 lines-shuffled 1 step 4640 loss 0.718
+lines-shuffled 1 5000 324s loss 0.739 silent hand, right name: 20 22 20 18 26
+lines-shuffled 1 5500 357s loss 0.793 silent hand, right name: 19 21 18 20 26
+  ping 16:37:25 lines-shuffled 1 step 5552 loss 0.706
+lines-shuffled 1 6000 390s loss 0.760 silent hand, right name: 18 22 20 19 27

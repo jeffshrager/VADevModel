@@ -1,0 +1,18 @@
+lines 1 500 31s loss 1.038 silent hand, right name: 60 40 60 70 22
+  ping 16:32:25 lines 1 step 937 loss 0.818
+lines 1 1000 65s loss 0.784 silent hand, right name: 75 64 71 57 21
+lines 1 1500 98s loss 0.675 silent hand, right name: 57 78 67 47 21
+  ping 16:33:25 lines 1 step 1850 loss 0.739
+lines 1 2000 130s loss 0.740 silent hand, right name: 64 57 79 50 12
+lines 1 2500 162s loss 0.667 silent hand, right name: 76 67 73 45 12
+  ping 16:34:25 lines 1 step 2786 loss 0.750
+lines 1 3000 194s loss 0.699 silent hand, right name: 61 70 81 37 10
+lines 1 3500 226s loss 0.661 silent hand, right name: 69 62 84 44 11
+  ping 16:35:25 lines 1 step 3715 loss 0.733
+lines 1 4000 259s loss 0.685 silent hand, right name: 65 63 80 48 10
+lines 1 4500 291s loss 0.595 silent hand, right name: 61 61 86 37 13
+  ping 16:36:25 lines 1 step 4632 loss 0.647
+lines 1 5000 324s loss 0.621 silent hand, right name: 64 68 80 35 10
+lines 1 5500 358s loss 0.679 silent hand, right name: 64 66 81 41 19
+  ping 16:37:25 lines 1 step 5538 loss 0.701
+lines 1 6000 391s loss 0.705 silent hand, right name: 64 67 80 39 15

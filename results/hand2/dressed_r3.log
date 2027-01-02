@@ -1,0 +1,16 @@
+dressed 3 500 23s loss 0.897 silent hand, right name: 61 66 77 40 21
+dressed 3 1000 46s loss 0.695 silent hand, right name: 62 60 69 57 24
+  ping 16:39:01 dressed 3 step 1306 loss 0.725
+dressed 3 1500 69s loss 0.606 silent hand, right name: 74 71 78 46 14
+dressed 3 2000 91s loss 0.507 silent hand, right name: 70 68 71 49 12
+dressed 3 2500 114s loss 0.658 silent hand, right name: 64 64 80 57 13
+  ping 16:40:01 dressed 3 step 2643 loss 0.584
+dressed 3 3000 137s loss 0.689 silent hand, right name: 68 54 86 42 11
+dressed 3 3500 160s loss 0.534 silent hand, right name: 64 62 84 63 14
+  ping 16:41:01 dressed 3 step 3959 loss 0.581
+dressed 3 4000 182s loss 0.575 silent hand, right name: 61 73 84 37 16
+dressed 3 4500 205s loss 0.494 silent hand, right name: 63 69 80 51 16
+dressed 3 5000 230s loss 0.568 silent hand, right name: 60 70 75 51 17
+  ping 16:42:01 dressed 3 step 5214 loss 0.566
+dressed 3 5500 254s loss 0.638 silent hand, right name: 67 74 77 48 19
+dressed 3 6000 277s loss 0.577 silent hand, right name: 64 69 84 52 19

@@ -12,15 +12,20 @@ seen. 'same': it always looks the same. 'shuffled': varied, but the names fall o
 each scene. In the next kinds a finger cannot be told by its look, and the hand is always seen. 'plain': all
 fingers of a hand look alike. 'dressed': each finger looks different in every scene, as if in odd gloves.
 'dressed-shuffled': the same, with shuffled names. Half of all scenes are of other things, never in a line, each called by some name or by none. No
-line of anything but fingers is ever met. Exploratory."""
+line of anything but fingers is ever met, except in the last kinds, which are 'dressed' with three scenes in ten
+(taken from hands and heaps alike) being lines of other things, gone along in the same way, of three to nine
+members, called by other names or by none, never by numbers. 'fence': always the same sort of thing.
+'lines': one of eight sorts. 'lines-shuffled': the same, with shuffled names on the fingers. Exploratory."""
 import argparse, json, os, random, time
 import torch, torch.nn as nn
 import row_world as w
 from row_model import RowLearner, loss_fn
 
-KINDS = ('varied', 'same', 'shuffled', 'plain', 'dressed', 'dressed-shuffled')
+KINDS = ('varied', 'same', 'shuffled', 'plain', 'dressed', 'dressed-shuffled',
+         'fence', 'lines', 'lines-shuffled')
 B = random.Random('the body'); vec = lambda R, s=1.: [s * R.gauss(0, 1) for _ in range(w.D)]
 SKIN, FINGER = vec(B), [vec(B, .5) for _ in range(5)]
+SORT = [vec(B) for _ in range(8)]                     # the look of a fence, a string of beads, and so on
 
 def touch(e, obj, move, word=w.SIL, felt=False):
     """Go to a thing, then perhaps hear its name."""
@@ -31,8 +36,9 @@ def hand(R, kind):
     e = w.Episode(R); out = R.choice(('left', 'right')); back = 'left' if out == 'right' else 'right'
     felt = kind in ('varied', 'shuffled') and R.random() < .25; extra = [0.] * w.D if kind == 'same' else vec(R)
     for i in range(5): e.vec[i] = torch.tensor([a + b + c for a, b, c in zip(SKIN, FINGER[i], extra)]).numpy()
-    if kind == 'plain' or 'dressed' in kind:
-        for i in range(5): e.vec[i] = torch.tensor([a + b + c for a, b, c in zip(SKIN, extra, vec(R) if 'dressed' in kind else [0.] * w.D)]).numpy()
+    odd = kind != 'plain' and kind not in KINDS[:3]                            # fingers in odd gloves
+    if kind == 'plain' or odd:
+        for i in range(5): e.vec[i] = torch.tensor([a + b + c for a, b, c in zip(SKIN, extra, vec(R) if odd else [0.] * w.D)]).numpy()
     name = R.sample(range(1, 6), 5) if 'shuffled' in kind else [1, 2, 3, 4, 5]
     spoken = 0 if R.random() < .3 else .8                                      # some hands are met in silence
     u = R.random(); i = 0 if u < .6 else 4 if u < .8 else R.randrange(5); d = 1 if i == 0 else -1; move = 'jump'
@@ -50,16 +56,32 @@ def others(R):
         touch(e, k, R.choice(('jump', 'follow')), names[k] if R.random() < spoken else w.SIL)
     return e
 
-def scene(R, kind): return hand(R, kind) if R.random() < .5 else others(R)
+def line(R, kind):
+    e = w.Episode(R); n = R.randrange(3, 10); names = w.names_for(R, n); spoken = 0 if R.random() < .3 else .8
+    sort = SORT[0 if kind == 'fence' else R.randrange(8)]; extra = vec(R); out = R.choice(('left', 'right')); back = 'left' if out == 'right' else 'right'
+    for i in range(n): e.vec[i] = torch.tensor([a + b + c for a, b, c in zip(sort, extra, vec(R))]).numpy()
+    i, d, move = 0, 1, 'jump'
+    for _ in range(R.randrange(5, 10)):
+        touch(e, i, move, names[i] if R.random() < spoken else w.SIL)
+        if not 0 <= i + d < n or R.random() < .12: d = -d
+        if not 0 <= i + d < n: d = -d
+        i += d; move = out if d > 0 else back
+    return e
+
+def scene(R, kind):
+    if ('fence' in kind or 'lines' in kind) and R.random() < .3: return line(R, kind)
+    return hand(R, kind) if R.random() < .5 else others(R)
 
 # ---- tests: what number is expected after each touch, with nothing named (or only the first thing)
 
-THINGS = ('hand', 'skin in a line', 'blocks in a line', 'skin in a heap', 'blocks in a heap', 'blocks felt in a line')
+THINGS = ('hand', 'skin in a line', 'blocks in a line', 'skin in a heap', 'blocks in a heap', 'blocks felt in a line', 'fence in a line', 'half skin in a line')
 def meet(R, thing, path, named):
     e = w.Episode(R); right = R.random() < .5; extra = vec(R)
     for i in set(path):
         v = vec(R)
-        if 'skin' in thing: v = [a + b + .5 * c for a, b, c in zip(SKIN, extra, v)]
+        if 'fence' in thing: v = [a + b + c for a, b, c in zip(SORT[0], extra, v)]
+        if 'half' in thing: v = [.5 * a + b + c for a, b, c in zip(SKIN, extra, v)]
+        elif 'skin' in thing: v = [a + b + .5 * c for a, b, c in zip(SKIN, extra, v)]
         if thing == 'hand': v = [a + b + c for a, b, c in zip(SKIN, FINGER[min(i, 4)], extra)]
         e.vec[i] = torch.tensor(v).numpy()
     for j, i in enumerate(path):

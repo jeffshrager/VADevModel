@@ -383,3 +383,18 @@ Nothing was added to the network yet. Small networks (2 layers, 64 units, 3,000 
 - Silent throughout, it is faint: at most 22 percent on any number, at the second block, and then fading.
 - Beyond five, the dressed learners expect mostly four, as after turning back on a hand, though they are still going the same way.
 - Limits. Lines were met only with hands, so stepping along is itself a strong sign of a hand; and a learner that had to ignore looks will ignore those of blocks. This is transfer to new looks, a first step and no more. Going back along the blocks is poor (60, 39), but so it is on the hand itself (48, 38): the hand was not fully learned. "Blocks felt" is no test for the first and third kinds, which had felt hands that are the same thing.
+
+### 2026-12-31, night: other lines in the world (`results/hand2`)
+
+Fingers look different each time ('dressed'). Three scenes in ten are now lines of other things, gone along just like a hand, never with numbers: one sort ('fence') or eight sorts ('lines'). 6,000 steps, three learners each (shuffled: two). Weight on any number word at the second thing:
+
+| Raised on | Hand | Half hand-like | Blocks (new) | A known, uncounted line | Heap of blocks |
+|---|---|---|---|---|---|
+| Hand only, silent | 24 | 26 | 24 | (new to them) 28 | 0 |
+| Hand and eight sorts of lines, silent | 23 | 15 | 6 | 3 | 0 |
+| The same, after "one" at the first | 79 | 79 | 80 | 74 | 62 |
+
+- **In silence the coloring is graded by likeness to the hand, but only in learners that knew other lines.** For those that knew only hands, every line was a hand.
+- **The order still comes across.** After "one", the right number for blocks 2-5 gets 100 99 97 78 of the weight among one to five (shuffled names: 26 25 23 27). At the sixth, "four" gets 95. In silence 69 72 50 17, of a faint total.
+- **"One" drowns the fit.** It makes numbers expected even along lines known never to be counted, and in heaps, which is new: learners raised on hands only expected 1 there. In heaps the order is lost after the second thing.
+- Limit: "one" was only ever heard of fingers, so it is itself a strong sign of a hand.
