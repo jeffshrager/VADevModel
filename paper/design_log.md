@@ -363,3 +363,23 @@ Nothing further is to be trained until discussed with Jeff.
 - **"Is" is part of the trouble (Jeff).** It is all or nothing, declared from outside, and sounds like identity. The yes-or-no tests with a pass mark have the same fault.
 - **Growing (Jeff).** Learn finger counting, then *add network* for more complex things. The additions are new bells, or metal for them, and the world is now met in the context of the etched counting view. Related: Johnson and Shrager's wave, Elman.
 - Draft plan for discussion: `HAND_PLAN.md`. No training until agreed.
+
+### 2026-12-31, night: does the hand ring? First exploration (`hand_world.py`, `results/hand1`)
+
+Jeff: these are exploratory experiments; structures and tests need not be fixed beforehand. Jeff on wiring: added network should be partly beside and partly on top of the hand network, with attention and a larger input space; several structures to be tried; things are colored by the view, not seen through it. Claude's suggestion for telling the two apart: mute the hand, and see whether the learner goes blind or only loses the color.
+
+Nothing was added to the network yet. Small networks (2 layers, 64 units, 3,000 steps, about 3 minutes) were raised on a hand and on other things, never on a line of other things. Then they stepped along seven blocks with only the first named ("one"). Weight on the right number among one to five, at blocks 1-5 (chance 20), and weight on any number word at blocks 2-5; means of three learners (shuffled dressed: two):
+
+| Raised on | Right number, blocks 1-5 | Any number, line | Any number, heap |
+|---|---|---|---|
+| Hand, look varies, each finger has a look of its own | 55 46 30 28 23 | 47-53 | 0 |
+| The same, never varying | 21 11 26 23 21 | 7-9 | 0 |
+| The first, names shuffled in each scene | 21 23 20 24 25 | 75-76 | 0 |
+| All fingers look alike | 54 77 50 50 37 | 61-67 | 0 |
+| **Every finger looks different each time** | **59 100 98 92 63** | 66-79 | 0 |
+| The same, names shuffled | 20 24 25 25 25 | 73-77 | 0 |
+
+- The coloring follows the fit (line against heap), grows with variety, and carries the order of the names when looks cannot tell one finger from another. If each finger has its own look, the names are tied to looks and the order hardly comes across.
+- Silent throughout, it is faint: at most 22 percent on any number, at the second block, and then fading.
+- Beyond five, the dressed learners expect mostly four, as after turning back on a hand, though they are still going the same way.
+- Limits. Lines were met only with hands, so stepping along is itself a strong sign of a hand; and a learner that had to ignore looks will ignore those of blocks. This is transfer to new looks, a first step and no more. Going back along the blocks is poor (60, 39), but so it is on the hand itself (48, 38): the hand was not fully learned. "Blocks felt" is no test for the first and third kinds, which had felt hands that are the same thing.

@@ -1,0 +1,9 @@
+dressed-shuffled 2 500 30s loss 1.003 silent hand, right name: 20 16 24 19 20
+  ping 16:25:48 dressed-shuffled 2 step 980 loss 0.814
+dressed-shuffled 2 1000 61s loss 0.741 silent hand, right name: 17 17 23 24 18
+dressed-shuffled 2 1500 94s loss 0.793 silent hand, right name: 18 28 20 14 13
+  ping 16:26:48 dressed-shuffled 2 step 1906 loss 0.661
+dressed-shuffled 2 2000 126s loss 0.788 silent hand, right name: 16 23 21 16 17
+dressed-shuffled 2 2500 159s loss 0.651 silent hand, right name: 17 29 15 17 19
+  ping 16:27:48 dressed-shuffled 2 step 2827 loss 0.681
+dressed-shuffled 2 3000 191s loss 0.623 silent hand, right name: 18 22 19 17 19

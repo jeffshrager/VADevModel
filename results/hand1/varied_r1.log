@@ -1,0 +1,8 @@
+varied 1 500 26s loss 0.670 silent hand, right name: 74 97 94 93 88
+varied 1 1000 54s loss 0.545 silent hand, right name: 81 99 98 97 91
+  ping 16:20:40 varied 1 step 1120 loss 0.629
+varied 1 1500 82s loss 0.541 silent hand, right name: 83 99 99 97 91
+varied 1 2000 110s loss 0.551 silent hand, right name: 80 99 99 99 95
+  ping 16:21:40 varied 1 step 2179 loss 0.539
+varied 1 2500 138s loss 0.629 silent hand, right name: 80 99 99 99 96
+varied 1 3000 166s loss 0.525 silent hand, right name: 82 99 99 99 95

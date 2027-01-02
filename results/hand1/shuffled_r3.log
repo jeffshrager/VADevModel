@@ -1,0 +1,7 @@
+shuffled 3 500 19s loss 0.997 silent hand, right name: 18 21 18 20 23
+shuffled 3 1000 36s loss 0.809 silent hand, right name: 15 20 24 22 18
+shuffled 3 1500 54s loss 0.674 silent hand, right name: 19 19 23 21 15
+  ping 16:23:32 shuffled 3 step 1661 loss 0.763
+shuffled 3 2000 71s loss 0.716 silent hand, right name: 20 22 15 20 20
+shuffled 3 2500 88s loss 0.675 silent hand, right name: 18 20 18 22 16
+shuffled 3 3000 105s loss 0.607 silent hand, right name: 19 20 18 18 18
