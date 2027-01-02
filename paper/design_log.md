@@ -459,3 +459,4 @@ Four learners each, in step and out of step, also hear the count to ten and do r
 
 - **Priming (Jeff).** Priming primes a view: a bug found in a hotel room on vacation, and one found while giving a talk at the CIA. Now in the paper.
 - **Coherence again (Jeff).** VA is fundamental and ubiquitous, but what it gives is not just mush: the results cohere, based on the abstraction. Now stated in the introduction. For the experiments: priming one right word is not enough; what matters is whether the consequences come together as a set.
+- **What priming is (Jeff).** To say that something primes the microphone or the insect meaning is to say that the spying or the insect abstraction colors one's understanding of the *setting*. So the example is VA, and not merely the selection of a stored word meaning as the paper first had it. Corrected.
