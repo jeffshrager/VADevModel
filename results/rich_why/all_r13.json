@@ -1,0 +1,69 @@
+{
+ "group": "all",
+ "rep": 13,
+ "hist": [
+  {
+   "step": 0,
+   "should stop": 0.4143634298443794,
+   "should stop, right": 0.30666666666666664,
+   "should go on": 0.37788862094283104,
+   "should go on, right": 0.74
+  },
+  {
+   "step": 100,
+   "should stop": 0.4960098029176394,
+   "should stop, right": 0.47333333333333333,
+   "should go on": 0.4903792118032773,
+   "should go on, right": 0.52
+  },
+  {
+   "step": 200,
+   "should stop": 0.42345946460962297,
+   "should stop, right": 0.28,
+   "should go on": 0.395079392939806,
+   "should go on, right": 0.7066666666666667
+  },
+  {
+   "step": 300,
+   "should stop": 0.494447583258152,
+   "should stop, right": 0.44,
+   "should go on": 0.42223267634709677,
+   "should go on, right": 0.68
+  },
+  {
+   "step": 400,
+   "should stop": 0.5710246712962787,
+   "should stop, right": 0.6066666666666667,
+   "should go on": 0.43604472242295744,
+   "should go on, right": 0.6
+  },
+  {
+   "step": 500,
+   "should stop": 0.4990420696636041,
+   "should stop, right": 0.5266666666666666,
+   "should go on": 0.2949424551427364,
+   "should go on, right": 0.8533333333333334
+  },
+  {
+   "step": 600,
+   "should stop": 0.5873954610526562,
+   "should stop, right": 0.64,
+   "should go on": 0.29594522781670096,
+   "should go on, right": 0.82
+  },
+  {
+   "step": 700,
+   "should stop": 0.5549498629321654,
+   "should stop, right": 0.58,
+   "should go on": 0.20042128648608923,
+   "should go on, right": 0.9133333333333333
+  },
+  {
+   "step": 800,
+   "should stop": 0.6328677546232939,
+   "should stop, right": 0.7,
+   "should go on": 0.19133014280969898,
+   "should go on, right": 0.9266666666666666
+  }
+ ]
+}

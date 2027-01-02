@@ -797,3 +797,21 @@ All views were learned by those meant to have them (*until* 74-96 percent agains
 - **When to stop:** the learner without *until* is later than the one with all three in each of the four pairs, as hoped, but the ranges overlap. Those lacking starting over tend to be the soonest, as if starting over led attention to be expected back at the first card every time. Those with no view at all are not clearly worse than those with all. So the three-view story is not shown for this part.
 - *Until* in its own songs fades while they are with toys (about 84 to 34 percent on average in those with all three), as it is no longer met. Only songs are kept alive.
 - Followed by `rich2`: eight more of each, finer steps.
+
+### 2027-01-02, 4:15 am: the richer toy, twelve learners each (`rich2`, `rich_why`)
+
+Medians of steps to half right, `rich1` and `rich2` together (`rich1` was looked at in coarser steps from 200 on). In brackets, pairs (same replicate) in which the learner was later / sooner than the one with all three views.
+
+| Lacking | Second run | When to stop | Both parts (the later of the two) |
+|---|---|---|---|
+| nothing | 160 | 500 | 500 |
+| enumerable | 250 (11/1) | 500 (5/5) | 500 |
+| starting over | 725 (12/0) | 300 (2/10) | 725 |
+| until | 120 (1/7) | 650 (10/1) | 650 |
+| all three | 1500 (12/0; five never) | 525 (6/4) | 1500 |
+
+- The eight new learners alone show the same: without *until* 550-700 steps to know when to stop, against 300-700 with all; without starting over 250-550.
+- So *until* helps with its part, starting over hinders it, and they about cancel: all three are no better than none for stopping. "Both parts" was chosen after seeing the results.
+- New songs: 35-43 percent on average at the end, no clear difference between groups there. Without *until* the course is lower in 10 of 12 pairs.
+- **Why starting over hinders (`rich_why`, first 800 steps again, the two cases apart).** Guess: attention is always expected back at the first card. Then only "should stop" would go wrong. At 500 steps, attention expected to rest: should stop 60 (all) against 66 (no starting over); should go on 28 against 21. Worse on both sides, so the guess is wrong: the two cases are told apart more slowly. Without *until* worse still: 54 and 35.
+- `test_row_world.py` rerun after the earlier changes to the model: passes (rc 0).
