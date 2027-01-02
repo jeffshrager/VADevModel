@@ -572,3 +572,16 @@ Never-led songs, fourth block, right word said in step, on the same 23 songs for
 - **Variety in the number of things matters little in itself**: two to five is above always five in all four pairs of learners, but by 2 to 10 points. The larger gain with two to seven may be length, or more of each song being led. The earlier explanation of the wall at five (that five never varied) is not supported.
 - **The form does not need variety.** Exactly one word, on arrival, in 88-100 percent of cases in all groups, also with ten songs, and at the sixth and seventh blocks with always five. So being led gives the form, and variety decides whether a new song can fill it.
 - Not checked: how far the form comes from led scenes with ordinary names, where things are also named in turn.
+
+### 2027-01-01, evening: where does the form come from? (`results/many7`, `numseq_form.py`)
+
+In half of the ordinary scenes things are named in turn, in step, up to seven of them, so "one word per thing" might have come from naming. Here those names come at any moments instead (`--loose`), and only songs led along fingers are in step. Fifty of ninety songs led, parent never falling silent, learners 5-8, the same 23 never-led songs on blocks:
+
+| | Right at the 4th, in step | with names in step (before) | Exactly one word, on arrival, at 4 5 6 7 (range over learners) |
+|---|---|---|---|
+| Two to seven fingers | 48 44 40 48 | 46 55 67 29 | 98-100, 96-100, 95-100, 90-100 |
+| Always five fingers | 13 28 24 12 | 23 24 29 15 | 95-100, 94-100, 90-100, 72-100 |
+
+- **The form survives**: it comes from being led along the fingers, not from naming. Learners led along five fingers only, with no other in-step experience, still give one word to the sixth and seventh blocks.
+- Wrong words again mostly follow the third word in some led song (59-82 percent).
+- Limits: in the test the parent's first three words are in step on the blocks, so the form is shown before it is continued. In heaps never-led songs mostly fail (right at the 4th in the last test: 0 50 6 1, and 4 or less for most always-five learners).
