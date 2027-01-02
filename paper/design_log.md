@@ -880,7 +880,7 @@ After "one, two, three": four (sequencing, learned on fingers) or one (starting 
 | New row, first thing finger-like | 67 | 25 |
 | The same row, first thing like the other | 38 | 50 |
 | The same kind of row, no cue | 55 | 38 |
-| After a silent glance at fingers / the other | 43 / 40 | 23 / 25 |
+| After a silent glance at fingers / the other | 43 / 40 | 23 / 26 |
 
 - Same rows, only the first thing changed: on to over in 15-22 percent, over to on in 0, all eight learners.
 - Morph between grounds: smooth change. Mixed rows 2-9 percent in the middle with likeliest words, 6-15 with words drawn by chance.
