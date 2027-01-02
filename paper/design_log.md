@@ -706,3 +706,10 @@ Songs never led, last two words a new pair, three to five blocks, same number of
 - **Order of entry.** Jeff is torn: the view should work out, passively, that it does not matter which comes first if the two are bound; or it burns in as it was learned, but the child sees it all ways. My guess, before results: those who only ever saw the count begin at the first thing will mostly stay silent or go wrong, and those who saw late entry will come in at the right place, also where they never heard it come in.
 - Design: looks tell nothing (each scene a fresh kind); counted scenes go steadily one way, uncounted ones wander. `first`, `late` (attention first), `sound` (song first), `turns` (by batch), `random` (by scene). Entry at 2, 4, 6 is lived through; 3, 5, 7 are kept for the test.
 - Inner speech is on hold (Jeff): take stock first.
+
+### 2027-01-01, 9:32 pm: attention first, first results (`silent1`, first and late; four learners each)
+
+- **`first` (the count always begun at the first thing).** When the first thing passes in silence the count does not come on later: at things 2-7 the word belonging there is never expected (chance of any word 9, 3, 1, 0 percent). They do not work out that entry may be late. (At the first thing itself they say "one" whether attention will go steadily or wander. It cannot be told yet, and the count was a little the likelier.)
+- **`late` (silence, then entry at the second, fourth or sixth).** Led in silence, they come in by themselves with the right word at the fourth (73-92 percent of rows) and sixth (97-100), and when attention wanders they almost never do (silent throughout in 94 percent). So **attention alone does bring on the count, in the right place**. But at the third, fifth and seventh, where they never heard entry, the right word is never even the likeliest (0). The places of entry were burned in.
+- My guess was right about `first`, and wrong that `late` would carry over to places not met.
+- Control added to `numseq_entry.py` for the sound-first test: the song's own timing.
