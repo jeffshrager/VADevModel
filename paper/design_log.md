@@ -685,3 +685,12 @@ After two to five fingers counted in 25 of the 50 led songs, attention sweeps ov
 All four learners per cell bring numseq. Songs never led, three to five blocks, only where the last two words had never ended a swept count, percent saying the last word again: 10 songs swept 9 10 8 12; 25 songs 25 23 13 22; 50 songs **49 55 27 51**. Picking any word heard: about 26. With 50, six and seven things in songs never led: 49 42 21 36, though never shown. Still 0-3 when the last word was not heard, and 0-1 for a thing being expected to have its number.
 
 **Confound:** more songs also meant more sweeps in all. Control running: 50 songs (and 25) with as many sweeps in all as the 10-song learners had (`--often .16`, `.32`; `runs/how3_*`). Not in the paper until then.
+
+### 2027-01-01, 9:01 pm: do they count under their breath? (Jeff) (`how_many_under.py`)
+
+Parent says three words, leads on in silence, then sweeps. Learners from `how2_s50` and, before any "how many", `many7/upto7`.
+
+- **Hearing nothing:** a word is expected at every block (95-100 percent, all eight), but it is the same word. In led songs the fourth word is the likeliest at blocks four, five, six and seven (96-100), the word belonging there 0-1. So the impulse to count is there at every thing, but it does not move on. There is no hidden count.
+- **Hearing what it says itself:** led songs are counted rightly to seven (100). After the sweep `how2_s50` learners then give the last word, their own, 62 63 44 54 percent; songs never led 33 24 14 19. Before "how many" was lived through: 0-3.
+- So the count is kept in the heard words. The earlier "kept" test (0-3) had the learner hear nothing, and so stopped its count; "does not keep the count itself" is true only of silent counting.
+- A silent count would need the learner's own expected words to come back to it: inner speech. Not in the model. Candidate next step.
