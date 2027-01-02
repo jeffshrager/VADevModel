@@ -12,7 +12,7 @@ import row_world as w, hand_world as h, numseq as q, numseq_many as y
 from row_model import RowLearner, loss_fn
 
 B = random.Random('counted kinds'); COUNTED = [h.SKIN] + [h.vec(B) for _ in range(15)]; NEW = [h.vec(B) for _ in range(20)]
-OWN = ''; COUNT = list(range(1, 8)); y.KNOWN = 90
+OWN = ''; HEAPS = True; COUNT = list(range(1, 8)); y.KNOWN = 90
 
 def own(rep):
     """Give this learner kinds of things of its own, counted, never counted and new, instead of those all learners share."""
@@ -21,10 +21,14 @@ def own(rep):
 def led(R, kinds):
     s = COUNT if R.random() < .5 else R.choice(y.SONGS[:50]); e = w.Episode(R); n = R.randint(2, 7); rest = q.gaps(R, n); q.looks(e, R, n, R.choice(COUNTED[:kinds]))
     return q.play(e, n, rest, q.along(R), {sum(rest[:j]) + 1: s[j] for j in range(n)})
+def lines(R):
+    """As y.loose, but never a heap."""
+    e = w.Episode(R); n = R.randrange(3, 8); rest = q.gaps(R, n); q.looks(e, R, n, R.choice(h.SORT)); names = w.names_for(R, n)
+    return q.play(e, n, rest, q.along(R), {} if R.random() < .5 else dict(zip(sorted(R.sample(range(1, sum(rest) + 1), n)), names)))
 def scene(R, kinds):
     u = R.random()
     if u < .35: return y.sung(R, COUNT if R.random() < .2 else R.choice(y.SONGS[:90]))
-    return led(R, kinds) if u < .7 else y.loose(R)
+    return led(R, kinds) if u < .7 else y.loose(R) if HEAPS else lines(R)
 
 @torch.no_grad()
 def alone(m, thing, kinds, N=200):
@@ -63,4 +67,4 @@ def main(kinds, rep, out, steps):
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('kinds', type=int); a.add_argument('rep', type=int); a.add_argument('--out', default='runs/start1'); a.add_argument('--steps', type=int, default=9000)
-    a.add_argument('--own', action='store_true'); a = a.parse_args(); own(a.rep) if a.own else None; os.makedirs(a.out, exist_ok=True); main(a.kinds, a.rep, a.out, a.steps)
+    a.add_argument('--own', action='store_true'); a.add_argument('--noheaps', action='store_true'); a = a.parse_args(); own(a.rep) if a.own else None; HEAPS = not a.noheaps; os.makedirs(a.out, exist_ok=True); main(a.kinds, a.rep, a.out, a.steps)

@@ -640,3 +640,18 @@ Learners of `many5`, `many6` (ten songs), `many7` and `lstm1`, two to seven thin
 - **Damage and coherence (Jeff).** That a damaged network gives incoherent results is no evidence against the coherence of VA: brain damage can break the VA machinery itself. The entry above wrongly counted it against. Damage tells which parts there are, no more. Corrected in the paper.
 - **Dulberg, Webb and Cohen train counting-specific machinery (Jeff).** Confirmed from their methods: a counter module trained on the successor function to fifteen, then frozen, hands the agent the next number at every step. Only the key/value memory is general. So the stepping of the count with action, which is numseq, is given to their agent and not learned. Only one sequence was used; "arbitrary" in their abstract does not mean that others were tried. The paper, written from the abstract, is corrected.
 - Further to Dulberg et al.: their agent did even better when the general memory was replaced by a direct comparison of the number reached with the number asked for, which they say was designed for the task. So the counting-specific parts did much of the work.
+
+### 2027-01-01, 8:30 pm: lines and piles (Jeff: one of our strongest) (`numseq_form_or_look.py`)
+
+- **An artefact found.** Things in heaps had one part to their look and things in lines three, so heap things were "smaller" (3.9 against 6.8). Starting is decided at the first look, before layout can show. So the low rate of starting in heaps (3 to 5 percent) reported above came from the looks, and not from the layout. The heap column is taken out of the paper's table.
+- **With looks matched, layout matters a great deal.** Same things, line or pile. Of all silent rows, percent counted from "one" to "seven", learners 5-8:
+
+| | New kind, line | New kind, pile | Counted kind, line | Counted kind, pile |
+|---|---|---|---|---|
+| Sixteen kinds | 58 70 54 59 | 1 0 18 0 | 81 86 82 84 | 1 0 28 2 |
+| Fingers only | 26 34 29 31 | 13 1 10 12 | 83 83 83 80 | **66 2 64 50** |
+
+- When the parent says "one two three" first, all go on to seven along every line (99-100), even of things looking like heap things; in piles sixteen-kind learners 1 0 22 2 (new kind).
+- **Variety moves the view from the stuff to the form:** three of four finger learners go on counting scattered fingers; of sixteen-kind learners none does so often.
+- Caution: piles were met in training and never counted. Queued: learners who never meet a pile (`--noheaps`, `runs/start3`).
+- A first version of this test had a bug (looks of "strangers" not stored); found and rerun before use.
