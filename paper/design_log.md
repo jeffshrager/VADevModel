@@ -538,3 +538,21 @@ Fifty of ninety songs led, as before, but along two to five or two to seven thin
 - The wall at five: two of four learners get past it somewhat better, two do not. Not settled.
 - Aloud there is still little. Where learners fail they are mostly silent, and the two-to-seven learners who say the fourth word go on to the seventh (64 64 64 59). The question is whether they speak at all, more than what they would say.
 - Possible reason, from the training and not from the view: in three led scenes of ten the parent falls silent partway and stays silent. That teaches silence. Running next: the same without it (`--full`).
+
+### 2027-01-01, evening: the parent never falls silent partway (`results/many5`, `numseq_speaks.py`)
+
+As `many4`, except that the parent always says a word for every finger. Never-led songs on blocks, parent says three words and then only leads; only the 23 songs whose third-fourth pair is in no led song, 460 rows per learner. What the learner says at the fourth block:
+
+| | Right, in step | Another word of the songs | Nothing |
+|---|---|---|---|
+| Two to five things, parent sometimes stops | 2 8 12 7 | 7 1 2 4 | 91 90 86 89 |
+| **Two to five, never stops** | **25 26 39 20** | 75 74 60 80 | 0 |
+| Two to seven, parent sometimes stops | 10 4 23 0 | 1 0 3 2 | 89 96 74 98 |
+| **Two to seven, never stops** | **46 55 67 29** | 54 45 33 70 | 0 |
+
+- **The silence was taught.** Without it, learners say the next word of a song that has never met a thing, aloud and in step. There are about 43 song words, so guessing would give about 2.
+- **Right or wrong, it has the form of the view.** At the fourth to seventh blocks learners say exactly one word, on arrival, in 88-100 percent of cases, for songs never met with things. This includes the sixth and seventh blocks for learners never led past five.
+- **The mistakes come from other songs.** Of wrong fourth words, 57-78 percent are words that follow the third word in some *led* song (about 16 would be expected by chance, a rough figure). The learner slips from the unmet song into a led one.
+- The wall at five is lower: led songs' sixth word, pair not met elsewhere, 12 25 38 29 for learners led along two to five.
+- The strongest word is right *less* often than when the parent sometimes stops (26 28 40 22 against 42 58 63 46; 49 54 70 28 against 59 77 75 56). Not understood.
+- Limits: all of this is on blocks; in heaps never-led songs do much worse. Songs fade after the fourth thing. Controls running (`many6`): ten songs led, and always five things, parent never stopping.
