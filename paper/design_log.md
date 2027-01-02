@@ -432,3 +432,11 @@ The hand network (kind 'lines') is fixed and a new network of the same size is a
 - **It carries to heaps** (66 on arrival at the fourth), which the hand as a view did not in silence. It is tied to attention moving on, not to lines.
 - **The count does not go on by itself.** At the fifth, with the fourth unspoken, number words fall to 14 for blocks. The parent's silence was met in training as the end of counting.
 - Limits: three learners each, one of the three much weaker than the others. Some carrying over to new looks is expected, as looks were useless in training; what is new is that what carries over depends on synchrony alone.
+
+**Aloud** (`numseq_aloud.py`, the same learners). The parent counts to three, then only leads; the learner now says what it most expects and hears itself. Seven blocks:
+
+- **In step:** two of three learners go 1 2 3 4 5 **5 5**, one word as attention reaches each thing, on 100 percent of rows, and the same after the parent says only "one". The third does so on 14 percent and is otherwise silent after the parent stops. In heaps: 77, 60 and 98 percent.
+- **Out of step:** typically 1 2 *3 4* 5 - -, with "four" said while attention still rests on the third. The words run ahead of the things.
+- **Apart:** nothing after the parent stops.
+- With nothing said by the parent, in-step learners count hands by themselves (90-96 percent start) but blocks only 8-10 percent of the time.
+- 1 2 3 4 5 5 5 is the very example Jeff gave on 2026-12-31 of a count that would be odd, perhaps useless, and yet coherent if it is the learner's view. Here it is steady over every row, unlike the scattered repeats of pilot 4. These learners have never heard "six".

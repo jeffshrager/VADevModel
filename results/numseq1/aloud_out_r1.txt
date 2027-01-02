@@ -1,0 +1,10 @@
+runs/numseq1/numseq_out_r1.pt
+  hand    parent counts to 3 | one right word, in step, at things 4-5:   0   0              | commonest: [1 2 3+4 5 -] 74%   [1 2 3+4 - -] 19%   [1 2 3+4 - 5] 6%
+  hand    parent counts to 1 | one right word, in step, at things 2-5:  38   0   0   3      | commonest: [1 2 3+4 5 -] 54%   [1 2 3+4 - -] 26%   [1 2 3+4 - 5] 10%
+  hand    parent counts to 0 | one right word, in step, at things 1-5:   2  18   0   6   7  | commonest: [1 2 3+4 5 -] 22%   [- - - - -] 14%   [1 2 3+4 - -] 12%
+  blocks  parent counts to 3 | one right word, in step, at things 4-5:   0   0              | commonest: [1 2 3+4 5 - - -] 69%   [1 2 3+4 - - - -] 12%   [1 2 3+4 - 5 - -] 10%
+  blocks  parent counts to 1 | one right word, in step, at things 2-5:  60   0   0   6      | commonest: [1 2 3+4 5 - - -] 54%   [1 2 3+4 - - - -] 16%   [1 2 3+4 - 5 - -] 13%
+  blocks  parent counts to 0 | one right word, in step, at things 1-5:   0   0   0   1   2  | commonest: [- - - - - - -] 94%   [- 1 2+3 4 5 - -] 2%   [- 1+2 3 - - - -] 2%
+  heap    parent counts to 3 | one right word, in step, at things 4-5:   0   0              | commonest: [1 2 3 - - - -] 100%
+  heap    parent counts to 1 | one right word, in step, at things 2-5:  44   0   0   0      | commonest: [1 2 - - - - -] 47%   [1 - - - - - -] 44%   [1 - 2 - - - -] 10%
+  heap    parent counts to 0 | one right word, in step, at things 1-5:   0   0   0   0   0  | commonest: [- - - - - - -] 100%   [1 - - - - - -] 0%
