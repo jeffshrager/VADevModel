@@ -815,3 +815,16 @@ Medians of steps to half right, `rich1` and `rich2` together (`rich1` was looked
 - New songs: 35-43 percent on average at the end, no clear difference between groups there. Without *until* the course is lower in 10 of 12 pairs.
 - **Why starting over hinders (`rich_why`, first 800 steps again, the two cases apart).** Guess: attention is always expected back at the first card. Then only "should stop" would go wrong. At 500 steps, attention expected to rest: should stop 60 (all) against 66 (no starting over); should go on 28 against 21. Worse on both sides, so the guess is wrong: the two cases are told apart more slowly. Without *until* worse still: 54 and 35.
 - `test_row_world.py` rerun after the earlier changes to the model: passes (rc 0).
+
+### 2027-01-02: surprised when a repeating thing stops (`stops_surprise.py`, `results/stops_surprise.json`)
+
+Jeff: that starting over gets in the way of stopping seems a correct result; children are surprised when something that is repeating stops. Tested on the 60 learners as raised, before any toy. Three happenings, two or three rounds, then nine quiet moments. Surprise = -log2 of the chance given to nothing happening, summed over those moments.
+
+| | Rounds were repeats | New happenings each round | Repeats more surprising |
+|---|---|---|---|
+| With starting over (36), two rounds / three | 37 / 35 bits | 22 / 15 | 36 of 36 / 36 of 36 |
+| Without (24) | 44 / 43 | 44 / 45 | 10 / 6 of 24 |
+
+- Those with starting over expect the very first happening in particular: 91 / 93 percent at the peak, against 8 / 7.
+- Compare within learners, not between groups: nobody was ever shown happenings end and stay quiet, so all are surprised by that, and those without the view more in total.
+- **Correction to the entry above:** "the guess is wrong" was too strong. With toys, at 100 to 300 steps those with all three views expect attention back at the first card when it should stop more than those without starting over in 11, 9 and 10 of 12 pairs, and at 100 steps they do so also when it should go on (11 of 12). From 300 steps they also rest more when it should go on (9 to 11 of 12 pairs at 300 to 700). That second part is still unexplained.
