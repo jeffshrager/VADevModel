@@ -477,3 +477,17 @@ Four learners each, in step and out of step, also hear the count to ten and do r
 **The setting** (`numseq_setting.py`). The learner also predicts what it will *see*. If the parent says "one" at the first block, the next look it expects leans 25-31 percent of the way towards skin; after an ordinary name, or nothing, 0. All three in-step learners; the two out-of-step learners tried do the same (25, 27), the one raised apart does not (3). So one word colors what is expected beyond words, and this needs the words and the hand to have been met together, but not in step.
 
 **Next, running:** `numseq_many.py`: one, four or eleven of twelve songs led along fingers; does the twelfth come across?
+
+### 2027-01-01, evening: many songs (`numseq_many.py`, `results/many1`)
+
+Twelve songs of seven words known by singing; 1, 4 or 11 of them also led along fingers, in step, first five words only. Parent starts a song on seven blocks and then only leads. Percent right and in step at things 4 5 6 7, averaged over the songs of each sort (retested at the end with the saved learners; 160 rows each):
+
+| Songs led | Led songs | Songs never met with things |
+|---|---|---|
+| 1 (two learners) | 82 82 0 0; 100 100 0 0 | 0 0 0 0; 0 0 0 0 |
+| 4 (two learners) | 100 100 0 0; 90 90 0 0 | 4 12 0 0; 2 0 0 0 |
+| 11 (three learners) | 85 85 **39 13**; 80 80 1 1; 82 82 **29 8** | 7 4 0 0; 1 0 0 0; **48** 0 0 0 (heap **79** 2 2 0) |
+
+- With eleven songs, two of three learners carry led songs on past the fifth thing, with words they only ever sang. With one or four songs none does.
+- One learner gives the next word of a never-led song, in step, in about half of the lines and four fifths of the heaps, but only that one word. This is the first sign that the view is coming loose from particular songs. With eleven led there is only one such song to test, so it is a thin sign.
+- Running next: sixty songs, ten or fifty led.
