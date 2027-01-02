@@ -356,3 +356,10 @@ Nothing further is to be trained until discussed with Jeff.
 - **Not a passage (Jeff).** Things do not pass *through* the view; they get colored by it. The paper said otherwise and is corrected.
 - **Possible signs (Claude's suggestions).** A slight expectation of number words, in order, when nothing calls for them; more of it the more hand-like the situation; interference when things side by side are named in conflict with the hand.
 - **Open.** What the fit is a fit of, in a world where looks are random and objects are seen one at a time.
+
+### 2026-12-31, later in the evening: away from "is"; growing the network (discussion with Jeff)
+
+- **Mush is fine (Jeff).** Much of everyday cognition is mush; parents, teachers and coaches guide the de-mushing. So jumbled numbers in pilots 4 and 5 are not by themselves evidence against VA, and the readings above that treat them so are too strong. Each view is coherent in itself; several at once may not be.
+- **"Is" is part of the trouble (Jeff).** It is all or nothing, declared from outside, and sounds like identity. The yes-or-no tests with a pass mark have the same fault.
+- **Growing (Jeff).** Learn finger counting, then *add network* for more complex things. The additions are new bells, or metal for them, and the world is now met in the context of the etched counting view. Related: Johnson and Shrager's wave, Elman.
+- Draft plan for discussion: `HAND_PLAN.md`. No training until agreed.
