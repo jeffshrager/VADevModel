@@ -698,3 +698,11 @@ Parent says three words, leads on in silence, then sweeps. Learners from `how2_s
 ### 2027-01-01, 9:03 pm: how many, with the amount held equal (`results/how3_s25`, `how3_s50`)
 
 Songs never led, last two words a new pair, three to five blocks, same number of sweeps in all: 10 songs 9 10 8 12; 25 songs 24 18 14 19; 50 songs **35 39 26 40**. With about five times as many sweeps, 50 songs gave 49 55 27 51. So variety matters with amount held equal, and amount adds to it. Still modest: any word heard would give about 26. Not yet in the paper. Jeff wants to take stock before anything further; inner speech is on hold.
+
+### 2027-01-01, evening: the theory restated (Jeff), and the runs on entry order (`silent1`)
+
+- The child hears the song; the parent leads its attention along fingers or toes. There is no "slap": no signal that something was wrong. The view is built of attentional sequencing with a sound sequence laid onto it. Words are separable, by action and spacing. The child's random flailing is left out.
+- **Similar is a temporal property:** a similar sound sequence or a similar attentional sequence. That is where line and pile differ. Looks do not come into it, so the earlier tests of starting unasked, which turned on looks at the first thing, do not test this.
+- **Order of entry.** Jeff is torn: the view should work out, passively, that it does not matter which comes first if the two are bound; or it burns in as it was learned, but the child sees it all ways. My guess, before results: those who only ever saw the count begin at the first thing will mostly stay silent or go wrong, and those who saw late entry will come in at the right place, also where they never heard it come in.
+- Design: looks tell nothing (each scene a fresh kind); counted scenes go steadily one way, uncounted ones wander. `first`, `late` (attention first), `sound` (song first), `turns` (by batch), `random` (by scene). Entry at 2, 4, 6 is lived through; 3, 5, 7 are kept for the test.
+- Inner speech is on hold (Jeff): take stock first.

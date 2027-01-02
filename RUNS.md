@@ -1,0 +1,20 @@
+# The idea behind each run
+
+Newest last. "Idea" is what we thought, or wanted to know, when it was started. Numbers and corrections: `paper/design_log.md`. Summary: `FINDINGS.md`. Results are in `results/` under the same names, where kept.
+
+| Run | Script | Idea | What came of it |
+|---|---|---|---|
+| numseq2 | `numseq.py` | Sound and attention led in step etch a view | They do; the song and the leading apart do not |
+| order1 | `numseq_order.py` | Hearing the songs first helps | It did not |
+| many1-7 | `numseq_many.py` | Many songs free the form from any one song | Fifty do, ten do not |
+| lstm1 | `numseq_many.py --lstm` | It is not peculiar to one kind of network | It is not |
+| start1, 2 | `numseq_start.py` | With more kinds of things led, counting starts unasked on new kinds | It does, but by looks, at the first thing |
+| view1 | `view_break.py`, `view_down.py`, `view_damage.py` | If it is a view it holds together when disturbed, and colors how things look | Form holds; no such coloring found. Damage says nothing about coherence (Jeff) |
+| start3 | `numseq_start.py --noheaps` | Piles are not counted because of their form | Mostly because piles had been seen left uncounted |
+| many_how1 | `how_many.py` | Numseq makes the next view, "how many", easier | Quicker, not better; learned song by song |
+| how2, how3 | `how_many.py --swept --often` | "How many" too needs variety, and not only amount | Both matter |
+| (test only) | `how_many_under.py` | They count under their breath (Jeff) | A word is expected at each thing, but the count does not move on |
+| silent1: first, late | `numseq_silent.py` | Similar means a similar sequence, so attention alone should bring on the count. Does the view work out by itself that entry order does not matter, or must it be seen? | Running |
+| silent1: sound, turns, random | `numseq_silent.py`, `numseq_entry.py` | Either sequence can come first and the other join (Jeff: run both ways, by turns, and at random) | Queued |
+
+**Ideas on hold:** inner speech (a big jump); things taking on a role from being counted (first, next, already counted); growing the network.

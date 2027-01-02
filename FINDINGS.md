@@ -1,6 +1,6 @@
 # What we know so far
 
-One line per finding. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
+One line per finding. The idea behind each run: `RUNS.md`. Details and numbers: `paper/design_log.md`. All of it is exploratory, with three or four learners of each sort.
 
 **The theory.** A sound sequence and an attentional sequence, led by the parent, happen together and are bound into one thing: the view. Later, something similar brings it on. Similar means a similar *sequence*, in sound or in attention.
 
