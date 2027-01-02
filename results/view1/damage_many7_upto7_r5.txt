@@ -1,0 +1,14 @@
+many7/upto7/many_50of90_r5.pt
+  undamaged       song 100 | word 100 step 100 count 100 | whole 100 part   0 (100)
+  layer 1 head 1  song  82 | word  11 step  95 count  11 | whole   0 part  31 (0)
+  layer 1 head 2  song  92 | word  75 step 100 count  75 | whole  59 part  32 (31)
+  layer 1 head 3  song  61 | word  51 step 100 count  51 | whole  20 part  62 (6)
+  layer 1 head 4  song  87 | word  78 step 100 count  78 | whole  54 part  40 (35)
+  layer 2 head 1  song  77 | word  70 step 100 count  70 | whole  45 part  48 (21)
+  layer 2 head 2  song  98 | word  84 step 100 count  84 | whole  76 part  16 (50)
+  layer 2 head 3  song 100 | word  92 step  97 count  91 | whole  82 part  12 (68)
+  layer 2 head 4  song 100 | word 100 step 100 count 100 | whole 100 part   0 (100)
+  10% of units     song 100 | word  87 step  94 count  87 | whole  81 part  11 (62) | each: 100/100/100 100/85/81 100/90/75 100/98/93 100/100/100 100/92/71
+  20% of units     song 100 | word  92 step  97 count  92 | whole  81 part  18 (72) | each: 100/100/94 100/100/99 100/100/90 100/80/74 100/100/96 100/100/97
+  30% of units     song  99 | word  77 step  94 count  77 | whole  60 part  32 (42) | each: 98/89/48 100/100/95 97/100/86 98/78/65 100/100/90 99/100/76
+  50% of units     song  90 | word  50 step  87 count  50 | whole  18 part  66 (6) | each: 94/94/53 96/100/58 86/71/38 91/58/35 92/100/65 81/100/51

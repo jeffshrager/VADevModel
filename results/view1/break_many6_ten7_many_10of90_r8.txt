@@ -1,0 +1,7 @@
+many6/ten7/many_10of90_r8.pt
+  none     both 100  by word   0  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w5 w6 w7 100
+  skip     both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w4 w5 w6 100
+  again    both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w4 w5 w6 100
+  ahead    both   0  by word  54  by place   0  mended  32  other   0  mixed  14  loose   0  | commonest w4 w6 w7 32; w6 w7 w7 28; w6 w7 x 18
+  strange  both   0  by word  44  by place  10  mended   0  other   6  mixed  40  loose   0  | commonest w4 w5 w6 44; w5 w6 w7 10; w4 x x 6
+  two      both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w6 w7 w7 64; w6 w7 x 22; w6 w7 w6 10

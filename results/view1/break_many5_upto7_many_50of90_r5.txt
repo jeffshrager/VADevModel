@@ -1,0 +1,7 @@
+many5/upto7/many_50of90_r5.pt
+  none     both 100  by word   0  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w5 w6 w7 100
+  skip     both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w4 w5 w6 100
+  again    both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w4 w5 w6 100
+  ahead    both   0  by word  36  by place   0  mended  38  other   4  mixed  22  loose   0  | commonest w4 w6 w7 38; w6 w7 x 24; w6 w7 w7 8
+  strange  both   0  by word  35  by place   4  mended   0  other   8  mixed  52  loose   0  | commonest w4 w5 w6 35; x x x 12; w4 x x 8
+  two      both   0  by word 100  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w6 w7 x 56; w6 w7 w7 30; w6 w7 w6 8

@@ -1,0 +1,7 @@
+lstm1/many_50of90_r8.pt
+  none     both 100  by word   0  by place   0  mended   0  other   0  mixed   0  loose   0  | commonest w5 w6 w7 100; w5 w6 x 0
+  skip     both   0  by word  95  by place   0  mended   0  other   0  mixed   0  loose   5  | commonest w4 w5 w6 98; w4 w5 w7 1; w4 w7 w5 0
+  again    both   0  by word  55  by place   0  mended   0  other  10  mixed  35  loose   0  | commonest w4 w5 w6 55; w5 w4 x 6; w4 w5 x 4
+  ahead    both   0  by word   4  by place   0  mended   4  other  19  mixed  72  loose   0  | commonest x x x 13; w6 x x 10; w4 x x 10
+  strange  both   0  by word  12  by place   5  mended   0  other  13  mixed  70  loose   0  | commonest w4 w5 w6 12; x x x 10; w4 x x 7
+  two      both   0  by word  98  by place   0  mended   0  other   0  mixed   2  loose   0  | commonest w6 w7 x 75; w6 w7 w4 7; w6 w7 w6 6

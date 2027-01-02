@@ -1,0 +1,1 @@
+many7/upto7/many_50of90_r7.pt | move, before word: led -9.36 unmet -9.55 (diff/se +0.8) | move, after word: led -9.41 unmet -9.37 (diff/se -0.3) | skin, before: led 0.00 unmet 0.00 (diff/se -0.5) | skin, after: led 0.00 unmet -0.00 (diff/se +0.8) | silent leading, song word expected: on arrival 0.1, at rest 0.0

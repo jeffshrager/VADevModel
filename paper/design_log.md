@@ -616,3 +616,22 @@ Ninety songs, fifty led, two to seven things, parent never falling silent partwa
 - **It is graded by resemblance** (`numseq_resemble.py`, 1,500 new lines per learner). By fifths of how much nearer the first look is to a counted than to a never-counted kind, sixteen-kind learners start in 7-11, 36-51, 64-83, 81-89, 92-96 percent; finger learners 0, 0-1, 5-13, 33-51, 81-85. So most of the effect of variety here is that a new thing is likelier to be near something counted. Not evidence that things in general are seen as countable. But it is coloring by closeness of ground.
 - The start is graded, what follows is whole: whoever says "one" in a line goes on to "seven".
 - **LSTM** (`results/lstm1`, 119,000 weights): never-led song, same 23 songs: fifty led 42 58 47 85, ten led 2 2 6 9. One word on arrival 94-100 percent. All sing the songs perfectly alone. So not a peculiarity of transformers.
+
+### 2027-01-01, evening: is it really a view? Three tests on learners already trained (`results/view1`)
+
+Learners of `many5`, `many6` (ten songs), `many7` and `lstm1`, two to seven things, parent never falling silent. Led songs throughout.
+
+**Breaking the count** (`view_break.py`). The parent does something odd at the fourth of seven blocks and then only leads. What the learner says at blocks 5 to 7:
+
+- Skips the block, says the third word again, or says two words on one block: the eight fifty-song transformers go on from the last word heard, one word to a block, in 94-100 percent of rows. They *never* say the word that belongs at that place. So things do not have numbers for these learners: the next word goes to the next thing.
+- Jumps ahead a word (1 2 3 5): 25-38 percent go on from there (6 7), and 19-50 percent go back for the missing word and then on (4 6 7). In the rest the song is lost.
+- A word from no part of the song: the song is lost in about six rows of ten. It still goes one word to a block: this form is lost in 0-10 percent of rows, for every oddity.
+- The ten-song learners do the same. The LSTMs keep the song less well (again: 41-56), and after a skip two of the four lose the form in 34 and 68 percent.
+- Caution: going on from the last word is also what any learner of sequences does. What bears on the view is that it goes on one word to a thing.
+
+**Coloring downward** (`view_down.py`). Nothing found. Hearing a led song with nothing attended to does not make the learner expect attention to move, or to see skin, more than a song never led does; and silent leading does not make it expect a song word. All are at the floor: in training, singing alone is never accompanied and a parent leading in silence stays silent, so there was nothing to expect. The test may say more about the training than about views.
+
+**Damage** (`view_damage.py`, eight transformers). Half of the inner units silenced: the song sung alone stays right at 89-97 percent, the form (one word, on arrival) at 69-95, the two together at 46-69. The count does *not* fail as a whole: 48-71 percent of rows are right at some blocks and wrong at others. Single heads: see the next entry.
+- **Single heads.** In three of the eight, silencing one head of eight nearly abolishes the count on things (11, 7 and 19 percent right) and spares both the song alone (82, 100, 97) and the form (95, 83, 91). In two others a head can be silenced that spares the song (100, 100) and mostly harms the form (35, 61). In the remaining learners no single head does so much. So song, form, and the bringing of the song to things can come apart; the last is a thing of its own. (Heads were searched, eight per learner; naming was not tested.)
+
+**What this says.** For: the form holds under oddities, and the joining of song and things is a separable part. Against: under damage the count wears away and does not go as a whole, and nothing spreads downward.
